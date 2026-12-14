@@ -3,41 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>ASTRAL MYSTIC · 천문명리 심층 사주 감정서</title>
+  <title>DESTINY ARCHIVE · 운명 아카이브 사주 감정서</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     /* ==========================================================================
-       1. DESIGN TOKENS & MYSTIC LUXURY PALETTE
+       1. DESIGN TOKENS (SOPHISTICATED DARK & WHITE TYPOGRAPHY)
        ========================================================================== */
     :root {
-      --deep-violet: #35204F;
-      --deep-violet-dark: #221236;
-      --deep-violet-light: #4B306E;
-      --lavender: #B9A3D5;
-      --silver-lilac: #DCD2EA;
-      --soft-gold: #C5A66A;
-      --soft-gold-light: #E8D7B3;
-      --bg-lavender-white: #F8F5FC;
+      --bg-base: #0E0B16;
+      --bg-card: #171324;
+      --bg-panel: #201B33;
+      --bg-elevated: #2A2342;
 
-      --surface-card: #FFFFFF;
-      --surface-soft: #F3EEF9;
-      --surface-tint: #EFE8F8;
-      --text-primary: #241736;
-      --text-secondary: #58496B;
-      --text-muted: #7F7094;
-      --border-subtle: #E5DCF0;
-      --border-lilac: #D2C3E6;
+      --accent-violet: #A78BFA;
+      --accent-gold: #E6C786;
+      --accent-rose: #F472B6;
+      --accent-emerald: #34D399;
+      --accent-sky: #60A5FA;
 
-      --mok: #2E7D67;
-      --hwa: #C44569;
-      --to: #B8863B;
-      --geum: #5C6B8A;
-      --su: #3B5BDB;
-
-      --shadow-card: 0 18px 45px rgba(53, 32, 79, 0.07);
-      --shadow-glow: 0 10px 30px rgba(185, 163, 213, 0.28);
+      --text-white: #FFFFFF;
+      --text-soft: rgba(255, 255, 255, 0.9);
+      --text-muted: rgba(255, 255, 255, 0.65);
+      --border-subtle: rgba(255, 255, 255, 0.14);
+      --border-gold: rgba(230, 199, 134, 0.42);
 
       --font-serif: 'Noto Serif KR', Georgia, serif;
       --font-display: 'Cormorant Garamond', 'Noto Serif KR', serif;
@@ -60,124 +50,164 @@
 
     body {
       font-family: var(--font-sans);
-      background-color: var(--bg-lavender-white);
+      background-color: var(--bg-base);
       background-image:
-        radial-gradient(circle at 12% 8%, rgba(185, 163, 213, 0.22) 0%, transparent 42%),
-        radial-gradient(circle at 88% 22%, rgba(197, 166, 106, 0.12) 0%, transparent 38%),
-        radial-gradient(circle at 50% 85%, rgba(220, 210, 234, 0.35) 0%, transparent 55%);
-      color: var(--text-primary);
-      line-height: 1.75;
+        radial-gradient(circle at 15% 12%, rgba(167, 139, 250, 0.18) 0%, transparent 45%),
+        radial-gradient(circle at 85% 22%, rgba(230, 199, 134, 0.12) 0%, transparent 42%),
+        radial-gradient(circle at 50% 90%, rgba(96, 165, 250, 0.1) 0%, transparent 55%);
+      color: var(--text-white);
+      line-height: 1.82;
       padding-bottom: 84px;
       -webkit-font-smoothing: antialiased;
       word-break: keep-all;
+      overflow-x: hidden;
     }
 
     /* ==========================================================================
        3. HERO HEADER
        ========================================================================== */
     .hero-banner {
-      position: relative;
-      overflow: hidden;
-      background: linear-gradient(135deg, #211134 0%, #35204F 52%, #4A2E6E 100%);
-      color: #FFFFFF;
-      padding: 60px 20px 84px;
       text-align: center;
-      border-bottom: 1px solid rgba(197, 166, 106, 0.35);
-    }
-
-    .hero-banner::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background-image:
-        radial-gradient(1.5px 1.5px at 15% 25%, rgba(255, 255, 255, 0.65) 50%, transparent 100%),
-        radial-gradient(1px 1px at 28% 68%, rgba(232, 215, 179, 0.7) 50%, transparent 100%),
-        radial-gradient(2px 2px at 72% 20%, rgba(255, 255, 255, 0.5) 50%, transparent 100%),
-        radial-gradient(1.5px 1.5px at 84% 62%, rgba(197, 166, 106, 0.8) 50%, transparent 100%);
-      pointer-events: none;
-    }
-
-    .hero-inner {
+      padding: 58px 20px 72px;
+      background: linear-gradient(180deg, rgba(42, 30, 74, 0.65) 0%, rgba(14, 11, 22, 0) 100%);
+      border-bottom: 1px solid var(--border-subtle);
       position: relative;
-      z-index: 2;
-      max-width: 780px;
-      margin: 0 auto;
     }
 
     .brand-eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 15px;
+      padding: 6px 16px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(197, 166, 106, 0.45);
-      color: var(--soft-gold-light);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-gold);
+      color: var(--accent-gold);
       font-family: var(--font-display);
-      font-size: 0.88rem;
-      letter-spacing: 0.2em;
+      font-size: 0.86rem;
+      letter-spacing: 0.22em;
       text-transform: uppercase;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .hero-title {
       font-family: var(--font-serif);
-      font-size: clamp(1.65rem, 4.5vw, 2.7rem);
+      font-size: clamp(1.7rem, 4.8vw, 2.55rem);
       font-weight: 700;
       letter-spacing: -0.02em;
       line-height: 1.32;
+      color: var(--text-white);
       margin-bottom: 12px;
-      background: linear-gradient(180deg, #FFFFFF 20%, #E6DCF3 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
     }
 
     .hero-subtitle {
-      color: var(--silver-lilac);
+      color: var(--text-soft);
       font-size: 0.95rem;
       font-weight: 300;
-      max-width: 580px;
+      max-width: 560px;
       margin: 0 auto;
-      line-height: 1.68;
-    }
-
-    .hero-divider {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      margin-top: 20px;
-      color: var(--soft-gold);
-      font-size: 0.85rem;
-    }
-
-    .hero-divider span.line {
-      width: 48px;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, var(--soft-gold), transparent);
     }
 
     /* ==========================================================================
-       4. CONTAINER & INPUT CARD
+       4. TRANSITION OVERLAY
+       ========================================================================== */
+    .transition-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: radial-gradient(circle at center, #23193D 0%, #0B0812 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .transition-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .orbit-spinner {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(230, 199, 134, 0.25);
+      border-top-color: var(--accent-gold);
+      border-right-color: var(--accent-violet);
+      animation: spinOrbit 1s linear infinite;
+      margin-bottom: 22px;
+      box-shadow: 0 0 30px rgba(167, 139, 250, 0.3);
+    }
+
+    @keyframes spinOrbit {
+      to { transform: rotate(360deg); }
+    }
+
+    .transition-text {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      color: var(--text-white);
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+
+    .transition-sub {
+      font-size: 0.84rem;
+      color: var(--accent-gold);
+      letter-spacing: 0.14em;
+      font-family: var(--font-display);
+    }
+
+    /* ==========================================================================
+       5. CONTAINER & INPUT VIEW
        ========================================================================== */
     .container {
-      max-width: 940px;
-      margin: -44px auto 0;
+      max-width: 880px;
+      margin: -38px auto 0;
       padding: 0 16px;
       position: relative;
       z-index: 5;
     }
 
+    .view-stage {
+      transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .view-hidden {
+      display: none;
+      opacity: 0;
+      transform: translateY(18px);
+    }
+
+    .view-visible {
+      display: block;
+      animation: stageEnter 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes stageEnter {
+      from {
+        opacity: 0;
+        transform: translateY(22px) scale(0.985);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
     .card {
-      background: var(--surface-card);
+      background: var(--bg-card);
       border: 1px solid var(--border-subtle);
       border-radius: 24px;
-      padding: 32px 28px;
-      box-shadow: var(--shadow-card);
+      padding: 32px 26px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
       margin-bottom: 24px;
     }
 
-    .input-card-header {
+    .card-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -188,16 +218,13 @@
       border-bottom: 1px solid var(--border-subtle);
     }
 
-    .input-card-header h2 {
+    .card-header h2 {
       font-family: var(--font-serif);
       font-size: 1.18rem;
-      color: var(--deep-violet);
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      color: var(--text-white);
     }
 
-    .input-card-header span {
+    .card-header span {
       font-size: 0.82rem;
       color: var(--text-muted);
     }
@@ -211,7 +238,7 @@
     .form-group {
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 7px;
     }
 
     .form-group.span-2 {
@@ -223,43 +250,43 @@
     }
 
     label {
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--deep-violet);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-white);
     }
 
     input, select, textarea {
       width: 100%;
-      padding: 12px 14px;
-      border: 1px solid var(--border-lilac);
+      padding: 13px 14px;
+      border: 1px solid var(--border-subtle);
       border-radius: 12px;
-      font-size: 16px; /* 모바일 iOS 자동 줌 방지 */
-      background: var(--bg-lavender-white);
-      color: var(--text-primary);
+      font-size: 16px;
+      background: var(--bg-panel);
+      color: var(--text-white);
       font-family: inherit;
       transition: all 0.2s ease;
     }
 
-    input:hover, select:hover, textarea:hover {
-      border-color: var(--lavender);
-      background: #FFFFFF;
+    input::placeholder, textarea::placeholder {
+      color: rgba(255, 255, 255, 0.34);
+      font-weight: 400;
     }
 
     input:focus, select:focus, textarea:focus {
       outline: none;
-      border-color: var(--deep-violet);
-      background: #FFFFFF;
-      box-shadow: 0 0 0 4px rgba(185, 163, 213, 0.25);
+      border-color: var(--accent-gold);
+      background: var(--bg-elevated);
+      box-shadow: 0 0 0 3px rgba(230, 199, 134, 0.2);
     }
 
     input:disabled {
-      opacity: 0.5;
+      opacity: 0.35;
       cursor: not-allowed;
     }
 
     textarea {
       resize: vertical;
-      min-height: 88px;
+      min-height: 86px;
       font-size: 0.95rem;
     }
 
@@ -269,152 +296,338 @@
       gap: 9px;
       margin-top: 2px;
       font-size: 0.88rem;
-      color: var(--text-secondary);
+      color: var(--text-soft);
       cursor: pointer;
     }
 
     .checkbox-row input[type="checkbox"] {
       width: 18px;
       height: 18px;
-      accent-color: var(--deep-violet);
-      cursor: pointer;
+      accent-color: var(--accent-violet);
     }
 
     button.submit-btn {
       width: 100%;
       margin-top: 22px;
       padding: 16px 20px;
-      border: 1px solid rgba(197, 166, 106, 0.45);
+      border: 1px solid var(--border-gold);
       border-radius: 14px;
-      background: linear-gradient(135deg, #35204F 0%, #4E3173 50%, #35204F 100%);
+      background: linear-gradient(135deg, #3B2866 0%, #5B3B99 50%, #3B2866 100%);
       background-size: 200% auto;
-      color: #FFFFFF;
+      color: var(--text-white);
       font-family: var(--font-serif);
-      font-size: 1.05rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
+      font-size: 1.06rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
       cursor: pointer;
-      box-shadow: 0 10px 26px rgba(53, 32, 79, 0.28);
-      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
+      box-shadow: 0 12px 30px rgba(91, 59, 153, 0.38);
+      transition: all 0.3s ease;
     }
 
     button.submit-btn:hover {
       background-position: right center;
       transform: translateY(-2px);
-      box-shadow: 0 14px 32px rgba(53, 32, 79, 0.36), 0 0 0 2px rgba(197, 166, 106, 0.4);
+      box-shadow: 0 16px 36px rgba(91, 59, 153, 0.52);
     }
 
     /* ==========================================================================
-       5. RESULT REPORT SHELL
+       6. RESULT REPORT VIEW
        ========================================================================== */
-    #result {
-      display: none;
-      animation: fadeUpReveal 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    .top-action-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
     }
 
-    @keyframes fadeUpReveal {
-      from { opacity: 0; transform: translateY(16px); }
-      to { opacity: 1; transform: translateY(0); }
+    .back-btn {
+      appearance: none;
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-white);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
     }
 
-    @keyframes panelSwitch {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
+    .back-btn:hover {
+      border-color: var(--accent-gold);
+      background: var(--bg-elevated);
     }
 
     .report-header {
-      position: relative;
-      overflow: hidden;
-      background: linear-gradient(135deg, #27163D 0%, #35204F 60%, #4C3070 100%);
-      color: #FFFFFF;
-      padding: 26px 24px;
+      background: linear-gradient(135deg, #241A3E 0%, #332257 60%, #1F1B38 100%);
+      border: 1px solid var(--border-gold);
       border-radius: 20px;
-      margin-bottom: 22px;
-      border: 1px solid rgba(197, 166, 106, 0.45);
-      box-shadow: 0 14px 34px rgba(53, 32, 79, 0.22);
+      padding: 26px 24px;
+      margin-bottom: 18px;
     }
 
     .report-kicker {
       font-family: var(--font-display);
       font-size: 0.82rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--soft-gold-light);
+      letter-spacing: 0.2em;
+      color: var(--accent-gold);
       margin-bottom: 6px;
     }
 
     .report-header h2 {
       font-family: var(--font-serif);
-      font-size: clamp(1.28rem, 3.8vw, 1.55rem);
+      font-size: clamp(1.32rem, 4vw, 1.65rem);
       font-weight: 700;
-      margin-bottom: 12px;
+      color: var(--text-white);
+      margin-bottom: 10px;
+    }
+
+    .report-summary-line {
+      font-size: 0.96rem;
+      color: var(--text-soft);
+      margin-bottom: 14px;
     }
 
     .report-meta {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      font-size: 0.85rem;
-      color: var(--silver-lilac);
+      font-size: 0.82rem;
+      color: var(--text-white);
     }
 
     .report-meta span {
       background: rgba(255, 255, 255, 0.09);
-      padding: 4px 11px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 4px 12px;
       border-radius: 999px;
-      border: 1px solid rgba(220, 210, 234, 0.18);
     }
 
-    /* Navigation TOC */
-    .toc-box {
-      background: var(--surface-soft);
-      border: 1px solid var(--border-subtle);
-      border-radius: 16px;
-      padding: 16px 18px;
-      margin-bottom: 30px;
+    /* ==========================================================================
+       인생 난이도 스코어 & 해시태그 카드
+       ========================================================================== */
+    .difficulty-card {
+      background: linear-gradient(145deg, #1E1832 0%, #271E42 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 22px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
     }
 
-    .toc-title {
-      font-size: 0.8rem;
+    .difficulty-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .difficulty-label-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .difficulty-eyebrow {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      color: var(--accent-gold);
+    }
+
+    .difficulty-title {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
       font-weight: 700;
-      letter-spacing: 0.06em;
-      color: var(--text-muted);
-      margin-bottom: 10px;
+      color: var(--text-white);
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
-    .toc-links {
+    .difficulty-tier-badge {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(230, 199, 134, 0.18);
+      border: 1px solid var(--border-gold);
+      color: var(--accent-gold);
+    }
+
+    .difficulty-score-display {
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+    }
+
+    .difficulty-score-num {
+      font-family: var(--font-display);
+      font-size: 2.35rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--accent-gold);
+    }
+
+    .difficulty-score-max {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .difficulty-bar-track {
+      height: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    .difficulty-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #60A5FA 0%, #A78BFA 50%, #E6C786 100%);
+      transition: width 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .difficulty-desc {
+      font-size: 0.93rem;
+      color: var(--text-soft);
+      line-height: 1.72;
+      margin-bottom: 16px;
+    }
+
+    /* 해시태그 영역 */
+    .hashtag-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 7px;
+      gap: 8px;
+      margin-bottom: 18px;
     }
 
-    .toc-links a {
-      text-decoration: none;
-      font-size: 0.8rem;
-      color: var(--deep-violet);
-      background: #FFFFFF;
-      border: 1px solid var(--border-lilac);
-      padding: 5px 11px;
+    .saju-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 13px;
       border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 500;
+      background: rgba(167, 139, 250, 0.14);
+      border: 1px solid rgba(167, 139, 250, 0.35);
+      color: var(--text-white);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .saju-tag:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent-gold);
+    }
+
+    .saju-tag.gold-tag {
+      background: rgba(230, 199, 134, 0.14);
+      border-color: var(--border-gold);
+      color: var(--accent-gold);
+    }
+
+    /* 난이도 산출 기준 & 4단계 레벨 가이드 */
+    .level-guide-box {
+      background: rgba(14, 11, 22, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+
+    .criteria-note {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      line-height: 1.64;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.12);
+    }
+
+    .criteria-note strong {
+      color: var(--accent-gold);
       font-weight: 600;
+    }
+
+    .level-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .level-item {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.81rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .level-item.current-lv {
+      background: rgba(230, 199, 134, 0.12);
+      border-color: var(--border-gold);
+      color: var(--text-white);
+    }
+
+    .level-item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      margin-bottom: 3px;
+      color: var(--text-soft);
+    }
+
+    .level-item.current-lv .level-item-head {
+      color: var(--accent-gold);
+    }
+
+    .lv-range {
+      font-size: 0.74rem;
+      font-weight: 500;
+      opacity: 0.85;
+    }
+
+    /* 목차 네비게이션 */
+    .toc-nav {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 28px;
+    }
+
+    .toc-nav a {
+      flex-shrink: 0;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-white);
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      padding: 7px 14px;
+      border-radius: 999px;
       transition: all 0.2s ease;
     }
 
-    .toc-links a:hover {
-      background: var(--deep-violet);
-      color: #FFFFFF;
+    .toc-nav a:hover {
+      border-color: var(--accent-gold);
+      background: var(--bg-elevated);
     }
 
-    /* Section Headings */
+    /* 섹션 블록 */
     .section-block {
       margin-top: 38px;
       padding-top: 32px;
       border-top: 1px solid var(--border-subtle);
-      scroll-margin-top: 20px;
+      scroll-margin-top: 18px;
     }
 
     .section-block:first-of-type {
@@ -425,164 +638,124 @@
 
     .section-title {
       font-family: var(--font-serif);
-      font-size: clamp(1.12rem, 3.5vw, 1.3rem);
+      font-size: 1.22rem;
       font-weight: 700;
+      color: var(--text-white);
       margin-bottom: 16px;
       display: flex;
       align-items: center;
       gap: 10px;
-      color: var(--deep-violet);
     }
 
-    .section-title .badge-num {
+    .section-num {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 28px;
-      height: 28px;
-      border-radius: 9px;
-      background: linear-gradient(135deg, var(--deep-violet), var(--deep-violet-light));
-      border: 1px solid var(--soft-gold);
-      color: var(--soft-gold-light);
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-gold);
+      color: var(--accent-gold);
       font-family: var(--font-display);
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       font-weight: 700;
       flex-shrink: 0;
     }
 
-    /* ==========================================================================
-       6. FOUR PILLARS LUXURY CARDS
-       ========================================================================== */
-    .pillars-cards-grid {
+    /* 사주 원국 4기둥 카드 */
+    .pillars-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
-      margin-bottom: 22px;
+      gap: 10px;
+      margin-bottom: 18px;
     }
 
-    .pillar-luxury-card {
-      background: linear-gradient(180deg, #FFFFFF 0%, #FAF7FE 100%);
-      border: 1px solid var(--border-lilac);
+    .pillar-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
       border-radius: 16px;
-      padding: 14px 10px;
+      padding: 14px 8px;
       text-align: center;
-      box-shadow: 0 6px 18px rgba(53, 32, 79, 0.05);
-      position: relative;
     }
 
-    .pillar-luxury-card.highlight-ilju {
-      border: 1.5px solid var(--soft-gold);
-      background: linear-gradient(180deg, #FFFFFF 0%, #F5EFFC 100%);
-      box-shadow: 0 10px 24px rgba(197, 166, 106, 0.16);
-    }
-
-    .pillar-luxury-card.highlight-ilju::before {
-      content: "본원 · 일주";
-      position: absolute;
-      top: -10px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: var(--deep-violet);
-      color: var(--soft-gold-light);
-      border: 1px solid var(--soft-gold);
-      font-size: 0.66rem;
-      font-weight: 700;
-      padding: 1px 8px;
-      border-radius: 999px;
-      white-space: nowrap;
+    .pillar-card.ilju-focus {
+      border: 1.5px solid var(--accent-gold);
+      background: linear-gradient(180deg, rgba(230, 199, 134, 0.12) 0%, var(--bg-panel) 100%);
     }
 
     .pillar-role {
       font-size: 0.76rem;
-      font-weight: 700;
       color: var(--text-muted);
-      margin-bottom: 7px;
+      margin-bottom: 6px;
     }
 
-    .pillar-sipsung-top {
-      display: inline-block;
-      font-size: 0.76rem;
+    .pillar-ganji {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
       font-weight: 700;
-      color: var(--deep-violet);
-      background: var(--surface-tint);
-      padding: 2px 9px;
-      border-radius: 999px;
+      color: var(--text-white);
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+
+    .pillar-element {
+      font-size: 0.76rem;
+      color: var(--accent-gold);
+    }
+
+    /* 본문 설명 박스 */
+    .essay-box {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+      color: var(--text-white);
+    }
+
+    .essay-box h3 {
+      font-family: var(--font-serif);
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      margin-top: 22px;
       margin-bottom: 9px;
     }
 
-    .pillar-glyph-box {
-      background: #FFFFFF;
-      border: 1px solid var(--border-subtle);
-      border-radius: 11px;
-      padding: 9px 4px;
-      margin-bottom: 7px;
+    .essay-box h3:first-child {
+      margin-top: 0;
     }
 
-    .hanja-big {
-      font-family: var(--font-serif);
-      font-size: 1.55rem;
-      font-weight: 700;
-      line-height: 1.25;
-    }
-
-    .hanja-sub {
-      font-size: 0.74rem;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    .pillar-footer-meta {
-      border-top: 1px dashed var(--border-lilac);
-      padding-top: 7px;
-      margin-top: 7px;
-      font-size: 0.76rem;
-      color: var(--text-secondary);
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .pillar-footer-meta strong {
-      color: var(--deep-violet);
-    }
-
-    /* ==========================================================================
-       7. FIVE ELEMENTS CHART
-       ========================================================================== */
-    .ohaeng-panel {
-      background: var(--surface-soft);
-      border: 1px solid var(--border-subtle);
-      border-radius: 16px;
-      padding: 18px 20px;
-      margin-bottom: 18px;
-    }
-
-    .ohaeng-panel-title {
-      font-size: 0.88rem;
-      font-weight: 700;
-      color: var(--deep-violet);
+    .essay-box p {
+      font-size: 0.95rem;
+      color: var(--text-soft);
       margin-bottom: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+      line-height: 1.8;
     }
 
-    .ohaeng-row {
+    .essay-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* 게이지 바 */
+    .gauge-row {
       display: grid;
-      grid-template-columns: 72px 1fr 48px;
+      grid-template-columns: 115px 1fr 48px;
       align-items: center;
       gap: 12px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       font-size: 0.88rem;
+      color: var(--text-white);
     }
 
-    .ohaeng-row:last-child {
+    .gauge-row:last-child {
       margin-bottom: 0;
     }
 
     .bar-bg {
       height: 10px;
-      background: #E7DFF2;
+      background: rgba(255, 255, 255, 0.12);
       border-radius: 999px;
       overflow: hidden;
     }
@@ -593,438 +766,312 @@
       transition: width 0.5s ease;
     }
 
-    .c-mok { background: var(--mok); color: var(--mok); }
-    .c-hwa { background: var(--hwa); color: var(--hwa); }
-    .c-to  { background: var(--to);  color: var(--to); }
-    .c-geum{ background: var(--geum);color: var(--geum); }
-    .c-su  { background: var(--su);  color: var(--su); }
-    .bar-fill.c-mok, .bar-fill.c-hwa, .bar-fill.c-to, .bar-fill.c-geum, .bar-fill.c-su {
-      color: transparent;
-    }
-
-    /* ==========================================================================
-       8. ESSAY BOXES, CARDS & TAGS
-       ========================================================================== */
-    .essay-box {
-      padding: 22px 22px;
-      border-radius: 16px;
-      background: var(--surface-soft);
-      border: 1px solid var(--border-subtle);
-      font-size: 0.95rem;
-      color: var(--text-primary);
-    }
-
-    .essay-box h3 {
+    /* 카드 그리드 (장단점 & 신살/귀인 공용) */
+    .trait-group-title {
       font-family: var(--font-serif);
-      font-size: 1.03rem;
-      color: var(--deep-violet);
-      margin-top: 20px;
-      margin-bottom: 8px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--border-lilac);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      margin: 20px 0 12px;
       display: flex;
       align-items: center;
-      gap: 7px;
+      justify-content: space-between;
     }
 
-    .essay-box h3::before {
-      content: "✦";
-      color: var(--soft-gold);
-      font-size: 0.82rem;
-    }
-
-    .essay-box h3:first-child {
+    .trait-group-title:first-child {
       margin-top: 0;
     }
 
-    .essay-box p {
-      margin-bottom: 12px;
-      color: #2D1F42;
+    .trait-count-pill {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-soft);
     }
 
-    .essay-box p:last-child {
-      margin-bottom: 0;
-    }
-
-    .essay-box ul {
-      margin: 8px 0 12px 18px;
-    }
-
-    .essay-box li {
-      margin-bottom: 7px;
-      color: #2D1F42;
-    }
-
-    .grid-2 {
+    .trait-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 12px;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
 
-    .mini-card {
-      padding: 16px;
-      border-radius: 14px;
-      border: 1px solid var(--border-lilac);
-      background: #FFFFFF;
-      font-size: 0.9rem;
-      box-shadow: 0 4px 14px rgba(53, 32, 79, 0.03);
-    }
-
-    .mini-card h4 {
-      font-family: var(--font-serif);
-      font-size: 0.96rem;
-      margin-bottom: 6px;
-      color: var(--deep-violet);
-    }
-
-    .tag-list {
+    .trait-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 19px;
+      color: var(--text-white);
       display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 14px;
+      flex-direction: column;
+      gap: 7px;
     }
 
-    .tag {
-      display: inline-flex;
+    .trait-card.gwiin {
+      border-color: var(--border-gold);
+      background: linear-gradient(180deg, rgba(230, 199, 134, 0.11) 0%, var(--bg-panel) 100%);
+    }
+
+    .trait-card.weakness {
+      border-color: rgba(167, 139, 250, 0.35);
+      background: linear-gradient(180deg, rgba(167, 139, 250, 0.09) 0%, var(--bg-panel) 100%);
+    }
+
+    .trait-card-top {
+      display: flex;
       align-items: center;
-      gap: 5px;
-      padding: 6px 13px;
-      border-radius: 999px;
-      font-size: 0.83rem;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .trait-tag {
+      display: inline-block;
+      font-size: 0.72rem;
       font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(167, 139, 250, 0.22);
+      color: var(--text-white);
     }
 
-    .tag.gwiin {
-      background: linear-gradient(135deg, #FBF6EC, #F4E9D2);
-      color: #6E5019;
-      border: 1px solid var(--soft-gold);
+    .trait-card.gwiin .trait-tag {
+      background: rgba(230, 199, 134, 0.22);
+      color: var(--accent-gold);
     }
 
-    .tag.sinsal {
-      background: var(--surface-tint);
-      color: var(--deep-violet);
-      border: 1px solid var(--lavender);
+    .trait-pillar-loc {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 500;
     }
 
-    /* ==========================================================================
-       9. INTERACTIVE SWITCHABLE TABS (대운 & 월운 전환 UI)
-       ========================================================================== */
+    .trait-card h4 {
+      font-family: var(--font-serif);
+      font-size: 1.02rem;
+      color: var(--text-white);
+    }
+
+    .trait-card p {
+      font-size: 0.89rem;
+      color: var(--text-soft);
+      line-height: 1.72;
+    }
+
+    /* 대운 & 세운 탭 전환 */
     .switch-hint {
       font-size: 0.82rem;
       color: var(--text-muted);
       margin-bottom: 10px;
-      display: flex;
-      align-items: center;
-      gap: 5px;
     }
 
-    /* 대운 탭 버튼 그리드 */
     .daeun-tabs {
       display: grid;
-      grid-template-columns: repeat(8, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 8px;
-      margin-bottom: 16px;
-    }
-
-    .daeun-tab-btn {
-      appearance: none;
-      border: 1px solid var(--border-lilac);
-      border-radius: 12px;
-      padding: 11px 4px;
-      text-align: center;
-      background: #FFFFFF;
-      font-family: inherit;
-      cursor: pointer;
-      transition: all 0.22s ease;
-      position: relative;
-    }
-
-    .daeun-tab-btn:hover {
-      border-color: var(--deep-violet);
-      transform: translateY(-2px);
-    }
-
-    .daeun-tab-btn.active {
-      border: 1.5px solid var(--soft-gold);
-      background: linear-gradient(180deg, #35204F 0%, #4A2E6E 100%);
-      color: #FFFFFF;
-      box-shadow: 0 8px 20px rgba(53, 32, 79, 0.24);
-      transform: translateY(-2px);
-    }
-
-    .daeun-tab-btn .daeun-age {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      margin-bottom: 3px;
-      font-weight: 600;
-    }
-
-    .daeun-tab-btn.active .daeun-age {
-      color: var(--soft-gold-light);
-    }
-
-    .daeun-tab-btn .daeun-ganji {
-      font-family: var(--font-serif);
-      font-size: 1.08rem;
-      font-weight: 700;
-    }
-
-    .daeun-tab-btn .daeun-ganji span {
-      background: transparent !important;
-    }
-
-    .daeun-tab-btn.active .daeun-ganji span {
-      color: #FFFFFF !important;
-    }
-
-    .daeun-tab-btn .hanja-sub {
-      font-size: 0.72rem;
-    }
-
-    .daeun-tab-btn.active .hanja-sub {
-      color: var(--silver-lilac);
-    }
-
-    .curr-badge {
-      display: inline-block;
-      font-size: 0.65rem;
-      background: rgba(197, 166, 106, 0.25);
-      color: #6E5019;
-      padding: 1px 5px;
-      border-radius: 4px;
-      margin-top: 3px;
-      font-weight: 700;
-    }
-
-    .daeun-tab-btn.active .curr-badge {
-      background: rgba(255, 255, 255, 0.18);
-      color: var(--soft-gold-light);
-    }
-
-    /* 월운 탭 버튼 그리드 */
-    .month-tabs {
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      gap: 7px;
-      margin-top: 10px;
       margin-bottom: 14px;
     }
 
-    .month-tab-btn {
+    .daeun-btn {
       appearance: none;
-      background: #FFFFFF;
-      border: 1px solid var(--border-lilac);
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 11px 6px;
+      color: var(--text-white);
+      font-family: inherit;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.2s ease;
+    }
+
+    .daeun-btn .age-lbl {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+
+    .daeun-btn .ganji-lbl {
+      font-family: var(--font-serif);
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text-white);
+      margin-top: 2px;
+    }
+
+    .daeun-btn.active {
+      background: var(--bg-elevated);
+      border-color: var(--accent-gold);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .daeun-btn.active .age-lbl {
+      color: var(--accent-gold);
+    }
+
+    .month-tabs {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+      margin: 12px 0;
+    }
+
+    .month-btn {
+      appearance: none;
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
       border-radius: 10px;
       padding: 9px 4px;
+      color: var(--text-white);
       font-family: inherit;
       font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--deep-violet);
+      font-weight: 500;
       cursor: pointer;
       transition: all 0.2s ease;
-      text-align: center;
     }
 
-    .month-tab-btn span.sub-ganji {
-      display: block;
-      font-size: 0.72rem;
-      font-weight: 400;
-      color: var(--text-muted);
-      margin-top: 1px;
+    .month-btn.active {
+      background: var(--bg-elevated);
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+      font-weight: 700;
     }
 
-    .month-tab-btn:hover {
-      border-color: var(--deep-violet);
-      background: #FAF7FE;
-    }
-
-    .month-tab-btn.active {
-      background: linear-gradient(135deg, #35204F 0%, #4E3173 100%);
-      color: #FFFFFF;
-      border-color: var(--soft-gold);
-      box-shadow: 0 6px 16px rgba(53, 32, 79, 0.2);
-    }
-
-    .month-tab-btn.active span.sub-ganji {
-      color: var(--soft-gold-light);
-    }
-
-    /* 전환되는 상세 패널 */
     .switch-panel {
-      background: #FFFFFF;
-      border: 1.5px solid var(--border-lilac);
-      border-radius: 14px;
-      padding: 18px 20px;
-      box-shadow: 0 6px 18px rgba(53, 32, 79, 0.05);
-      animation: panelSwitch 0.28s ease forwards;
+      background: var(--bg-elevated);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 16px;
+      padding: 20px 22px;
+      color: var(--text-white);
+      animation: panelFade 0.25s ease forwards;
     }
 
-    .switch-panel-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 10px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border-subtle);
+    @keyframes panelFade {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
-    .switch-panel-title {
+    .switch-panel h4 {
       font-family: var(--font-serif);
       font-size: 1.04rem;
-      font-weight: 700;
-      color: var(--deep-violet);
-    }
-
-    .switch-panel-pill {
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--deep-violet);
-      background: var(--surface-tint);
-      padding: 3px 10px;
-      border-radius: 999px;
+      color: var(--accent-gold);
+      margin-bottom: 10px;
     }
 
     .switch-panel p {
       font-size: 0.94rem;
-      color: #2D1F42;
+      color: var(--text-soft);
       margin-bottom: 10px;
+      line-height: 1.75;
     }
 
     .switch-panel p:last-child {
       margin-bottom: 0;
     }
 
-    /* QnA Highlight Box */
-    .qna-highlight {
-      background: linear-gradient(135deg, #F5EFFC 0%, #EFE6FA 100%);
-      border: 1.5px solid var(--lavender);
-      padding: 22px;
+    /* 월별 상세 포인트 그리드 */
+    .month-detail-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .month-detail-item {
+      background: rgba(14, 11, 22, 0.38);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 0.9rem;
+      color: var(--text-soft);
+      line-height: 1.68;
+    }
+
+    .month-detail-item strong {
+      display: inline-block;
+      color: var(--accent-gold);
+      font-weight: 600;
+      margin-right: 6px;
+    }
+
+    /* 맞춤 QnA 박스 */
+    .qna-box {
+      background: linear-gradient(135deg, rgba(167, 139, 250, 0.16) 0%, rgba(230, 199, 134, 0.12) 100%);
+      border: 1px solid var(--border-gold);
       border-radius: 18px;
-      font-size: 0.95rem;
-      box-shadow: var(--shadow-glow);
+      padding: 24px;
+      color: var(--text-white);
     }
 
-    .qna-highlight h3 {
+    .qna-box h3 {
       font-family: var(--font-serif);
-      color: var(--deep-violet);
-      margin-top: 14px;
-      margin-bottom: 8px;
       font-size: 1.05rem;
+      color: var(--accent-gold);
+      margin-bottom: 12px;
     }
 
-    .qna-highlight h3:first-child {
-      margin-top: 0;
+    .qna-box p {
+      font-size: 0.95rem;
+      color: var(--text-white);
+      margin-bottom: 12px;
+      line-height: 1.78;
     }
 
-    .qna-highlight p {
-      margin-bottom: 11px;
-      color: var(--text-primary);
-    }
-
-    .qna-highlight p:last-child {
+    .qna-box p:last-child {
       margin-bottom: 0;
     }
 
-    /* ==========================================================================
-       10. MOBILE & RESPONSIVE MEDIA QUERIES
-       ========================================================================== */
-    @media (max-width: 768px) {
-      body {
-        padding-bottom: 64px;
-        line-height: 1.72;
-      }
-      .hero-banner {
-        padding: 44px 16px 68px;
-      }
-      .container {
-        margin-top: -36px;
-        padding: 0 12px;
-      }
-      .card {
-        padding: 22px 16px;
-        border-radius: 20px;
-        margin-bottom: 18px;
-      }
+    @media (max-width: 720px) {
       .form-grid {
         grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
       }
-      .form-group.span-2 {
-        grid-column: span 2;
-      }
-      .pillars-cards-grid {
+      .pillars-grid {
         grid-template-columns: repeat(2, 1fr);
-        gap: 14px 10px;
       }
-      .grid-2 {
+      .trait-grid, .level-grid {
         grid-template-columns: 1fr;
       }
       .daeun-tabs {
         grid-template-columns: repeat(4, 1fr);
-        gap: 7px;
       }
       .month-tabs {
         grid-template-columns: repeat(4, 1fr);
-        gap: 6px;
       }
-      .essay-box {
-        padding: 18px 16px;
-        font-size: 0.93rem;
-      }
-      .switch-panel {
-        padding: 16px 15px;
-      }
-      .toc-links {
-        flex-wrap: nowrap;
-        overflow-x: auto;
-        padding-bottom: 4px;
-        -webkit-overflow-scrolling: touch;
-      }
-      .toc-links a {
-        flex-shrink: 0;
-      }
-    }
-
-    @media (max-width: 400px) {
-      .month-tabs {
-        grid-template-columns: repeat(3, 1fr);
-      }
-      .hanja-big {
-        font-size: 1.4rem;
+      .gauge-row {
+        grid-template-columns: 100px 1fr 42px;
+        font-size: 0.82rem;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- HERO SECTION -->
+  <!-- 화면 전환 로딩 오버레이 -->
+  <div id="transitionOverlay" class="transition-overlay">
+    <div class="orbit-spinner"></div>
+    <div class="transition-text">운명의 기록을 해석하고 있습니다</div>
+    <div class="transition-sub">DESTINY ARCHIVE · ANALYZING</div>
+  </div>
+
+  <!-- HERO HEADER -->
   <header class="hero-banner">
-    <div class="hero-inner">
-      <div class="brand-eyebrow">
-        <span>✦</span> ASTRAL MYSTIC · 천문명리 <span>✦</span>
-      </div>
-      <h1 class="hero-title">별빛과 음양오행이 기록한 당신의 운명 지도</h1>
-      <p class="hero-subtitle">
-        타고난 사주 원국과 지장간, 신살과 귀인, 재물·연애운부터
-        대운과 2026·2027년 세운까지 깊이 있는 명리학 리포트로 만나보세요.
-      </p>
-      <div class="hero-divider">
-        <span class="line"></span>
-        <span>☽ ✦ ☾</span>
-        <span class="line"></span>
-      </div>
-    </div>
+    <div class="brand-eyebrow">✦ DESTINY ARCHIVE · 운명 아카이브 ✦</div>
+    <h1 class="hero-title">사주 원국에 담긴 당신의 고유한 서사</h1>
+    <p class="hero-subtitle">
+      정통 명리학의 원리를 바탕으로 타고난 기질과 재물·인연의 흐름,
+      그리고 2026·2027년의 운세 지도를 명쾌하게 풀어드립니다.
+    </p>
   </header>
 
   <main class="container">
-    <!-- INPUT SECTION -->
-    <section class="card">
-      <div class="input-card-header">
+    <!-- VIEW 1: INPUT SECTION -->
+    <section id="inputView" class="card view-stage view-visible">
+      <div class="card-header">
         <h2>✦ 생년월일시 입력</h2>
-        <span>양력 · 음력(평달/윤달) 지원 정밀 만세력</span>
+        <span>양력 · 음력(평달/윤달) 정밀 계산</span>
       </div>
 
       <form id="sajuForm">
@@ -1039,18 +1086,18 @@
           </div>
           <div class="form-group">
             <label for="year">태어난 연도</label>
-            <input type="number" id="year" min="1900" max="2100" value="1995" required />
+            <input type="number" id="year" min="1900" max="2100" placeholder="예: 1995" required />
           </div>
           <div class="form-group">
-            <label for="month">태어난 월 (1~12)</label>
-            <input type="number" id="month" min="1" max="12" value="5" required />
+            <label for="month">태어난 월</label>
+            <input type="number" id="month" min="1" max="12" placeholder="예: 5" required />
           </div>
           <div class="form-group">
-            <label for="day">태어난 일 (1~31)</label>
-            <input type="number" id="day" min="1" max="31" value="15" required />
+            <label for="day">태어난 일</label>
+            <input type="number" id="day" min="1" max="31" placeholder="예: 15" required />
           </div>
           <div class="form-group span-2">
-            <label for="gender">성별 (대운·배우자운 산출)</label>
+            <label for="gender">성별</label>
             <select id="gender">
               <option value="M">남성</option>
               <option value="F">여성</option>
@@ -1058,144 +1105,117 @@
           </div>
           <div class="form-group">
             <label for="hour">태어난 시 (0~23)</label>
-            <input type="number" id="hour" min="0" max="23" value="14" required />
+            <input type="number" id="hour" min="0" max="23" placeholder="예: 14" required />
           </div>
           <div class="form-group">
             <label for="minute">태어난 분 (0~59)</label>
-            <input type="number" id="minute" min="0" max="59" value="0" required />
+            <input type="number" id="minute" min="0" max="59" placeholder="예: 30" required />
           </div>
           <div class="form-group full">
             <label class="checkbox-row" for="unknownTime">
               <input type="checkbox" id="unknownTime" />
-              <span>태어난 시간을 모름 (시주 제외 6글자 중심 정밀 분석)</span>
+              <span>태어난 시간을 모름 (시주를 제외하고 분석)</span>
             </label>
           </div>
           <div class="form-group full">
-            <label for="userQuestion">궁금한 질문이나 현재 고민 (선택)</label>
-            <textarea id="userQuestion" placeholder="예: 올해 이직이나 창업을 해도 될까요? / 미래 배우자는 어떤 사람일까요?"></textarea>
+            <label for="userQuestion">현재 고민이나 궁금한 질문 (선택)</label>
+            <textarea id="userQuestion" placeholder="예: 올해 이직을 준비해도 될까요? / 나와 잘 맞는 배우자는 어떤 사람인가요?"></textarea>
           </div>
         </div>
-        <button type="submit" class="submit-btn">
-          <span>✦</span> 나의 사주팔자 심층 감정서 열기 <span>✦</span>
-        </button>
+        <button type="submit" class="submit-btn">✦ 사주 감정서 열기</button>
       </form>
     </section>
 
-    <!-- RESULT REPORT SECTION -->
-    <section id="result" class="card">
+    <!-- VIEW 2: RESULT REPORT -->
+    <section id="resultView" class="card view-stage view-hidden">
+      <div class="top-action-bar">
+        <button type="button" id="backToInputBtn" class="back-btn">← 생년월일 다시 입력</button>
+        <span style="font-size:0.8rem; color:var(--text-muted);">DESTINY ARCHIVE</span>
+      </div>
+
       <div class="report-header" id="reportHeader"></div>
 
-      <div class="toc-box">
-        <div class="toc-title">✦ 감정서 목차 바로가기 (좌우 스크롤)</div>
-        <div class="toc-links">
-          <a href="#sec1">1. 사주 원국 & 오행</a>
-          <a href="#sec2">2. 일주 & 성격</a>
-          <a href="#sec3">3. 십성 & 적성</a>
-          <a href="#sec4">4. 십이운성</a>
-          <a href="#sec5">5. 보유 신살</a>
-          <a href="#sec6">6. 길신 & 귀인</a>
-          <a href="#sec7">7. 재물운</a>
-          <a href="#sec8">8. 연애 & 배우자</a>
-          <a href="#sec9">9. 건강운</a>
-          <a href="#sec10">10. 10년 주기 대운</a>
-          <a href="#sec11">11. 2026·2027 연운·삼재</a>
-          <a href="#sec12">12. 질문 답변</a>
-        </div>
-      </div>
+      <!-- 인생 난이도 스코어 & 직관 해시태그 카드 -->
+      <div class="difficulty-card" id="difficultyCard"></div>
 
-      <!-- 1. 나의 사주팔자 & 상세분석 -->
+      <nav class="toc-nav">
+        <a href="#sec1">1. 사주 원국 & 오행</a>
+        <a href="#sec2">2. 일주 & 성격 장단점</a>
+        <a href="#sec3">3. 십성 역량 분석</a>
+        <a href="#sec4">4. 귀인 & 특수 신살</a>
+        <a href="#sec5">5. 재물운 & 자산 전략</a>
+        <a href="#sec6">6. 연애운 & 배우자상</a>
+        <a href="#sec7">7. 10년 주기 대운</a>
+        <a href="#sec8">8. 2026·2027 세운</a>
+        <a href="#sec9">9. 맞춤 고민 해답</a>
+      </nav>
+
+      <!-- 1. 사주 원국 & 오행 -->
       <div class="section-block" id="sec1">
-        <h2 class="section-title"><span class="badge-num">1</span> 나의 사주팔자 & 오행·합충 상세분석</h2>
-        <div id="pillarsTableWrap"></div>
-        <div class="ohaeng-panel">
-          <div class="ohaeng-panel-title">
-            <span>✦ 오행(五行) 에너지 분포 밸런스</span>
-            <span style="font-size:0.76rem; color:var(--text-muted); font-weight:400;">목 · 화 · 토 · 금 · 수</span>
-          </div>
-          <div id="ohaengBox"></div>
-        </div>
-        <div class="essay-box" id="basicDetailBox"></div>
+        <h2 class="section-title"><span class="section-num">1</span> 사주 원국과 오행 균형</h2>
+        <div class="pillars-grid" id="pillarsGrid"></div>
+        <div class="essay-box" id="ohaengChartBox"></div>
+        <div class="essay-box" id="ohaengExplainBox"></div>
       </div>
 
-      <!-- 2. 일주 분석 & 성격적 특성 -->
+      <!-- 2. 일주와 본연의 기질 & 성격 장단점 카드 -->
       <div class="section-block" id="sec2">
-        <h2 class="section-title"><span class="badge-num">2</span> 일주(日柱) 정밀 분석 & 성격적 특성</h2>
+        <h2 class="section-title"><span class="section-num">2</span> 일주(日柱)와 본연의 기질 · 성격 장단점</h2>
         <div class="essay-box" id="iljuBox"></div>
+        <div id="personalityCardsContainer"></div>
       </div>
 
-      <!-- 3. 십성 분석 -->
+      <!-- 3. 십성 역량 분석 -->
       <div class="section-block" id="sec3">
-        <h2 class="section-title"><span class="badge-num">3</span> 십성(十星) 구조 및 직업·사회적 성향</h2>
-        <div class="grid-2" id="sipsungGrid"></div>
-        <div class="essay-box" id="sipsungDetailBox"></div>
+        <h2 class="section-title"><span class="section-num">3</span> 십성(十星)으로 본 사회적 무기와 적성</h2>
+        <div class="essay-box" id="sipsungChartBox"></div>
+        <div class="essay-box" id="sipsungExplainBox"></div>
       </div>
 
-      <!-- 4. 십이운성 분석 -->
+      <!-- 4. 신살과 길신·귀인 -->
       <div class="section-block" id="sec4">
-        <h2 class="section-title"><span class="badge-num">4</span> 십이운성(十二運星) 생애 주기 에너지 분석</h2>
-        <div class="grid-2" id="unsungGrid"></div>
-        <div class="essay-box" id="unsungDetailBox"></div>
+        <h2 class="section-title"><span class="section-num">4</span> 만세력 길신·귀인과 특수 신살 분석</h2>
+        <div id="traitContainer"></div>
       </div>
 
-      <!-- 5. 신살 분석 (본인 보유 신살만 표시) -->
+      <!-- 5. 재물운 -->
       <div class="section-block" id="sec5">
-        <h2 class="section-title"><span class="badge-num">5</span> 내가 가진 신살(神殺) 심층 분석</h2>
-        <div class="tag-list" id="sinsalTags"></div>
-        <div class="essay-box" id="sinsalDetailBox"></div>
-      </div>
-
-      <!-- 6. 귀인 분석 -->
-      <div class="section-block" id="sec6">
-        <h2 class="section-title"><span class="badge-num">6</span> 길신 및 귀인(貴人) 정밀 분석</h2>
-        <div class="tag-list" id="gwiinTags"></div>
-        <div class="essay-box" id="gwiinDetailBox"></div>
-      </div>
-
-      <!-- 7. 타고난 재물운 -->
-      <div class="section-block" id="sec7">
-        <h2 class="section-title"><span class="badge-num">7</span> 타고난 재물운 & 자산 증식 전략</h2>
+        <h2 class="section-title"><span class="section-num">5</span> 재물운과 자산 증식 방향</h2>
         <div class="essay-box" id="wealthBox"></div>
       </div>
 
-      <!-- 8. 연애운 & 배우자 -->
-      <div class="section-block" id="sec8">
-        <h2 class="section-title"><span class="badge-num">8</span> 연애운 & 미래 배우자 심층 분석</h2>
+      <!-- 6. 연애운 & 배우자 -->
+      <div class="section-block" id="sec6">
+        <h2 class="section-title"><span class="section-num">6</span> 연애운과 인연이 깊은 배우자상</h2>
         <div class="essay-box" id="loveBox"></div>
       </div>
 
-      <!-- 9. 건강운 -->
-      <div class="section-block" id="sec9">
-        <h2 class="section-title"><span class="badge-num">9</span> 오행 체질 및 건강 관리법</h2>
-        <div class="essay-box" id="healthBox"></div>
-      </div>
-
-      <!-- 10. 대운 (클릭 전환 UI) -->
-      <div class="section-block" id="sec10">
-        <h2 class="section-title"><span class="badge-num">10</span> 10년 주기 대운(大運) 흐름과 인생의 변곡점</h2>
-        <div class="switch-hint">✦ 확인하고 싶은 대운 시기를 선택하면 상세 풀이가 전환됩니다.</div>
+      <!-- 7. 10년 주기 대운 -->
+      <div class="section-block" id="sec7">
+        <h2 class="section-title"><span class="section-num">7</span> 10년 주기 대운(大運)의 흐름</h2>
+        <div class="switch-hint">✦ 확인하고 싶은 나이대 구간을 선택하면 상세 풀이가 전환됩니다.</div>
         <div class="daeun-tabs" id="daeunTabs"></div>
-        <div id="daeunSwitchPanel"></div>
+        <div id="daeunPanel"></div>
       </div>
 
-      <!-- 11. 2026년 & 2027년 연운과 삼재 (월운 클릭 전환 UI) -->
-      <div class="section-block" id="sec11">
-        <h2 class="section-title"><span class="badge-num">11</span> 2026년(병오년) · 2027년(정미년) 연운과 삼재</h2>
-
-        <div class="essay-box" id="yearLuckBox"></div>
-        <div class="switch-hint" style="margin-top: 14px;">✦ 2026년 월별 운세 — 원하는 달을 선택하세요.</div>
+      <!-- 8. 2026 & 2027 세운 -->
+      <div class="section-block" id="sec8">
+        <h2 class="section-title"><span class="section-num">8</span> 2026년(병오년) · 2027년(정미년) 세운 흐름</h2>
+        <div class="essay-box" id="seun2026Box"></div>
+        <div class="switch-hint">✦ 2026년 월별 상세 운세 — 궁금한 달을 선택해 보세요.</div>
         <div class="month-tabs" id="monthTabs2026"></div>
         <div id="monthPanel2026"></div>
 
-        <div class="essay-box" id="yearLuckBox2027" style="margin-top: 24px;"></div>
-        <div class="switch-hint" style="margin-top: 14px;">✦ 2027년 월별 운세 — 원하는 달을 선택하세요.</div>
+        <div class="essay-box" id="seun2027Box" style="margin-top: 22px;"></div>
+        <div class="switch-hint">✦ 2027년 월별 상세 운세 — 궁금한 달을 선택해 보세요.</div>
         <div class="month-tabs" id="monthTabs2027"></div>
         <div id="monthPanel2027"></div>
       </div>
 
-      <!-- 12. 질문에 대한 답변 -->
-      <div class="section-block" id="sec12">
-        <h2 class="section-title"><span class="badge-num">12</span> 질문에 대한 맞춤 사주 답변</h2>
-        <div class="qna-highlight" id="qnaBox"></div>
+      <!-- 9. 맞춤 고민 해답 -->
+      <div class="section-block" id="sec9">
+        <h2 class="section-title"><span class="section-num">9</span> 질문에 대한 명리학적 해답</h2>
+        <div class="qna-box" id="qnaBox"></div>
       </div>
     </section>
   </main>
@@ -1209,10 +1229,6 @@
     const JIJI_HANJA = ["子", "丑", "寅", "卯", "辰", "巳", "午", "未", "申", "酉", "戌", "亥"];
     const JIJI_OHAENG = ["수", "토", "목", "목", "토", "화", "화", "토", "금", "금", "토", "수"];
     const JIJI_BONGI = [9, 5, 0, 1, 4, 2, 3, 5, 6, 7, 4, 8];
-    const JIJANGGAN_TEXT = [
-      "임·계", "계·신·기", "무·병·갑", "갑·을", "을·계·무", "무·경·병",
-      "병·기·정", "정·을·기", "무·임·경", "경·신", "신·정·무", "무·갑·임"
-    ];
     const ZODIAC = ["쥐", "소", "호랑이", "토끼", "용", "뱀", "말", "양", "원숭이", "닭", "개", "돼지"];
 
     const JEOLGI_DATES = [
@@ -1220,35 +1236,23 @@
       [7, 7], [8, 8], [9, 8], [10, 8], [11, 7], [12, 7]
     ];
 
-    const OHAENG_CLASS = {
-      "목": "c-mok",
-      "화": "c-hwa",
-      "토": "c-to",
-      "금": "c-geum",
-      "수": "c-su"
-    };
-
     const OHAENG_ORDER = ["목", "화", "토", "금", "수"];
 
-    // 음력(평달/윤달) -> 양력 변환 함수
+    function mod(n, m) {
+      return ((n % m) + m) % m;
+    }
+
     function lunarToSolar(lunarYear, lunarMonth, lunarDay, isLeap) {
       const fmt = new Intl.DateTimeFormat("ko-KR-u-ca-chinese", {
-        year: "numeric",
-        month: "numeric",
-        day: "numeric",
-        timeZone: "Asia/Seoul"
+        year: "numeric", month: "numeric", day: "numeric", timeZone: "Asia/Seoul"
       });
-
       const startUtc = Date.UTC(lunarYear, 0, 15);
       const endUtc = Date.UTC(lunarYear + 1, 2, 15);
 
       for (let t = startUtc; t <= endUtc; t += 86400000) {
         const d = new Date(t);
         const parts = fmt.formatToParts(d);
-        let mVal = 0;
-        let dVal = 0;
-        let leapFlag = false;
-
+        let mVal = 0, dVal = 0, leapFlag = false;
         for (const p of parts) {
           if (p.type === "month") {
             leapFlag = p.value.includes("윤");
@@ -1257,200 +1261,407 @@
             dVal = parseInt(p.value.replace(/[^0-9]/g, ""), 10);
           }
         }
-
         const approxSolarYear = d.getUTCFullYear();
         const inferredLunarYear = (d.getUTCMonth() === 0 && mVal >= 11) ? approxSolarYear - 1 : approxSolarYear;
-
-        if (
-          inferredLunarYear === lunarYear &&
-          mVal === lunarMonth &&
-          dVal === lunarDay &&
-          leapFlag === isLeap
-        ) {
-          return {
-            year: d.getUTCFullYear(),
-            month: d.getUTCMonth() + 1,
-            day: d.getUTCDate()
-          };
+        if (inferredLunarYear === lunarYear && mVal === lunarMonth && dVal === lunarDay && leapFlag === isLeap) {
+          return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() };
         }
       }
       return null;
     }
 
-    const ILGAN_DEEP = {
+    const ILGAN_INSIGHT = {
       "갑": {
-        metaphor: "하늘을 향해 곧게 뻗어 올라가는 거대한 거목(巨木)",
-        core: "갑목은 봄의 시작을 알리는 우두머리 기운으로, 굽히기보다 부러질지언정 자신의 소신과 자존심을 지키는 강직함이 있습니다. 새로운 판을 짜고 남들이 가지 않은 길을 개척하는 리더십이 뛰어나며, 정직하고 뒤끝이 없는 대장부형 기질입니다.",
-        shadow: "다만 자존심이 너무 강해 타인의 조언을 쉽게 받아들이지 못하거나, 융통성이 부족해 주변과 마찰을 빚을 때가 있습니다. 때로는 유연하게 굽힐 줄 아는 지혜가 운을 크게 열어줍니다.",
-        personality: "겉과 속이 일치하는 직진형 성격입니다. 꼼수를 부릴 줄 모르고 정공법을 선호하며, 맡은 일에는 책임감이 투철합니다. 자율성이 보장될 때 최고의 능률을 발휘하며 약자를 보호하려는 정의감이 강합니다."
+        symbol: "하늘을 향해 곧게 뻗은 거목(甲木)",
+        tags: ["#타고난_개척자", "#강철_추진력"],
+        summary: "자기만의 신념과 추진력으로 새로운 판을 개척하는 리더형 기질입니다.",
+        strength: "한번 목표를 정하면 끝까지 밀고 나가는 추진력과 꺾이지 않는 자존심을 지녔습니다. 꼼수나 편법을 부리기보다 정직하고 투명하게 승부하며, 주도권을 쥐고 스스로 판을 기획할 때 최고의 역량을 발휘합니다. 위기 상황에서도 앞장서서 방향을 제시하는 타고난 리더십과 책임감이 돋보입니다.",
+        balance: "자존심이 강해 힘든 내색을 잘 하지 않고 혼자 모든 짐을 짊어지려는 경향이 있습니다. 때로는 주변의 현실적인 조언을 수용하고 유연하게 한 발 물러설 줄 알면, 불필요한 마찰을 줄이고 훨씬 더 큰 사회적 성취를 얻습니다.",
+        prosCards: [
+          {
+            badge: "성격 장점 ① · 리더십",
+            loc: "일간 갑목(甲木) 본연",
+            title: "앞장서서 판을 여는 추진력과 결단력",
+            desc: "남들이 망설일 때 가장 먼저 깃발을 꽂고 나아가는 개척자 기질이 있습니다. 꼼수를 부리지 않는 정정당당한 태도 덕분에 조직과 모임에서 자연스럽게 중심 역할을 맡게 됩니다."
+          },
+          {
+            badge: "성격 장점 ② · 신념",
+            loc: "외적 행동 패턴",
+            title: "목표 지향적 집중력과 한결같은 책임감",
+            desc: "한 번 옳다고 믿고 시작한 일에는 끝까지 책임을 다하는 강단이 있습니다. 어려움이 닥쳐도 쉽게 꺾이지 않고 정면으로 돌파하며 큰 성장을 이끌어냅니다."
+          }
+        ],
+        consCards: [
+          {
+            badge: "보완할 단점 ① · 자존심",
+            loc: "주의해야 할 성향",
+            title: "융통성 부족과 혼자 짊어지려는 고집",
+            desc: "자존심이 강해 힘든 내색이나 도움을 요청하는 것을 어려워합니다. 때로는 굽힐 줄 모르는 직진 성향이 주변과 불필요한 마찰을 일으킬 수 있으므로 의식적인 유연함이 필요합니다."
+          },
+          {
+            badge: "보완할 단점 ② · 조급함",
+            loc: "개운 처방 포인트",
+            title: "초반 과열과 디테일 점검 소홀",
+            desc: "큰 방향을 잡는 데는 탁월하지만 세부적인 실무나 마무리를 놓칠 수 있습니다. 중요한 결정을 내리기 전 꼼꼼한 실무 파트너의 의견을 한 번 더 확인하면 실수를 완벽히 줄일 수 있습니다."
+          }
+        ]
       },
       "을": {
-        metaphor: "바람에 흔들려도 결코 꺾이지 않는 생명력의 화초와 덩굴(花草)",
-        core: "을목은 환경 적응력과 생존 본능이 탁월한 유연한 지성인입니다. 겉으로는 온화하고 부드러워 보이지만 내면에는 목표를 향해 끝까지 파고드는 강인한 집념이 숨어 있습니다.",
-        shadow: "주변 환경이나 타인의 시선에 민감해 속으로 스트레스를 삭이거나 결정을 내릴 때 망설이는 경향이 있습니다. 스스로 중심을 잡는 주체성을 키우면 어떤 환경에서도 꽃을 피웁니다.",
-        personality: "부드러운 카리스마와 뛰어난 눈치, 친화력을 겸비했습니다. 상대방의 기분을 잘 헤아려 갈등을 원만하게 봉합하는 외교관 기질이 있으며 생활력과 끈기가 대단합니다."
+        symbol: "바람에도 꺾이지 않는 강인한 화초(乙木)",
+        tags: ["#외유내강_끝판왕", "#눈치백단_전략가"],
+        summary: "부드러운 친화력 속에 단단한 집념과 현실 감각을 품은 외유내강형 기질입니다.",
+        strength: "사람의 마음을 읽는 눈치가 빠르고 어떤 낯선 환경에서도 유연하게 적응하는 생존력이 탁월합니다. 정면으로 부딪혀 에너지를 소모하기보다 상황을 영리하게 내 편으로 만드는 외교적 감각과 끝까지 버텨내는 끈기가 매우 뛰어납니다.",
+        balance: "타인의 시선이나 주변 분위기를 지나치게 배려하다 정작 내 속마음과 욕구를 눌러 담을 때가 있습니다. 스스로의 기준을 명확히 세우고 필요한 순간에는 단호하게 선을 그을 줄 알면 운이 한층 시원하게 트입니다.",
+        prosCards: [
+          {
+            badge: "성격 장점 ① · 적응력",
+            loc: "일간 을목(乙木) 본연",
+            title: "어떤 환경에서도 살아남는 유연한 외교력",
+            desc: "상대의 감정과 분위기를 빠르게 파악하여 부드럽게 관계를 풀어내는 능력이 탁월합니다. 정면충돌 없이 상황을 유리하게 조율하는 현실 감각이 뛰어납니다."
+          },
+          {
+            badge: "성격 장점 ② · 끈기",
+            loc: "외유내강 에너지",
+            title: "겉은 부드럽지만 속은 단단한 집념과 생존력",
+            desc: "바람에 흔들릴지언정 절대 부러지지 않는 잡초 같은 강인함을 지녔습니다. 한 번 목표를 품으면 현실적인 방법을 총동원해 기어코 성취해 내는 끈기가 있습니다."
+          }
+        ],
+        consCards: [
+          {
+            badge: "보완할 단점 ① · 눈치",
+            loc: "주의해야 할 성향",
+            title: "타인 시선 의식과 속마음 억누르기",
+            desc: "주변 분위기와 타인의 기분을 지나치게 살피다 정작 본인의 욕구나 거절 의사를 제때 표현하지 못할 때가 있습니다. 건강한 자기표현 연습이 스트레스를 크게 줄여줍니다."
+          },
+          {
+            badge: "보완할 단점 ② · 우유부단",
+            loc: "개운 처방 포인트",
+            title: "상황에 따른 기준 흔들림과 잔걱정",
+            desc: "여러 사람의 입장을 모두 고려하다 보니 결정적인 순간에 선택이 늦어질 수 있습니다. 나만의 핵심 원칙 3가지를 미리 정해두면 훨씬 빠르고 명쾌하게 움직일 수 있습니다."
+          }
+        ]
       },
       "병": {
-        metaphor: "온 세상을 차별 없이 비추는 뜨거운 태양(太陽)",
-        core: "병화는 공명정대하고 열정적이며 숨김이 없는 투명한 성품입니다. 어디를 가나 존재감이 뚜렷하고 주변 사람들에게 활력과 영감을 불어넣는 분위기 메이커입니다.",
-        shadow: "감정과 생각이 얼굴에 그대로 드러나 손해를 보거나, 초반 열정에 비해 뒷심이 약해질 수 있습니다. 한 템포 쉬어가며 디테일을 점검하는 습관이 성공의 열쇠입니다.",
-        personality: "밝고 명랑하며 뒤끝이 전혀 없는 호탕한 성격입니다. 솔직해서 주변에 사람이 잘 모이며, 칭찬과 인정을 받으면 물불 가리지 않고 에너지를 쏟습니다."
+        symbol: "세상을 환하게 비추는 한낮의 태양(丙火)",
+        tags: ["#분위기_메이커", "#숨김없는_열정파"],
+        summary: "숨김없는 솔직함과 뜨거운 열정으로 주변에 활력을 불어넣는 분위기 메이커입니다.",
+        strength: "뒤끝 없이 시원시원하고 공명정대한 성품을 지녔습니다. 어디를 가나 자연스럽게 시선을 모으는 존재감이 뚜렷하며, 사람들의 마음을 움직이는 표현력과 긍정적인 에너지가 매우 강해 주변에 활기를 불어넣습니다.",
+        balance: "감정이나 생각이 얼굴과 말에 그대로 드러나 의도치 않게 손해를 보거나, 초반의 뜨거운 열정에 비해 후반 마무리 집중력이 다소 떨어질 수 있습니다. 페이스 조절과 디테일 점검만 보완하면 탁월한 영향력을 발휘합니다.",
+        prosCards: [
+          {
+            badge: "성격 장점 ① · 카리스마",
+            loc: "일간 병화(丙火) 본연",
+            title: "어디서나 빛나는 존재감과 긍정 에너지",
+            desc: "한낮의 태양처럼 주변을 환하게 밝히는 활력과 추진력이 있습니다. 솔직하고 뒤끝 없는 공명정대한 태도 덕분에 사람을 끌어모으는 매력이 뛰어납니다."
+          },
+          {
+            badge: "성격 장점 ② · 표현력",
+            loc: "외적 행동 패턴",
+            title: "사람의 마음을 움직이는 설득력과 직관",
+            desc: "자신의 비전과 생각을 명쾌하고 열정적으로 전달하는 능력이 탁월합니다. 기획·발표·리더십 자리에서 대중의 시선과 신뢰를 빠르게 사로잡습니다."
+          }
+        ],
+        consCards: [
+          {
+            badge: "보완할 단점 ① · 솔직함",
+            loc: "주의해야 할 성향",
+            title: "감정 노출과 성급한 직설 화법",
+            desc: "속마음과 감정 기복이 표정이나 말투에 그대로 드러나 의도치 않게 손해를 보거나 오해를 살 수 있습니다. 감정이 올라올 때는 5초만 숨을 고른 뒤 말하는 습관이 유리합니다."
+          },
+          {
+            badge: "보완할 단점 ② · 페이스",
+            loc: "개운 처방 포인트",
+            title: "초반 과열 후 급격한 에너지 소진",
+            desc: "시작할 때 에너지를 한꺼번에 쏟아붓는 경향이 있어 후반 마무리 집중력이 약해질 수 있습니다. 장기 프로젝트일수록 일정과 체력을 잘게 나누어 관리하는 것이 핵심입니다."
+          }
+        ]
       },
       "정": {
-        metaphor: "어둠을 밝히는 따뜻한 촛불이자 밤하늘의 별빛(燈燭)",
-        core: "정화는 섬세하고 예리한 직관력, 그리고 깊은 감수성과 헌신적인 따뜻함을 지녔습니다. 내면에는 누구보다 뜨거운 열정과 집중력을 품고 있어 전문 분야에서 독보적인 빛을 발합니다.",
-        shadow: "생각이 너무 많아 걱정을 사서 하거나 마음속에 서운함을 쌓아둘 수 있습니다. 내면의 에너지를 창작이나 전문 기술로 승화시킬 때 가장 큰 성취를 이룹니다.",
-        personality: "다정다감하고 예의 바르며 타인의 아픔에 깊이 공감하는 따뜻한 성격입니다. 동시에 치밀하게 상황을 분석하고 통찰하는 예리함을 지녔습니다."
+        symbol: "어둠 속에서도 빛을 잃지 않는 촛불(丁火)",
+        tags: ["#섬세한_디테일장인", "#반전매력_몰입러"],
+        summary: "섬세한 직관력과 따뜻한 배려, 그리고 한 분야에 깊이 몰입하는 집중력을 지녔습니다.",
+        strength: "겉으로는 온화하고 예의 바르지만 내면에는 누구보다 뜨거운 열정과 승부욕을 품고 있습니다. 남들이 대수롭지 않게 놓치는 미세한 디테일과 사람의 감정을 포착하는 예리한 감각, 한 우물을 깊게 파고드는 집중력이 뛰어납니다.",
+        balance: "생각이 깊어 사소한 일에도 걱정을 사서 하거나 서운함을 마음속에 오래 쌓아둘 수 있습니다. 내면의 예민한 에너지를 창작, 기획, 전문 기술로 풀어낼 때 독보적인 아우라로 빛납니다.",
+        prosCards: [
+          {
+            badge: "성격 장점 ① · 몰입도",
+            loc: "일간 정화(丁火) 본연",
+            title: "한 분야를 깊이 파고드는 집중력과 전문성",
+            desc: "어둠을 밝히는 촛불처럼 은은하지만 강한 집중력을 지녔습니다. 남들이 놓치는 미세한 디테일을 포착해 완성도 높은 결과물을 만들어내는 장인 기질이 있습니다."
+          },
+          {
+            badge: "성격 장점 ② · 배려심",
+            loc: "내면의 따뜻함",
+            title: "상대의 마음을 헤아리는 섬세한 공감 능력",
+            desc: "예의가 바르고 상대방의 작은 감정 변화까지 세심하게 배려합니다. 겉으로는 온화하지만 내면에는 단단한 열정을 품은 반전 매력의 소유자입니다."
+          }
+        ],
+        consCards: [
+          {
+            badge: "보완할 단점 ① · 예민함",
+            loc: "주의해야 할 성향",
+            title: "사소한 일에 대한 과도한 걱정과 서운함 축적",
+            desc: "감수성이 예리한 만큼 주변의 말이나 태도에 쉽게 상처를 받거나 서운함을 속으로 오래 삭이는 경향이 있습니다. 불만은 쌓아두기보다 차분히 대화로 푸는 것이 좋습니다."
+          },
+          {
+            badge: "보완할 단점 ② · 완벽주의",
+            loc: "개운 처방 포인트",
+            title: "스스로를 몰아붙이는 정신적 피로감",
+            desc: "모든 것을 세밀하게 챙기려다 보니 에너지 소모가 크고 신경이 날카로워질 수 있습니다. 중요도가 낮은 일은 적당히 내려놓는 연습이 정신 건강과 운의 흐름을 지켜줍니다."
+          }
+        ]
       },
       "무": {
-        metaphor: "사계절을 품고 묵묵히 자리를 지키는 거대한 태산(泰山)",
-        core: "무토는 신뢰와 포용, 묵직한 카리스마의 상징입니다. 말보다 행동으로 신의를 증명하며, 위기 상황에서도 흔들리지 않는 중심축 역할을 합니다.",
-        shadow: "변화를 싫어해 고집이 세고 보수적으로 흐를 수 있습니다. 새로운 흐름을 받아들이는 유연성을 더한다면 큰 조직이나 자산을 이끄는 거목이 됩니다.",
-        personality: "과묵하고 진중하며 쉽게 흥분하지 않는 대범한 성격입니다. 큰 그림을 보며 한번 약속한 일은 끝까지 지키는 믿음직스러움이 있습니다."
+        symbol: "사계절을 묵묵히 품어내는 큰 산(戊土)",
+        tags: ["#흔들리지_않는_멘탈", "#믿음직한_큰그림러"],
+        summary: "가벼운 말보다 묵직한 행동으로 신뢰를 증명하는 든든한 중심축 기질입니다.",
+        strength: "웬만한 외부 변화에는 흔들리지 않는 대범함과 넓은 포용력을 지녔습니다. 한번 맺은 약속과 신의를 끝까지 지키며, 좁은 시야보다 큰 그림을 설계하고 조직이나 자산을 안정적으로 이끄는 무게감이 큽니다.",
+        balance: "익숙한 방식과 자기 고집을 끝까지 고수하려는 성향이 강해 새로운 변화에 다소 보수적일 수 있습니다. 시대의 흐름과 타인의 아이디어를 열린 마음으로 받아들이면 한층 크게 도약합니다.",
+        prosCards: [
+          {
+            badge: "성격 장점 ① · 신뢰감",
+            loc: "일간 무토(戊土) 본연",
+            title: "태산처럼 묵직한 포용력과 흔들리지 않는 멘탈",
+            desc: "사소한 일에 일희일비하지 않는 대범함을 지녔습니다. 한 번 맺은 약속과 신의를 끝까지 지켜 주변 사람들에게 가장 믿음직한 중심축이 되어줍니다."
+          },
+          {
+            badge: "성격 장점 ② · 스케일",
+            loc: "외적 행동 패턴",
+            title: "큰 그림을 설계하고 안정적으로 이끄는 무게감",
+            desc: "단기적인 잔재주보다 장기적인 판을 읽고 자산을 축적하는 힘이 강합니다. 조직이나 가정을 든든하게 지탱하는 중재자이자 리더의 자질을 갖췄습니다."
+          }
+        ],
+        consCards: [
+          {
+            badge: "보완할 단점 ① · 고집",
+            loc: "주의해야 할 성향",
+            title: "변화에 대한 보수성과 자기 방식 고수",
+            desc: "익숙한 환경과 기존 원칙을 고수하려는 성향이 강해 새로운 트렌드나 변화를 받아들이는 속도가 다소 느릴 수 있습니다. 열린 태도로 외부의 신선한 자극을 수용해 보세요."
+          },
+          {
+            badge: "보완할 단점 ② · 표현 부족",
+            loc: "개운 처방 포인트",
+            title: "속마음을 드러내지 않아 생기는 무뚝뚝함",
+            desc: "가까운 사이일수록 '말 안 해도 알겠지'라며 감정 표현을 아끼는 경향이 있습니다. 고마움과 애정을 말로 자주 표현하면 인복과 가정운이 훨씬 따뜻해집니다."
+          }
+        ]
       },
       "기": {
-        metaphor: "만물을 길러내는 비옥하고 따뜻한 대지(田園)",
-        core: "기토는 실용적이고 현실 감각이 밝으며, 사람을 품고 길러내는 자애로움과 다재다능함을 지녔습니다. 실속을 챙기고 꾸준함으로 확실한 결과물을 만들어냅니다.",
-        shadow: "속으로 계산이 복잡해 결정적인 기회를 놓치거나 작은 일에 얽매일 수 있습니다. 자신을 믿고 과감하게 도전하는 결단력을 기르면 풍요로운 결실을 거둡니다.",
-        personality: "온화하고 소탈하며 누구와도 격의 없이 어울리는 친근한 성격입니다. 자기 관리가 철저하고 꼼꼼하며 손익을 정확히 따지는 현실 감각이 뛰어납니다."
+        symbol: "만물을 길러내는 비옥한 대지(己土)",
+        tags: ["#실속파_야무진손", "#다재다능_해결사"],
+        summary: "현실 감각이 밝고 다재다능하며, 실속 있는 결과물을 만들어내는 전략가 기질입니다.",
+        strength: "누구와도 격의 없이 어울리는 친근한 매력과 꼼꼼한 실무 능력을 동시에 겸비했습니다. 허황된 이상보다 눈앞의 확실한 성과를 챙기는 현실적인 판단력이 매우 뛰어나며, 사람을 키우고 조율하는 능력이 탁월합니다.",
+        balance: "머릿속으로 경우의 수를 너무 많이 따지다 결정적인 타이밍을 놓치거나 의심이 많아질 수 있습니다. 때로는 완벽한 계산보다 직관을 믿고 과감하게 실행에 옮기는 결단력이 필요합니다.",
+        prosCards: [
+          {
+            badge: "성격 장점 ① · 실속",
+            loc: "일간 기토(己土) 본연",
+            title: "빈틈없는 현실 감각과 야무진 실무 능력",
+            desc: "비옥한 땅이 곡식을 길러내듯 어떤 환경에서도 실질적인 결과물을 만들어냅니다. 허황된 말보다 손에 잡히는 실속과 효율을 챙기는 능력이 뛰어납니다."
+          },
+          {
+            badge: "성격 장점 ② · 친화력",
+            loc: "대인관계 강점",
+            title: "격의 없이 사람을 품는 다재다능한 해결사",
+            desc: "누구와도 자연스럽게 어울리는 소탈한 매력을 지녔습니다. 여러 사람의 이해관계를 세심하게 조율하고 문제를 현실적으로 해결하는 능력이 탁월합니다."
+          }
+        ],
+        consCards: [
+          {
+            badge: "보완할 단점 ① · 과잉 생각",
+            loc: "주의해야 할 성향",
+            title: "경우의 수를 너무 따지다 놓치는 타이밍",
+            desc: "신중함이 지나치면 머릿속으로 시뮬레이션만 반복하다 결정적인 행동 타이밍을 놓칠 수 있습니다. 70% 정도 확신이 섰을 때 먼저 실행하는 과감함이 필요합니다."
+          },
+          {
+            badge: "보완할 단점 ② · 의심",
+            loc: "개운 처방 포인트",
+            title: "속내를 쉽게 열지 않는 경계심과 걱정",
+            desc: "겉으로는 다정해 보여도 속으로는 상대방을 철저히 검증하려는 경향이 강합니다. 신뢰할 수 있는 핵심 파트너에게는 마음을 열고 역할을 위임하면 훨씬 크게 성장합니다."
+          }
+        ]
       },
       "경": {
-        metaphor: "단단한 원석이자 제련을 기다리는 무쇠(頑鐵)",
-        core: "경금은 의리와 원칙, 결단력과 돌파력이 뛰어난 행동가입니다. 옳고 그름이 분명하고 어려운 난관일수록 정면으로 부딪혀 해결하는 강단이 있습니다.",
-        shadow: "지나치게 직설적이고 날카로워 타인에게 상처를 주거나 융통성이 부족할 수 있습니다. 배움과 인내로 모난 부분을 깎아내면 큰 권위와 명예를 얻습니다.",
-        personality: "시원시원하고 화끈하며 내 사람에 대한 의리가 강한 성격입니다. 팩트 중심으로 말하며 한 번 결심하면 뒤를 돌아보지 않고 밀어붙입니다."
+        symbol: "단단하게 단련된 강철 원석(庚金)",
+        tags: ["#정면돌파_행동파", "#의리_끝판왕"],
+        summary: "옳고 그름이 분명하고 의리와 결단력으로 난관을 정면 돌파하는 행동가 기질입니다.",
+        strength: "복잡하게 얽힌 상황을 핵심만 짚어 명쾌하게 정리하는 판단력과 실행력이 빠릅니다. 어려운 문제 앞에서도 물러서지 않는 강단이 있으며, 내 사람에 대한 책임감과 의리가 매우 두터워 든든한 버팀목이 됩니다.",
+        balance: "표현이 직설적이고 단호해서 본의 아니게 상대에게 차갑거나 날카로운 인상을 줄 수 있습니다. 말에 부드러운 여백과 공감을 조금만 더하면 인복과 사회적 권위가 크게 높아집니다.",
+        prosCards: [
+          {
+            badge: "성격 장점 ① · 결단력",
+            loc: "일간 경금(庚金) 본연",
+            title: "핵심을 꿰뚫는 판단력과 과감한 실행력",
+            desc: "강철처럼 단단한 결단력을 지녀 우유부단함을 싫어합니다. 복잡한 문제의 본질을 빠르게 파악하고, 결정이 내려지면 망설임 없이 밀어붙여 결과를 만들어냅니다."
+          },
+          {
+            badge: "성격 장점 ② · 의리",
+            loc: "외적 행동 패턴",
+            title: "공명정대한 원칙과 내 사람에 대한 두터운 의리",
+            desc: "옳고 그름이 분명하며 비겁한 타협을 거부합니다. 한 번 내 사람이라고 여긴 상대에게는 끝까지 책임과 의리를 다해 깊은 신뢰를 얻습니다."
+          }
+        ],
+        consCards: [
+          {
+            badge: "보완할 단점 ① · 직설 화법",
+            loc: "주의해야 할 성향",
+            title: "단호한 말투로 인한 오해와 날카로운 인상",
+            desc: "팩트 위주로 직설적으로 말하는 경향이 있어 본의 아니게 상대의 감정을 다치게 할 수 있습니다. 지적하기 전에 상대의 노력을 먼저 인정해 주면 대인관계가 훨씬 부드러워집니다."
+          },
+          {
+            badge: "보완할 단점 ② · 강박",
+            loc: "개운 처방 포인트",
+            title: "흑백논리와 타협하지 못하는 경직성",
+            desc: "자신에게도 타인에게도 엄격한 잣대를 들이대어 스스로를 피곤하게 만들 때가 있습니다. 때로는 '다름'을 인정하고 한 발 물러서는 여유가 더 큰 리더십을 완성합니다."
+          }
+        ]
       },
       "신": {
-        metaphor: "섬세하게 세공된 보석이자 예리한 칼날(珠玉)",
-        core: "신금은 깔끔하고 예리한 감각, 뛰어난 심미안과 자존심을 지닌 완벽주의자입니다. 남들이 보지 못하는 디테일을 포착하는 통찰력과 세련된 매력을 갖추고 있습니다.",
-        shadow: "예민하고 까다로워 스스로를 피곤하게 만들 수 있습니다. 완벽주의 기준을 조금 낮추고 타인의 허물을 너그럽게 감싸 안을 때 인복과 재물복이 함께 열립니다.",
-        personality: "깔끔하고 세련된 취향을 지녔으며 사리분별이 정확합니다. 남에게 신세 지는 것을 싫어해 자기 앞가림을 완벽히 해내는 도도한 매력이 있습니다."
+        symbol: "정교하게 세공된 보석(辛金)",
+        tags: ["#완벽주의_감각파", "#칼같은_프로정신"],
+        summary: "깔끔하고 세련된 감각과 예리한 통찰력을 지닌 완벽주의 성향의 기질입니다.",
+        strength: "자기 관리가 철저하고 심미안이 뛰어나며, 남에게 신세 지는 것을 싫어해 자기 몫을 깔끔하게 해냅니다. 정밀함과 완성도가 요구되는 전문 영역에서 독보적인 실력을 보이며, 핵심을 찌르는 통찰력이 뛰어납니다.",
+        balance: "스스로에게 엄격한 만큼 예민해지거나 정신적 피로감을 쉽게 느낄 수 있습니다. 완벽주의 기준을 조금 낮추고 스스로에게 여유를 허락할 때 더 큰 복이 자연스럽게 들어옵니다.",
+        prosCards: [
+          {
+            badge: "성격 장점 ① · 심미안",
+            loc: "일간 신금(辛金) 본연",
+            title: "세련된 감각과 빈틈없는 프로페셔널리즘",
+            desc: "잘 세공된 보석처럼 깔끔하고 정교한 감각을 지녔습니다. 자기 관리가 철저하고 어떤 일이든 수준 높은 완성도로 마무리해 전문가로서 높은 평가를 받습니다."
+          },
+          {
+            badge: "성격 장점 ② · 통찰력",
+            loc: "내면의 예리함",
+            title: "허점을 정확히 짚어내는 분석력과 독립심",
+            desc: "남에게 신세 지는 것을 싫어해 자기 몫을 완벽히 해냅니다. 상황의 모순이나 핵심 포인트를 누구보다 빠르게 간파하는 예리한 직관을 갖췄습니다."
+          }
+        ],
+        consCards: [
+          {
+            badge: "보완할 단점 ① · 예민함",
+            loc: "주의해야 할 성향",
+            title: "날카로운 비판 의식과 높은 피로도",
+            desc: "기준치가 높은 만큼 주변의 허술함을 쉽게 넘기지 못하고 신경이 곤두설 때가 많습니다. 완벽주의 기준을 80% 수준으로 조금만 낮추면 마음의 평온과 인복이 함께 커집니다."
+          },
+          {
+            badge: "보완할 단점 ② · 자존심",
+            loc: "개운 처방 포인트",
+            title: "상처받기 쉬운 내면과 차가운 방어기제",
+            desc: "겉으로는 도도하고 냉정해 보이지만 속으로는 타인의 평가에 민감하게 반응합니다. 실수를 두려워하지 않고 솔직한 인간미를 보여줄 때 진정한 귀인이 다가옵니다."
+          }
+        ]
       },
       "임": {
-        metaphor: "모든 것을 품고 유유히 흐르는 깊은 바다와 큰 강물(大海)",
-        core: "임수는 지혜와 총명함, 넓은 포용력과 유연한 사고를 지녔습니다. 임기응변과 두뇌 회전이 빠르며 속마음을 쉽게 드러내지 않는 깊은 스케일이 있습니다.",
-        shadow: "생각이 너무 깊어 실행이 늦어지거나 감정 기복이 생길 수 있습니다. 명확한 목표를 세워 물길을 잡아주면 거대한 부와 지혜를 이루는 큰 인물이 됩니다.",
-        personality: "지혜롭고 스케일이 크며 어떤 상황에서도 당황하지 않는 여유로움이 있습니다. 사람들의 이야기를 잘 수용하는 포용력이 넓습니다."
+        symbol: "모든 것을 품고 흐르는 깊은 바다(壬水)",
+        tags: ["#스케일_큰_지혜", "#임기응변_천재"],
+        summary: "넓은 시야와 유연한 사고, 빠른 두뇌 회전을 지닌 스케일이 큰 지혜의 기질입니다.",
+        strength: "상황 변화에 따른 임기응변이 탁월하고 속마음을 쉽게 드러내지 않는 깊이가 있습니다. 좁은 틀에 갇히기보다 넓은 무대에서 다양한 사람과 정보, 자본을 연결할 때 진가를 발휘하는 전략가입니다.",
+        balance: "생각이 너무 깊고 경우의 수가 많아 실행에 옮기기까지 시간이 걸리거나 감정 기복이 생길 수 있습니다. 명확한 목표 하나를 세워 방향을 고정하면 거대한 성취를 이룹니다.",
+        prosCards: [
+          {
+            badge: "성격 장점 ① · 지혜",
+            loc: "일간 임수(壬水) 본연",
+            title: "넓은 시야와 탁월한 임기응변 능력",
+            desc: "깊은 바다처럼 어떤 정보와 사람도 유연하게 받아들이는 스케일을 지녔습니다. 위기 상황에서도 당황하지 않고 빠른 두뇌 회전으로 새로운 돌파구를 찾아냅니다."
+          },
+          {
+            badge: "성격 장점 ② · 포용력",
+            loc: "대인관계 강점",
+            title: "속내를 쉽게 드러내지 않는 깊이와 연결 능력",
+            desc: "사람의 성향을 가리지 않고 두루 어울리며 각기 다른 자원과 인맥을 연결해 큰 판을 만들어내는 전략가 기질이 뛰어납니다."
+          }
+        ],
+        consCards: [
+          {
+            badge: "보완할 단점 ① · 분산",
+            loc: "주의해야 할 성향",
+            title: "관심사 분산과 실행력 지연",
+            desc: "아이디어와 호기심이 넘쳐 여러 가지 일을 동시에 벌이다가 정작 한 가지의 마무리가 늦어질 수 있습니다. 우선순위 1~2개에 에너지를 집중하는 선택과 집중이 필요합니다."
+          },
+          {
+            badge: "보완할 단점 ② · 감정 기복",
+            loc: "개운 처방 포인트",
+            title: "속마음을 숨기다 커지는 내면의 파도",
+            desc: "겉으로는 쿨하고 여유로워 보이지만 속으로는 생각이 많아 감정 기복이 생길 수 있습니다. 규칙적인 운동과 기록 습관으로 생각을 정리하면 거대한 성취를 이룹니다."
+          }
+        ]
       },
       "계": {
-        metaphor: "대지를 적시는 단비이자 맑게 흐르는 시냇물(雨露)",
-        core: "계수는 총명하고 섬세하며 공감 능력과 직관이 매우 뛰어난 지혜의 기운입니다. 조용히 스며들어 사람의 마음을 얻는 부드러운 카리스마와 기획력이 풍부합니다.",
-        shadow: "내성적이고 감성적이라 주변 분위기에 쉽게 휩쓸릴 수 있습니다. 작은 성취라도 꾸준히 쌓아 자신감을 키우면 어디서나 꼭 필요한 핵심 인재가 됩니다.",
-        personality: "눈치가 빠르고 감수성이 풍부하며 타인의 마음을 세심하게 읽는 다정한 성격입니다. 상황에 맞게 유연하게 처신하는 능력이 뛰어납니다."
+        symbol: "대지를 조용히 적시는 단비(癸水)",
+        tags: ["#공감능력_만렙", "#기발한_아이디어뱅크"],
+        summary: "예리한 직관력과 풍부한 공감 능력, 기발한 기획력을 갖춘 지혜로운 기질입니다.",
+        strength: "상대방의 의도와 상황의 미묘한 흐름을 빠르게 읽어내는 섬세한 감수성을 지녔습니다. 부드럽게 스며들어 사람의 마음을 얻는 설득력과 창의적인 아이디어가 풍부해 기획·연구·상담 분야에서 두각을 나타냅니다.",
+        balance: "주변 분위기나 타인의 감정에 쉽게 영향을 받아 마음이 흔들리거나 생각을 과하게 할 때가 있습니다. 나만의 확실한 생활 루틴과 기준을 지키면 어디서든 꼭 필요한 핵심 인재로 인정받습니다.",
+        prosCards: [
+          {
+            badge: "성격 장점 ① · 직관력",
+            loc: "일간 계수(癸水) 본연",
+            title: "상황의 흐름을 꿰뚫는 섬세한 통찰과 기획력",
+            desc: "대지를 적시는 단비처럼 조용하지만 정확하게 핵심을 파고드는 지혜를 지녔습니다. 남들이 생각지 못한 기발한 아이디어를 내고 사람의 마음을 얻는 설득력이 뛰어납니다."
+          },
+          {
+            badge: "성격 장점 ② · 공감력",
+            loc: "대인관계 강점",
+            title: "부드럽게 스며드는 친화력과 세심한 배려",
+            desc: "상대의 감정과 필요를 빠르게 읽어내어 편안한 분위기를 만듭니다. 상담, 기획, 교육, 창작 등 인간의 심리와 트렌드를 다루는 분야에서 독보적인 강점을 보입니다."
+          }
+        ],
+        consCards: [
+          {
+            badge: "보완할 단점 ① · 감수성",
+            loc: "주의해야 할 성향",
+            title: "주변 환경과 타인 감정에 쉽게 흔들리는 마음",
+            desc: "공감 능력이 뛰어난 만큼 타인의 부정적인 감정이나 주변 분위기에 영향을 쉽게 받아 에너지가 소진될 수 있습니다. 나만의 심리적 경계선을 명확히 지키는 것이 중요합니다."
+          },
+          {
+            badge: "보완할 단점 ② · 생각 과다",
+            loc: "개운 처방 포인트",
+            title: "불안감으로 인한 망설임과 실행 주저",
+            desc: "아직 일어나지 않은 일까지 미리 걱정하느라 시작을 망설일 때가 있습니다. 작고 구체적인 일일 루틴을 정해 몸을 먼저 움직이면 불안이 사라지고 운이 빠르게 트입니다."
+          }
+        ]
       }
     };
 
-    const ILJI_DEEP = {
-      "자": {
-        nature: "한밤중의 고요하고 깊은 물(子水)",
-        trait: "겉으로는 차분해 보여도 내면에는 총명한 두뇌 회전과 독립적인 자존심이 살아 있습니다. 통찰력이 뛰어나며 정신적 교감과 지적 대화를 매우 중요하게 생각합니다.",
-        spouse: "지적이고 총명하며 자기 영역이 분명한 배우자와 인연이 깊습니다. 서로의 사생활과 독립성을 존중해주며 대화가 잘 통하는 친구 같은 부부 관계를 이룹니다."
-      },
-      "축": {
-        nature: "겨울 끝자락의 얼어붙은 비옥한 땅(丑土)",
-        trait: "묵묵히 자기 자리를 지키는 인내심과 책임감이 대단합니다. 속정이 깊고 성실하며 가정과 현실적인 안정을 최우선으로 여겨 단단한 재물과 신뢰를 쌓아갑니다.",
-        spouse: "성실하고 책임감이 강하며 가정을 든든하게 지키는 실속파 배우자를 만납니다. 변치 않는 믿음과 경제적 안정을 함께 일궈가는 인연입니다."
-      },
-      "인": {
-        nature: "봄의 시작을 알리는 거목과 호랑이의 기상(寅木)",
-        trait: "진취적이고 활동적이며 새로운 목표를 향해 거침없이 나아가는 개척자 기질이 있습니다. 서로 성장하고 활력을 주는 역동적인 관계를 선호합니다.",
-        spouse: "진취적이고 리더십이 있으며 사회적 활동력이 왕성한 배우자와 인연이 닿습니다. 서로의 꿈을 응원하고 함께 성장하는 활기찬 파트너십을 맺게 됩니다."
-      },
-      "묘": {
-        nature: "따뜻한 봄바람 속의 푸른 화초와 토끼(卯木)",
-        trait: "섬세하고 다정다감하며 예술적·미적 감각이 뛰어납니다. 대인 친화력과 배려심이 깊어 주변에 사람이 모이며 로맨틱하고 온화한 성품을 지녔습니다.",
-        spouse: "다정하고 세심하며 미적 감각과 배려심이 깊은 배우자를 만납니다. 정서적 교감이 풍부하고 알콩달콩한 분위기를 만들어가는 따뜻한 인연입니다."
-      },
-      "진": {
-        nature: "변화와 조화를 품은 봄의 큰 산과 용(辰土)",
-        trait: "포부가 크고 이상이 높으며 변화와 도전을 두려워하지 않습니다. 자신만의 무대를 만들고 싶어 하는 기질이 강하며 역량 있는 인연과 연결되기 쉽습니다.",
-        spouse: "포부가 크고 사회적으로 역량이 뛰어난 배우자와 인연이 있습니다. 큰 목표를 향해 함께 나아갈 때 최고의 시너지를 냅니다."
-      },
-      "사": {
-        nature: "초여름의 열정적인 불꽃과 지혜로운 뱀(巳火)",
-        trait: "표현력이 풍부하고 직관력과 눈치가 빠르며 다재다능합니다. 매사에 열정적이고 화끈한 면이 있어 다채롭고 자극이 있는 관계를 추구합니다.",
-        spouse: "열정적이고 센스가 넘치며 다재다능한 매력의 배우자를 만납니다. 지루할 틈 없이 활력이 넘치고 서로에게 영감을 주는 부부 인연입니다."
-      },
-      "오": {
-        nature: "한낮의 가장 뜨거운 태양과 달리는 말(午火)",
-        trait: "화려하고 당당하며 자기 주관이 뚜렷하고 명예욕이 강합니다. 솔직하고 화통한 성격으로 연애에서도 뜨겁고 진실한 애정을 쏟는 열정파입니다.",
-        spouse: "밝고 당당하며 자기 분야의 자부심이 뚜렷한 배우자와 인연이 깊습니다. 솔직하고 뒤끝 없는 시원시원한 관계를 형성합니다."
-      },
-      "미": {
-        nature: "열기를 품은 여름의 따뜻한 대지와 양(未土)",
-        trait: "겉으로는 온화하고 배려심이 깊지만 내면에는 단단한 고집과 자존심을 품고 있습니다. 한 번 내 사람이라고 믿으면 끝까지 책임지고 챙깁니다.",
-        spouse: "온화하고 배려심이 깊으면서도 생활력이 강한 배우자를 만납니다. 가정을 따뜻하게 보살피며 알뜰하게 살림과 자산을 키우는 인연입니다."
-      },
-      "신": {
-        nature: "초가을의 단단한 바위와 재치 있는 원숭이(申金)",
-        trait: "재치가 넘치고 상황 판단이 빠르며 실무 능력과 멀티태스킹이 탁월합니다. 친구처럼 대화가 잘 통하고 유능한 배우자와 인연이 깊습니다.",
-        spouse: "재치 있고 눈치가 빠르며 일 처리가 유능한 배우자와 인연이 닿습니다. 연애하듯 유쾌하게 소통하고 함께 활동을 즐기는 활기찬 관계입니다."
-      },
-      "유": {
-        nature: "결실의 계절을 알리는 정교한 보석과 닭(酉金)",
-        trait: "깔끔하고 완벽주의적 성향이 있으며 감각이 예리합니다. 맺고 끊음이 분명하며 세련되고 자기 관리가 철저한 이성에게 끌립니다.",
-        spouse: "깔끔하고 세련된 감각을 지녔으며 자기 관리와 원칙이 분명한 배우자를 만납니다. 서로의 품격과 예의를 지키며 반듯한 가정을 꾸리는 인연입니다."
-      },
-      "술": {
-        nature: "가을 저녁의 묵직한 산과 충직한 개(戌土)",
-        trait: "의리와 신의를 목숨처럼 여기며 책임감과 정신적 깊이가 남다릅니다. 배우자와 가정을 끝까지 지켜내는 든든한 수호자 기질이 있습니다.",
-        spouse: "신뢰와 의리를 최우선으로 여기며 묵묵히 곁을 지켜주는 든든한 배우자와 인연이 있습니다. 시간이 지날수록 믿음이 깊어지는 파트너입니다."
-      },
-      "해": {
-        nature: "겨울의 시작을 알리는 지혜로운 바다와 돼지(亥水)",
-        trait: "어질고 포용력이 넓으며 지적인 호기심과 상상력이 풍부합니다. 배우자궁에 복덕이 있어 다정하고 이해심 넓은 인연을 만날 가능성이 높습니다.",
-        spouse: "마음이 넓고 어질며 지혜로운 배우자를 만납니다. 서로의 부족함을 너그럽게 감싸 안아주며 평온하고 복된 가정을 이루는 인연입니다."
-      }
+    const ILJI_INSIGHT = {
+      "자": "내면 깊숙이 총명함과 독립심을 품고 있어, 겉으로는 부드러워 보여도 속으로는 자신만의 확실한 계산과 주관을 지키며 살아갑니다.",
+      "축": "묵묵히 자기 자리를 지키는 우직함과 인내심이 강해, 시간이 흐를수록 주변의 두터운 신뢰와 알찬 결실을 쌓아 올리는 내실형 에너지를 지녔습니다.",
+      "인": "새로운 일을 기획하고 앞장서서 개척하려는 진취적 기상이 강하며, 호기심이 풍부해 끊임없이 배우고 성장하려는 역동적인 내면을 품고 있습니다.",
+      "묘": "섬세한 감수성과 미적 안목, 다정한 배려심을 지녀 주변 사람들과 조화롭게 어울리면서도 자신만의 개성과 영역을 세련되게 지켜냅니다.",
+      "진": "포부가 크고 스케일이 남달라 평범한 틀에 안주하기보다 더 높은 목표를 향해 도약하려는 이상과 추진력을 동시에 품고 있습니다.",
+      "사": "두뇌 회전이 빠르고 열정과 센스가 넘쳐 어떤 상황에서도 빠르게 해법을 찾아내며, 다재다능한 매력으로 주변의 시선을 사로잡습니다.",
+      "오": "밝고 화끈하며 자존심이 뚜렷해 매사에 당당하게 임하며, 한번 마음을 정하면 뜨거운 집중력으로 목표를 향해 달려가는 에너지를 지녔습니다.",
+      "미": "겉으로는 온화하고 배려심이 깊지만 내면은 야무지고 고집이 단단하여, 실속을 챙기면서도 주변 사람을 따뜻하게 품어주는 힘을 지녔습니다.",
+      "신": "재치와 순발력이 뛰어나고 일 처리가 깔끔하며, 현실 감각이 밝아 변화하는 환경 속에서도 영리하게 기회를 포착하는 능력이 탁월합니다.",
+      "유": "깔끔하고 정교한 감각을 지녔으며 옳고 그름이 분명해 자기 관리와 프로 의식이 투철하고, 깔끔한 결과물을 만들어내는 힘이 강합니다.",
+      "술": "의리와 책임감이 강하고 신의를 목숨처럼 여겨 한번 믿음을 준 사람이나 일에는 끝까지 최선을 다하는 묵직한 진정성을 지녔습니다.",
+      "해": "마음이 넓고 어질며 지혜와 포용력이 깊어, 사람과 복을 자연스럽게 끌어당기고 위기 속에서도 유연하게 길을 찾아내는 복덕을 품고 있습니다."
     };
 
-    function getSipsung(ilganIdx, targetGanIdx) {
+    const SPOUSE_INSIGHT = {
+      "자": "지적이고 총명하며 자기 영역이 분명한 사람과 인연이 깊습니다. 서로의 사생활과 독립성을 존중하면서도 대화가 깊이 통하는 친구 같은 관계를 이룹니다.",
+      "축": "성실하고 책임감이 강하며 말보다 행동으로 믿음을 주는 실속파 배우자를 만납니다. 시간이 지날수록 신뢰와 경제적 안정이 단단해지는 인연입니다.",
+      "인": "진취적이고 활동적이며 리더십을 갖춘 배우자와 인연이 닿습니다. 서로의 성장을 응원하며 함께 역동적인 삶을 만들어가는 파트너십을 맺게 됩니다.",
+      "묘": "다정다감하고 미적 감각과 배려심이 깊은 배우자를 만납니다. 정서적 교감이 풍부하고 세심하게 서로를 챙기는 따뜻한 가정을 이룹니다.",
+      "진": "포부가 크고 사회적으로 역량이 뛰어난 배우자와 인연이 있습니다. 평범한 일상보다 함께 큰 목표를 설계하고 성취해 나갈 때 시너지가 큽니다.",
+      "사": "열정적이고 센스가 넘치며 다재다능한 매력의 배우자를 만납니다. 지루할 틈 없이 활력이 넘치고 서로에게 좋은 영감을 주는 인연입니다.",
+      "오": "밝고 당당하며 솔직한 성품의 배우자와 인연이 깊습니다. 뒤끝 없이 시원시원하고 자기 분야에 자부심이 뚜렷한 매력적인 파트너입니다.",
+      "미": "겉으로는 온화하고 배려심이 깊지만 내면은 야무지고 생활력이 강한 배우자를 만납니다. 가정을 따뜻하게 보살피며 알뜰하게 자산을 키워가는 인연입니다.",
+      "신": "재치 있고 눈치가 빠르며 일 처리가 유능한 배우자와 인연이 닿습니다. 연애하듯 유쾌하게 소통하고 함께 활동을 즐기는 활기찬 관계입니다.",
+      "유": "깔끔하고 세련된 감각을 지녔으며 자기 관리와 원칙이 분명한 배우자를 만납니다. 서로의 품격과 예의를 지키며 반듯한 가정을 꾸리는 인연입니다.",
+      "술": "의리와 신의를 최우선으로 여기며 묵묵히 곁을 지켜주는 든든한 배우자와 인연이 있습니다. 시간이 흐를수록 믿음이 깊어지는 진국 같은 파트너입니다.",
+      "해": "마음이 넓고 어질며 이해심이 깊은 배우자를 만납니다. 서로의 부족한 부분까지 너그럽게 감싸 안아주며 평온하고 복된 가정을 이루는 인연입니다."
+    };
+
+    function getSipsungGroup(ilganIdx, targetGanIdx) {
       const myOh = Math.floor(ilganIdx / 2);
       const targetOh = Math.floor(targetGanIdx / 2);
-      const sameYY = (ilganIdx % 2) === (targetGanIdx % 2);
       const diff = (targetOh - myOh + 5) % 5;
-
-      if (diff === 0) return sameYY ? "비견" : "겁재";
-      if (diff === 1) return sameYY ? "식신" : "상관";
-      if (diff === 2) return sameYY ? "편재" : "정재";
-      if (diff === 3) return sameYY ? "편관" : "정관";
-      return sameYY ? "편인" : "정인";
-    }
-
-    function getSipsungGroup(sipsung) {
-      if (["비견", "겁재"].includes(sipsung)) return "비겁(주체성·독립심)";
-      if (["식신", "상관"].includes(sipsung)) return "식상(표현력·창의성)";
-      if (["편재", "정재"].includes(sipsung)) return "재성(재물·현실감각)";
-      if (["편관", "정관"].includes(sipsung)) return "관성(명예·책임감)";
-      return "인성(학문·기획력)";
-    }
-
-    const UNSUNG_NAMES = ["장생", "목욕", "관대", "건록", "제왕", "쇠", "병", "사", "묘", "절", "태", "양"];
-    const JANGSAENG_JI = [11, 6, 2, 9, 2, 9, 5, 0, 8, 3];
-
-    function getSibiUnsung(ilganIdx, jiIdx) {
-      const startJi = JANGSAENG_JI[ilganIdx];
-      const isYang = (ilganIdx % 2 === 0);
-      const step = isYang ? (jiIdx - startJi + 12) % 12 : (startJi - jiIdx + 12) % 12;
-      return UNSUNG_NAMES[step];
-    }
-
-    const UNSUNG_DESC = {
-      "장생": "새롭게 싹트고 주변의 후원을 받는 순수하고 발전적인 상승 기운",
-      "목욕": "매력과 감수성이 풍부하고 변화와 호기심이 넘치는 예술적 기운",
-      "관대": "사회적 성취욕이 강하고 당당하게 세상으로 나아가는 청년의 기운",
-      "건록": "자수성가와 안정적인 실력, 흔들리지 않는 현실적 성취를 이루는 기운",
-      "제왕": "최고조의 에너지와 리더십, 독립적 카리스마가 발휘되는 정점의 기운",
-      "쇠": "노련하고 신중하며 겉보다 내실을 다지는 지혜롭고 원숙한 기운",
-      "병": "감수성과 예술성, 타인에 대한 공감 능력이 깊고 생각이 섬세한 기운",
-      "사": "정신적 깊이와 탐구심, 한 가지에 몰입하는 집중력이 극대화되는 기운",
-      "묘": "실속을 알뜰하게 저장하고 조용히 내공을 쌓아가는 안정과 축적의 기운",
-      "절": "과거의 틀을 끊고 완전히 새로운 환경으로 전환하는 극적인 반전의 기운",
-      "태": "새로운 가능성과 아이디어를 잉태하는 순수한 잠재력과 기획의 기운",
-      "양": "평온하게 길러지며 주변의 보살핌과 안정적인 기반을 얻는 온화한 기운"
-    };
-
-    function mod(n, m) {
-      return ((n % m) + m) % m;
+      if (diff === 0) return "비겁";
+      if (diff === 1) return "식상";
+      if (diff === 2) return "재성";
+      if (diff === 3) return "관성";
+      return "인성";
     }
 
     function getYearPillar(year, month, day) {
@@ -1462,306 +1673,65 @@
       let monthOrder = 11;
       for (let i = 0; i < JEOLGI_DATES.length; i++) {
         const [m, d] = JEOLGI_DATES[i];
-        if (month > m || (month === m && day >= d)) {
-          monthOrder = i;
-        }
+        if (month > m || (month === m && day >= d)) monthOrder = i;
       }
       const jiIdx = mod(monthOrder + 1, 12);
       const inGanStart = mod((yearGanIdx % 5) * 2 + 2, 10);
-      const monthsFromIn = mod(jiIdx - 2, 12);
-      const ganIdx = mod(inGanStart + monthsFromIn, 10);
+      const ganIdx = mod(inGanStart + mod(jiIdx - 2, 12), 10);
       return [ganIdx, jiIdx];
     }
 
     function getDayPillar(year, month, day) {
-      const utcTarget = Date.UTC(year, month - 1, day);
-      const utcBase = Date.UTC(1900, 0, 1);
-      const diffDays = Math.floor((utcTarget - utcBase) / 86400000);
+      const diffDays = Math.floor((Date.UTC(year, month - 1, day) - Date.UTC(1900, 0, 1)) / 86400000);
       return [mod(diffDays, 10), mod(10 + diffDays, 12)];
     }
 
     function getHourPillar(dayGanIdx, hour, minute) {
       const totalMinutes = hour * 60 + minute;
-      let jiIdx;
-      if (totalMinutes >= 23 * 60 + 30 || totalMinutes < 1 * 60 + 30) {
-        jiIdx = 0;
-      } else {
-        jiIdx = Math.floor((totalMinutes - 90) / 120) + 1;
-      }
-      const jaGanStart = (dayGanIdx % 5) * 2;
-      const ganIdx = mod(jaGanStart + jiIdx, 10);
+      const jiIdx = (totalMinutes >= 23 * 60 + 30 || totalMinutes < 90) ? 0 : Math.floor((totalMinutes - 90) / 120) + 1;
+      const ganIdx = mod((dayGanIdx % 5) * 2 + jiIdx, 10);
       return [ganIdx, jiIdx];
     }
 
-    function analyzeInteractions(activePillars) {
-      const relations = [];
-      const gans = activePillars.map(p => p.gan);
-      const jis = activePillars.map(p => p.ji);
+    // ============================================================================
+    // 만세력 정밀 길신·귀인 & 특수 신살 검출기
+    // ============================================================================
+    function extractTraits(activePillars, yGan, yJi, mJi, dGan, dJi) {
+      const gwiinList = [];
+      const sinsalList = [];
 
-      const ganHapNames = {
-        "0-5": "갑기합토(甲己合土): 중정지합으로 신뢰와 포용, 현실적 안정감을 만들어내는 조화로운 결합입니다.",
-        "1-6": "을경합금(乙庚合金): 인의지합으로 부드러움과 결단력이 만나 강한 추진력과 의리를 발휘합니다.",
-        "2-7": "병신합수(丙辛合水): 위엄지합으로 열정과 예리함이 조화를 이루어 지혜와 카리스마를 낳습니다.",
-        "3-8": "정임합목(丁壬合木): 인수지합으로 섬세함과 큰 포용력이 만나 감수성과 창의력이 극대화됩니다.",
-        "4-9": "무계합화(戊癸合火): 무정지합으로 묵직함과 총명함이 결합해 새로운 활력과 변화를 이끌어냅니다."
+      const allGans = activePillars.map(p => p.gan);
+      const allJis = activePillars.map(p => p.ji);
+      const bases = Array.from(new Set([yJi, dJi]));
+      const dayAndYearGans = Array.from(new Set([dGan, yGan]));
+
+      const findJiLocs = (targetJis) => {
+        const locs = activePillars
+          .filter(p => targetJis.includes(p.ji))
+          .map(p => `${p.shortRole}(${JIJI[p.ji]})`);
+        return Array.from(new Set(locs)).join(" · ");
       };
-      for (let i = 0; i < gans.length; i++) {
-        for (let j = i + 1; j < gans.length; j++) {
-          const pair = [gans[i], gans[j]].sort((a, b) => a - b).join("-");
-          if (ganHapNames[pair] && !relations.includes(ganHapNames[pair])) {
-            relations.push(ganHapNames[pair]);
-          }
-        }
-      }
 
-      const jiYukhap = {
-        "0-1": "자축합토(子丑合土): 지혜와 성실함이 결합하여 실속과 안정을 다지는 결속력이 있습니다.",
-        "2-11": "인해합목(寅亥合木): 진취적인 기상과 포용력이 만나 새로운 일을 도모하는 발전적 에너지가 큽니다.",
-        "3-10": "묘술합화(卯戌合火): 섬세한 감각과 신의가 결합해 열정적인 성취와 대인 화합을 이룹니다.",
-        "4-9": "진유합금(辰酉合金): 큰 포부와 예리한 결단력이 만나 프로페셔널한 결과물을 만들어냅니다.",
-        "5-8": "사신합수(巳申合水): 열정과 재치가 결합해 다재다능하고 빠른 상황 대처 능력을 발휘합니다.",
-        "6-7": "오미합화(午未合火): 밝은 에너지와 온화함이 어우러져 주변을 이끄는 따뜻한 리더십이 생깁니다."
+      const findGanLocs = (targetGans) => {
+        const locs = activePillars
+          .filter(p => targetGans.includes(p.gan))
+          .map(p => `${p.shortRole}(${CHEONGAN[p.gan]})`);
+        return Array.from(new Set(locs)).join(" · ");
       };
-      for (let i = 0; i < jis.length; i++) {
-        for (let j = i + 1; j < jis.length; j++) {
-          const pair = [jis[i], jis[j]].sort((a, b) => a - b).join("-");
-          if (jiYukhap[pair] && !relations.includes(jiYukhap[pair])) {
-            relations.push(jiYukhap[pair]);
-          }
-        }
-      }
 
-      const jiChungNames = {
-        "0-6": "자오충(子午沖): 물과 불의 부딪힘으로 활동성이 매우 강하며, 이동·변화·해외·전문직에서 역동적으로 에너지를 쓸 때 길합니다.",
-        "1-7": "축미충(丑未沖): 땅끼리의 부딪힘으로 내면의 고집과 개혁 의지가 강하며, 부동산·창업·새로운 분야 개척에서 큰 힘을 냅니다.",
-        "2-8": "인신충(寅申沖): 역마의 부딪힘으로 바쁘게 움직이고 활동 반경을 넓힐수록 재물과 기회가 열리는 역동적인 구조입니다.",
-        "3-9": "묘유충(卯酉沖): 예리한 감각과 결단력의 충돌로 완벽주의 성향이 있으며, 전문 기술·의료·예술·정밀 분야에서 두각을 나타냅니다.",
-        "4-10": "진술충(辰戌沖): 스케일이 큰 기운들의 충돌로 큰 사업이나 리더십을 발휘하며, 한곳에 안주하지 않고 성장을 추구합니다.",
-        "5-11": "사해충(巳亥沖): 지혜와 열정의 교차로 다방면에 재능이 많고 변화에 민감하며, 기획·유통·교육·방송 등에서 활약합니다."
-      };
-      for (let i = 0; i < jis.length; i++) {
-        for (let j = i + 1; j < jis.length; j++) {
-          if (Math.abs(jis[i] - jis[j]) === 6) {
-            const pair = [jis[i], jis[j]].sort((a, b) => a - b).join("-");
-            if (jiChungNames[pair] && !relations.includes(jiChungNames[pair])) {
-              relations.push(jiChungNames[pair]);
-            }
-          }
-        }
-      }
-
-      if (relations.length === 0) {
-        relations.push("원국 내 극단적인 충돌(沖)이나 얽힘이 적어, 기운의 흐름이 비교적 순탄하고 자기 페이스를 안정적으로 유지하는 구조입니다.");
-      }
-      return relations;
-    }
-
-    // [보강] 실제 만세력 기준 정밀 신살 판별 (보유한 신살만 배열로 반환)
-    function analyzeSinsalComprehensive(yJi, dJi, dGan, allGans, allJis, activePillars) {
-      const found = [];
-      const bases = Array.from(new Set([yJi, dJi])); // 년지 & 일지 모두 기준 판별
-
-      const addUnique = (name, badge, desc) => {
-        if (!found.some(item => item.name === name)) {
-          found.push({ name, badge, desc });
+      const addGwiin = (title, locText, shortTag, desc) => {
+        if (!gwiinList.some(t => t.title === title)) {
+          gwiinList.push({ type: "gwiin", badge: "길신 · 귀인", title, locText, shortTag, desc });
         }
       };
 
-      // 삼합 기준 12신살 핵심 테이블 (기준 지지 -> 대상 지지)
-      const samhapRule = (mapObj) => {
-        const matched = [];
-        bases.forEach(b => {
-          const target = mapObj[b];
-          if (target !== undefined && allJis.includes(target) && !matched.includes(JIJI[target])) {
-            matched.push(JIJI[target]);
-          }
-        });
-        return matched;
-      };
-
-      // 1. 도화살(桃花殺 / 년살)
-      const dohwaMatched = samhapRule({ 2: 3, 6: 3, 10: 3, 5: 6, 9: 6, 1: 6, 8: 9, 0: 9, 4: 9, 11: 0, 3: 0, 7: 0 });
-      if (dohwaMatched.length > 0) {
-        addUnique(
-          `도화살(桃花殺)`,
-          `보유 글자: ${dohwaMatched.join(", ")}`,
-          "타인의 시선을 자연스럽게 끌어당기는 매력과 인기운, 뛰어난 미적·예술적 감각을 부여합니다. 현대 사회에서는 마케팅, 미디어, 영업, 디자인, 퍼스널 브랜딩 등 사람을 상대하고 자신을 드러내는 영역에서 강력한 무기가 됩니다."
-        );
-      }
-
-      // 2. 역마살(驛馬殺)
-      const yeokmaMatched = samhapRule({ 2: 8, 6: 8, 10: 8, 5: 11, 9: 11, 1: 11, 8: 2, 0: 2, 4: 2, 11: 5, 3: 5, 7: 5 });
-      if (yeokmaMatched.length > 0) {
-        addUnique(
-          `역마살(驛馬殺)`,
-          `보유 글자: ${yeokmaMatched.join(", ")}`,
-          "한자리에 머무르기보다 이동·출장·해외·유통·네트워크 등 활동 반경을 넓힐수록 재물과 귀인이 열리는 역동적인 추진력입니다. 변화를 두려워하지 않고 새로운 무대로 나아갈 때 크게 발복합니다."
-        );
-      }
-
-      // 3. 화개살(華蓋殺)
-      const hwagaeMatched = samhapRule({ 2: 10, 6: 10, 10: 10, 5: 1, 9: 1, 1: 1, 8: 4, 0: 4, 4: 4, 11: 7, 3: 7, 7: 7 });
-      if (hwagaeMatched.length > 0) {
-        addUnique(
-          `화개살(華蓋殺)`,
-          `보유 글자: ${hwagaeMatched.join(", ")}`,
-          "깊은 내면의 성찰과 학문, 예술, 철학적 통찰력을 상징합니다. 화려한 겉치레보다 본질과 완성도를 추구하며, 연구·창작·기획·교육·전문 기술 분야에서 독보적인 성취를 이룹니다."
-        );
-      }
-
-      // 4. 장성살(將星殺)
-      const jangseongMatched = samhapRule({ 2: 6, 6: 6, 10: 6, 5: 9, 9: 9, 1: 9, 8: 0, 0: 0, 4: 0, 11: 3, 3: 3, 7: 3 });
-      if (jangseongMatched.length > 0) {
-        addUnique(
-          `장성살(將星殺)`,
-          `보유 글자: ${jangseongMatched.join(", ")}`,
-          "조직이나 무리를 통솔하는 리더십과 강한 주체성, 승부욕을 부여하는 길성 성격의 신살입니다. 책임감이 강하고 중심을 잡는 힘이 있어 전문직 리더나 사업가, 관리자로서 권위를 세웁니다."
-        );
-      }
-
-      // 5. 반안살(攀鞍殺)
-      const bananMatched = samhapRule({ 2: 7, 6: 7, 10: 7, 5: 10, 9: 10, 1: 10, 8: 1, 0: 1, 4: 1, 11: 4, 3: 4, 7: 4 });
-      if (bananMatched.length > 0) {
-        addUnique(
-          `반안살(攀鞍殺)`,
-          `보유 글자: ${bananMatched.join(", ")}`,
-          "말의 안장에 오른다는 뜻으로 승진, 합격, 사회적 지위 상승과 안정적인 기반 확보를 의미합니다. 주변의 인정을 받아 한 단계씩 계단을 밟아 올라가는 출세운의 기운입니다."
-        );
-      }
-
-      // 6. 겁살(劫殺) & 망신살(亡身殺)
-      const geopsalMatched = samhapRule({ 2: 11, 6: 11, 10: 11, 5: 2, 9: 2, 1: 2, 8: 5, 0: 5, 4: 5, 11: 8, 3: 8, 7: 8 });
-      if (geopsalMatched.length > 0) {
-        addUnique(
-          `겁살(劫殺)`,
-          `보유 글자: ${geopsalMatched.join(", ")}`,
-          "위기 상황에서 발휘되는 비상한 두뇌 회전과 과감한 돌파력을 지녔습니다. 평소에는 신중하다가도 결정적 순간에 승부사 기질을 발휘해 난관을 정면 돌파하는 에너지입니다."
-        );
-      }
-
-      const mangsinMatched = samhapRule({ 2: 5, 6: 5, 10: 5, 5: 8, 9: 8, 1: 8, 8: 11, 0: 11, 4: 11, 11: 2, 3: 2, 7: 2 });
-      if (mangsinMatched.length > 0) {
-        addUnique(
-          `망신살(亡身殺)`,
-          `보유 글자: ${mangsinMatched.join(", ")}`,
-          "숨김없이 솔직하게 자신을 드러내는 표현력과 대담함을 뜻합니다. 비밀을 감추기보다 투명하게 승부하며, 자기 분야의 노하우를 아낌없이 발휘해 대중의 인정을 얻는 기운입니다."
-        );
-      }
-
-      // 7. 귀문관살(鬼門關殺)
-      const gwimunPairs = [[0, 9], [1, 6], [2, 7], [3, 8], [4, 11], [5, 10]];
-      const matchedGwimun = [];
-      gwimunPairs.forEach(([a, b]) => {
-        if (allJis.includes(a) && allJis.includes(b)) {
-          matchedGwimun.push(`${JIJI[a]}${JIJI[b]}`);
-        }
-      });
-      if (matchedGwimun.length > 0) {
-        addUnique(
-          `귀문관살(鬼門關殺)`,
-          `조합: ${matchedGwimun.join(", ")}`,
-          "예리한 직관력과 천재적 영감, 비상한 두뇌 회전과 한 분야에 깊이 파고드는 몰입력을 부여합니다. 기획, IT, 심리·상담, 연구, 예술, 의료 분야에서 독창적인 해답을 찾아내는 강력한 무기입니다."
-        );
-      }
-
-      // 8. 원진살(怨嗔殺)
-      const wonjinPairs = [[0, 7], [1, 6], [2, 9], [3, 8], [4, 11], [5, 10]];
-      const matchedWonjin = [];
-      wonjinPairs.forEach(([a, b]) => {
-        if (allJis.includes(a) && allJis.includes(b)) {
-          matchedWonjin.push(`${JIJI[a]}${JIJI[b]}`);
-        }
-      });
-      if (matchedWonjin.length > 0) {
-        addUnique(
-          `원진살(怨嗔殺)`,
-          `조합: ${matchedWonjin.join(", ")}`,
-          "타인의 미세한 감정 변화와 상황의 이면을 남들보다 빠르게 감지하는 섬세한 감수성입니다. 대인관계에서 서운함을 쌓아두지 않고 솔직하게 소통하면 뛰어난 공감 능력과 통찰로 승화됩니다."
-        );
-      }
-
-      // 9. 양인살(羊刃殺) - 양간 & 음간(비겁 왕지) 모두 반영
-      const yanginMap = { 0: 3, 1: 2, 2: 6, 3: 5, 4: 6, 5: 5, 6: 9, 7: 8, 8: 0, 9: 11 };
-      if (allJis.includes(yanginMap[dGan])) {
-        addUnique(
-          `양인살(羊刃殺)`,
-          `일간 ${CHEONGAN[dGan]} 기준 (${JIJI[yanginMap[dGan]]})`,
-          "날카로운 칼날처럼 강렬한 승부욕과 결단력, 위기에서 발휘되는 압도적인 카리스마를 지녔습니다. 전문 자격증, 의료, 법조, 금융, 기술, 조직 리더십 분야에서 독보적인 돌파력을 발휘합니다."
-        );
-      }
-
-      // 10. 홍염살(紅艶殺) - 일간 기준
-      const hongyeomMap = { 0: 6, 1: 6, 2: 2, 3: 7, 4: 4, 5: 4, 6: 10, 7: 9, 8: 0, 9: 8 };
-      if (allJis.includes(hongyeomMap[dGan])) {
-        addUnique(
-          `홍염살(紅艶殺)`,
-          `일간 ${CHEONGAN[dGan]} 기준 (${JIJI[hongyeomMap[dGan]]})`,
-          "은은하고 다정한 인간적 매력, 사람을 편안하게 끌어당기는 친화력과 예술적 감수성을 지녔습니다. 대인관계와 협상, 서비스, 콘텐츠, 예술 분야에서 호감을 얻어 이득을 취하는 복된 기운입니다."
-        );
-      }
-
-      // 11. 괴강살(魁罡殺) & 백호대살(白虎大殺)
-      const iljuStr = CHEONGAN[dGan] + JIJI[dJi];
-      if (["경진", "경술", "임진", "임술", "무진", "무술"].includes(iljuStr)) {
-        addUnique(
-          `괴강살(魁罡殺)`,
-          `${iljuStr} 일주`,
-          "총명하고 결단력이 뛰어나며 우두머리 기질이 강한 대장부형 기운입니다. 목표를 정하면 끝까지 밀어붙여 큰 성취를 이루며, 스스로 결정권을 쥐는 위치에서 크게 빛납니다."
-        );
-      }
-
-      const baekhoList = ["갑진", "을미", "병술", "정축", "무진", "임술", "계축"];
-      const matchedBaekho = activePillars
-        .map(p => CHEONGAN[p.gan] + JIJI[p.ji])
-        .filter(gj => baekhoList.includes(gj));
-      if (matchedBaekho.length > 0) {
-        addUnique(
-          `백호대살(白虎大殺)`,
-          `보유 기둥: ${matchedBaekho.join(", ")}`,
-          "에너지의 밀도가 매우 높고 한 분야에 몰입하는 프로페셔널한 집중력이 뛰어납니다. 급한 성정만 차분히 다스리면 고난도 전문 분야에서 압도적인 성과를 창출합니다."
-        );
-      }
-
-      // 12. 현침살(懸針殺) - 갑, 신, 묘, 오, 신(申) 중 2개 이상 보유 시
-      let hyeonchimCount = 0;
-      allGans.forEach(g => { if ([0, 7].includes(g)) hyeonchimCount++; });
-      allJis.forEach(j => { if ([3, 6, 8].includes(j)) hyeonchimCount++; });
-      if (hyeonchimCount >= 2) {
-        addUnique(
-          `현침살(懸針殺)`,
-          `원국 내 ${hyeonchimCount}글자 집중`,
-          "바늘 끝처럼 예리한 분석력과 관찰력, 정밀한 손재주와 언어 감각을 지녔습니다. 의료·약학, IT·엔지니어링, 디자인, 회계·법률, 비평 및 연구 분야에서 디테일을 꿰뚫어 보는 전문가 기질입니다."
-        );
-      }
-
-      // 13. 공망(空亡) - 일주 순중공망 기준 원국 지지 보유 시
-      const sunStartJi = mod(dJi - dGan, 12);
-      const gm1 = mod(sunStartJi - 2, 12);
-      const gm2 = mod(sunStartJi - 1, 12);
-      const matchedGm = [gm1, gm2].filter(g => allJis.includes(g)).map(g => JIJI[g]);
-      if (matchedGm.length > 0) {
-        addUnique(
-          `공망(空亡)`,
-          `일주 기준 공망 지지: ${matchedGm.join(", ")}`,
-          "물질적 집착에서 벗어나 정신적 가치, 학문, 기획, 창의적 발상을 자유롭게 펼치는 여백의 기운입니다. 형식에 얽매이지 않는 유연한 사고로 남들이 보지 못하는 새로운 길을 개척합니다."
-        );
-      }
-
-      return found;
-    }
-
-    // [보강] 실제 만세력 기준 정밀 길신 및 귀인 판별 (년간 + 일간 모두 적용)
-    function analyzeGwiinComprehensive(yGan, mJi, dGan, allGans, allJis) {
-      const found = [];
-      const addUnique = (name, badge, desc) => {
-        if (!found.some(item => item.name === name)) {
-          found.push({ name, badge, desc });
+      const addSinsal = (title, locText, shortTag, desc) => {
+        if (!sinsalList.some(t => t.title === title)) {
+          sinsalList.push({ type: "sinsal", badge: "특수 신살", title, locText, shortTag, desc });
         }
       };
 
-      const gans = Array.from(new Set([dGan, yGan]));
-
-      // 1. 천을귀인(天乙貴人) - 일간 및 년간 기준 모두 판별
+      // -------------------- [A] 길신 & 귀인 --------------------
       const cheoneulMap = {
         0: [1, 7], 4: [1, 7], 6: [1, 7],
         1: [0, 8], 5: [0, 8],
@@ -1769,237 +1739,396 @@
         8: [3, 5], 9: [3, 5],
         7: [2, 6]
       };
-      const cheoneulMatched = [];
-      gans.forEach(g => {
-        cheoneulMap[g].forEach(t => {
-          if (allJis.includes(t) && !cheoneulMatched.includes(JIJI[t])) {
-            cheoneulMatched.push(JIJI[t]);
-          }
-        });
-      });
-      if (cheoneulMatched.length > 0) {
-        addUnique(
-          "천을귀인(天乙貴人)",
-          `보유 글자: ${cheoneulMatched.join(", ")}`,
-          "사주 명리학에서 가장 귀하게 여기는 최고의 길신입니다. 인생에서 예상치 못한 난관에 부딪히더라도 결정적인 순간에 귀인의 손길이나 뜻밖의 해결책이 나타나 흉을 길로 바꾸어 주는 큰 복덕을 지녔습니다."
+      const cheoneulTargets = Array.from(new Set(dayAndYearGans.flatMap(g => cheoneulMap[g] || [])));
+      const cheoneulHit = cheoneulTargets.filter(t => allJis.includes(t));
+      if (cheoneulHit.length > 0) {
+        addGwiin(
+          "천을귀인 (天乙貴人)",
+          findJiLocs(cheoneulHit),
+          "#위기탈출_수호천사",
+          "사주 명리학에서 가장 귀하게 여기는 최고의 수호 길신입니다. 인생의 큰 고비나 난관을 만나더라도 결정적인 순간에 귀인의 도움이나 의외의 해결책이 나타나 흉을 길로 바꾸고 품격을 지켜주는 강력한 복록입니다."
         );
       }
 
-      // 2. 천덕귀인(天德貴人) & 월덕귀인(月德貴人) - 월지 기준 원국 천간/지지 존재 여부
-      const cheondeokMap = {
+      const cheondukMap = {
         2: { gan: 3 }, 3: { ji: 8 }, 4: { gan: 8 }, 5: { gan: 7 },
         6: { ji: 11 }, 7: { gan: 0 }, 8: { gan: 9 }, 9: { ji: 2 },
         10: { gan: 2 }, 11: { gan: 1 }, 0: { ji: 5 }, 1: { gan: 6 }
       };
-      const cdRule = cheondeokMap[mJi];
-      if (cdRule && ((cdRule.gan !== undefined && allGans.includes(cdRule.gan)) || (cdRule.ji !== undefined && allJis.includes(cdRule.ji)))) {
-        const glyph = cdRule.gan !== undefined ? CHEONGAN[cdRule.gan] : JIJI[cdRule.ji];
-        addUnique(
-          "천덕귀인(天德貴人)",
-          `월지 ${JIJI[mJi]} 기준 (${glyph})`,
-          "하늘의 덕을 입어 큰 재난이나 구설을 자연스럽게 피해 가는 수호 길성입니다. 성품이 온화하고 덕망이 있어 주변 사람들의 신뢰와 존경을 받으며 평탄하게 복을 누립니다."
+      const cdRule = cheondukMap[mJi];
+      if (cdRule) {
+        if (cdRule.gan !== undefined && allGans.includes(cdRule.gan)) {
+          addGwiin(
+            "천덕귀인 (天德貴人)",
+            findGanLocs([cdRule.gan]),
+            "#하늘이_돕는_복덕",
+            "하늘의 덕망과 자비로운 기운이 깃든 길신입니다. 성품이 선하고 주변의 신뢰를 자연스럽게 얻으며, 예기치 못한 재난이나 구설을 미리 막아주고 사회적으로 존경받는 자리로 이끌어 줍니다."
+          );
+        } else if (cdRule.ji !== undefined && allJis.includes(cdRule.ji)) {
+          addGwiin(
+            "천덕귀인 (天德貴人)",
+            findJiLocs([cdRule.ji]),
+            "#하늘이_돕는_복덕",
+            "하늘의 덕망과 자비로운 기운이 깃든 길신입니다. 성품이 선하고 주변의 신뢰를 자연스럽게 얻으며, 예기치 못한 재난이나 구설을 미리 막아주고 사회적으로 존경받는 자리로 이끌어 줍니다."
+          );
+        }
+      }
+
+      const woldukMap = { 2: 2, 6: 2, 10: 2, 8: 8, 0: 8, 4: 8, 11: 0, 3: 0, 7: 0, 5: 6, 9: 6, 1: 6 };
+      const wdGan = woldukMap[mJi];
+      if (wdGan !== undefined && allGans.includes(wdGan)) {
+        addGwiin(
+          "월덕귀인 (月德貴人)",
+          findGanLocs([wdGan]),
+          "#인복만렙_조력자운",
+          "따뜻한 인덕과 조화로운 기운을 상징하는 길신입니다. 대인관계에서 마찰을 부드럽게 중재하는 힘이 있으며, 윗사람과 동료의 진심 어린 후원을 받아 일의 성취를 앞당기는 복을 지녔습니다."
         );
       }
 
-      const woldeokMap = {
-        2: 2, 6: 2, 10: 2,
-        8: 8, 0: 8, 4: 8,
-        11: 0, 3: 0, 7: 0,
-        5: 6, 9: 6, 1: 6
+      const taegeukMap = {
+        0: [0, 6], 1: [0, 6], 2: [3, 9], 3: [3, 9],
+        4: [4, 10, 1, 7], 5: [4, 10, 1, 7],
+        6: [2, 11], 7: [2, 11], 8: [5, 8], 9: [5, 8]
       };
-      if (allGans.includes(woldeokMap[mJi])) {
-        addUnique(
-          "월덕귀인(月德貴人)",
-          `월지 ${JIJI[mJi]} 기준 (${CHEONGAN[woldeokMap[mJi]]})`,
-          "달의 온화한 복덕을 지닌 길신으로, 대인관계에서 원만한 화합을 이끌어내고 윗사람과 주변의 후원을 받아 어려운 일도 순조롭게 풀어가는 행운의 기운입니다."
+      const tgHit = (taegeukMap[dGan] || []).filter(t => allJis.includes(t));
+      if (tgHit.length > 0) {
+        addGwiin(
+          "태극귀인 (太極貴人)",
+          findJiLocs(tgHit),
+          "#시종일관_대기만성",
+          "시작한 일을 끝까지 매듭짓는 유종의 미와 큰 복록을 상징합니다. 학문과 전문 분야에 대한 이해력이 깊고, 초년에 다소 굴곡이 있더라도 중년 이후 탄탄한 지위와 안정된 부를 완성하는 길성입니다."
         );
       }
 
-      // 3. 문창귀인(文昌貴人) & 문곡귀인(文曲貴人)
       const munchangMap = [5, 6, 8, 9, 8, 9, 11, 0, 2, 3];
       if (allJis.includes(munchangMap[dGan])) {
-        addUnique(
-          "문창귀인(文昌貴人)",
-          `일간 ${CHEONGAN[dGan]} 기준 (${JIJI[munchangMap[dGan]]})`,
-          "두뇌 회전이 명석하고 문장력·기획력·표현력이 뛰어납니다. 학업과 각종 시험운, 자격증 취득, 문서 계약, 콘텐츠 및 지식 기반 비즈니스에서 탁월한 두각을 나타냅니다."
+        addGwiin(
+          "문창귀인 (文昌貴人)",
+          findJiLocs([munchangMap[dGan]]),
+          "#타고난_문서시험운",
+          "두뇌 회전이 명석하고 글쓰기·기획·말하기 등 표현력이 뛰어난 지혜의 길성입니다. 학업과 각종 시험 합격운, 전문 자격증 취득, 중요한 계약 및 문서 거래에서 유리한 흐름을 만들어 줍니다."
         );
       }
 
-      const mungokMap = [11, 0, 2, 3, 2, 3, 5, 6, 8, 9];
-      if (allJis.includes(mungokMap[dGan])) {
-        addUnique(
-          "문곡귀인(文曲貴人)",
-          `일간 ${CHEONGAN[dGan]} 기준 (${JIJI[mungokMap[dGan]]})`,
-          "예술적 감수성과 언변, 상황 판단력 및 응용력이 뛰어난 길성입니다. 교육, 방송, 상담, 문화·예술, 기획 분야에서 재치와 지혜로 사람들의 마음을 사로잡습니다."
+      const hakdangMap = [11, 6, 2, 9, 2, 9, 5, 0, 8, 3];
+      if (allJis.includes(hakdangMap[dGan])) {
+        addGwiin(
+          "학당귀인 (學堂貴人)",
+          findJiLocs([hakdangMap[dGan]]),
+          "#배움과_전문성_엘리트",
+          "학문적 성취와 교육·연구 분야의 발전을 돕는 길신입니다. 새로운 지식과 기술을 빠르게 습득하여 자기만의 전문 무기로 승화시키며, 가르치거나 컨설팅하는 영역에서 큰 인정을 받습니다."
         );
       }
 
-      // 4. 학당귀인(學堂貴人) & 관귀학관(官貴學館)
-      if (allJis.includes(JANGSAENG_JI[dGan])) {
-        addUnique(
-          "학당귀인(學堂貴人)",
-          `일간 ${CHEONGAN[dGan]} 기준 (${JIJI[JANGSAENG_JI[dGan]]})`,
-          "배움과 연구에 깊이가 있으며 끊임없이 자기 계발을 통해 자신의 몸값을 높이는 길성입니다. 교육, 연구, 컨설팅, 전문직 분야에서 명성을 얻고 윗사람의 인정을 받습니다."
-        );
-      }
-
-      const gwangwiMap = [5, 5, 8, 8, 11, 11, 2, 2, 8, 8];
-      if (allJis.includes(gwangwiMap[dGan])) {
-        addUnique(
-          "관귀학관(官貴學館)",
-          `일간 ${CHEONGAN[dGan]} 기준 (${JIJI[gwangwiMap[dGan]]})`,
-          "학문과 전문 자격을 바탕으로 사회적 명예와 지위를 얻는 길신입니다. 승진운과 시험 합격운이 따르며 조직이나 전문 분야에서 반듯한 평판을 구축합니다."
-        );
-      }
-
-      // 5. 금여록(金輿祿) & 암록(暗祿) & 건록(建祿)
       const geumyeoMap = [4, 5, 7, 8, 7, 8, 10, 11, 1, 2];
       if (allJis.includes(geumyeoMap[dGan])) {
-        addUnique(
-          "금여록(金輿祿)",
-          `일간 ${CHEONGAN[dGan]} 기준 (${JIJI[geumyeoMap[dGan]]})`,
-          "황금 수레를 탄다는 뜻의 길신으로, 의식주의 풍요로움과 가정의 안정, 그리고 반듯하고 능력 있는 배우자 복을 상징합니다. 사회적 품격을 유지하며 살아가는 기운입니다."
+        addGwiin(
+          "금여록 (金輿祿)",
+          findJiLocs([geumyeoMap[dGan]]),
+          "#의식주_풍요복",
+          "황금 수레를 탄다는 뜻으로 의식주의 풍요와 안정된 가정을 상징하는 길신입니다. 사회적 품격을 유지하며 살아가고, 반듯하고 능력 있는 배우자 및 처가·시댁의 덕을 입는 복록을 지녔습니다."
         );
       }
 
       const amrokMap = [11, 10, 8, 7, 8, 7, 5, 4, 2, 1];
       if (allJis.includes(amrokMap[dGan])) {
-        addUnique(
-          "암록(暗祿)",
-          `일간 ${CHEONGAN[dGan]} 기준 (${JIJI[amrokMap[dGan]]})`,
-          "보이지 않는 곳에서 재물과 도움이 꾸준히 채워지는 숨은 복록입니다. 경제적으로 막힐 듯하다가도 뜻밖의 수익이나 귀인의 지원이 생겨 평생 의식주 걱정을 덜어줍니다."
+        addGwiin(
+          "암록 (暗祿)",
+          findJiLocs([amrokMap[dGan]]),
+          "#알짜_숨은재물복",
+          "보이지 않는 곳에서 재물과 도움이 꾸준히 채워지는 숨은 복록입니다. 자금이 막힐 듯하다가도 뜻밖의 수익, 보너스, 귀인의 지원이 연결되어 경제적 안정을 든든하게 지켜줍니다."
         );
       }
 
-      // 6. 태극귀인(太極貴人) & 천주귀인(天廚貴人) & 복성귀인(福星貴人)
-      const taegeukMap = {
-        0: [0, 6], 1: [0, 6], 2: [3, 9], 3: [3, 9],
-        4: [1, 4, 7, 10], 5: [1, 4, 7, 10], 6: [2, 11], 7: [2, 11], 8: [5, 8], 9: [5, 8]
+      const geonrokMap = [2, 3, 5, 6, 5, 6, 8, 9, 11, 0];
+      if (allJis.includes(geonrokMap[dGan])) {
+        addGwiin(
+          "건록성 (建祿星)",
+          findJiLocs([geonrokMap[dGan]]),
+          "#자수성가_탄탄한기반",
+          "스스로의 실력과 성실함으로 확고한 사회적 지반을 구축하는 길성입니다. 부모의 유산보다 자기 힘으로 일궈낸 성취가 크며, 직장이나 전문 분야에서 안정적인 녹봉과 지위를 누립니다."
+        );
+      }
+
+      // -------------------- [B] 특수 신살 --------------------
+      const samhapMatch = (mapObj) => {
+        const hitJis = [];
+        bases.forEach(b => {
+          if (mapObj[b] !== undefined && allJis.includes(mapObj[b])) hitJis.push(mapObj[b]);
+        });
+        return Array.from(new Set(hitJis));
       };
-      if (taegeukMap[dGan].some(t => allJis.includes(t))) {
-        addUnique(
-          "태극귀인(太極貴人)",
-          `일간 ${CHEONGAN[dGan]} 기준`,
-          "시작한 일을 끝까지 매듭짓는 유종의 미와 강한 생명력, 직관력을 부여하는 길신입니다. 위기 상황에서도 중심을 잃지 않고 결국 원하는 목표를 달성해 냅니다."
+
+      const dohwaHit = samhapMatch({ 2: 3, 6: 3, 10: 3, 5: 6, 9: 6, 1: 6, 8: 9, 0: 9, 4: 9, 11: 0, 3: 0, 7: 0 });
+      if (dohwaHit.length > 0) {
+        addSinsal(
+          "도화살 (桃花殺)",
+          findJiLocs(dohwaHit),
+          "#시선강탈_인기매력",
+          "타인의 시선과 호감을 자연스럽게 끌어당기는 매력과 세련된 감각을 의미합니다. 사람을 상대하는 비즈니스, 마케팅, 콘텐츠, 디자인, 영업, 방송 분야에서 강력한 경쟁력이 됩니다."
         );
       }
 
-      const cheonjuMap = [5, 6, 5, 6, 8, 9, 11, 0, 2, 3];
-      if (allJis.includes(cheonjuMap[dGan])) {
-        addUnique(
-          "천주귀인(天廚貴人)",
-          `일간 ${CHEONGAN[dGan]} 기준 (${JIJI[cheonjuMap[dGan]]})`,
-          "하늘의 곳간을 의미하는 길신으로, 평생 먹을 복과 재물 복이 따르며 예술·요식·기획·콘텐츠 분야에서 풍요로운 결실을 거두는 기운입니다."
+      const yeokmaHit = samhapMatch({ 2: 8, 6: 8, 10: 8, 5: 11, 9: 11, 1: 11, 8: 2, 0: 2, 4: 2, 11: 5, 3: 5, 7: 5 });
+      if (yeokmaHit.length > 0) {
+        addSinsal(
+          "역마살 (驛馬殺)",
+          findJiLocs(yeokmaHit),
+          "#움직일수록_돈버는팔자",
+          "한곳에 머무르기보다 이동·출장·해외·네트워크 등 활동 반경을 넓힐수록 재물과 기회가 열리는 역동적인 에너지입니다. 변화를 두려워하지 않고 무대를 넓힐 때 크게 발전합니다."
         );
       }
 
-      const bokseongMap = [2, 1, 0, 11, 8, 7, 6, 5, 4, 3];
-      if (allJis.includes(bokseongMap[dGan])) {
-        addUnique(
-          "복성귀인(福星貴人)",
-          `일간 ${CHEONGAN[dGan]} 기준 (${JIJI[bokseongMap[dGan]]})`,
-          "타고난 복록과 낙천적인 지혜를 지녀 큰 풍파 없이 평온하고 안정적인 삶을 누리게 돕는 길성입니다. 주변 사람들과 복을 나누며 살아가는 온화한 기운입니다."
+      const hwagaeHit = samhapMatch({ 2: 10, 6: 10, 10: 10, 5: 1, 9: 1, 1: 1, 8: 4, 0: 4, 4: 4, 11: 7, 3: 7, 7: 7 });
+      if (hwagaeHit.length > 0) {
+        addSinsal(
+          "화개살 (華蓋殺)",
+          findJiLocs(hwagaeHit),
+          "#깊이있는_예술학자감성",
+          "겉치레보다 본질과 완성도를 추구하는 깊은 학문·예술적 감수성입니다. 연구, 창작, 교육, 전략 기획, 철학 등 전문성이 축적되는 분야에서 독보적인 성취를 이룹니다."
         );
       }
 
-      if (found.length === 0) {
-        addUnique(
-          "행운(行運) 발복형 귀인 구조",
-          "대운·세운 연동형",
-          "원국에 고정된 귀인 글자 대신, 대운과 연운에서 귀인 지지가 들어올 때마다 주변 인맥과 환경이 극적으로 확장되는 구조입니다. 본인이 먼저 신뢰를 쌓을 때 결정적인 귀인이 찾아옵니다."
+      const gwimunPairs = [[0, 9], [1, 6], [2, 7], [3, 8], [4, 11], [5, 10]];
+      const gwimunHit = [];
+      gwimunPairs.forEach(([a, b]) => {
+        if (allJis.includes(a) && allJis.includes(b)) gwimunHit.push(a, b);
+      });
+      if (gwimunHit.length > 0) {
+        addSinsal(
+          "귀문관살 (鬼門關殺)",
+          findJiLocs(Array.from(new Set(gwimunHit))),
+          "#소름돋는_촉과직관",
+          "상황의 이면을 빠르게 꿰뚫어 보는 예리한 직관력과 한 분야에 깊이 파고드는 천재적 집중력을 지녔습니다. 기획, 연구, IT, 심리, 데이터 분석, 예술 분야에서 독창적인 해답을 찾아냅니다."
         );
       }
 
-      return found;
+      const yanginMap = { 0: 3, 1: 2, 2: 6, 3: 5, 4: 6, 5: 5, 6: 9, 7: 8, 8: 0, 9: 11 };
+      if (allJis.includes(yanginMap[dGan])) {
+        addSinsal(
+          "양인살 (羊刃殺)",
+          findJiLocs([yanginMap[dGan]]),
+          "#승부사_카리스마",
+          "결정적인 순간에 발휘되는 과감한 결단력과 카리스마를 뜻합니다. 위기 돌파력이 뛰어나 의료·법조·금융·엔지니어링 등 전문 자격직이나 조직을 이끄는 리더 자리에서 강한 존재감을 드러냅니다."
+        );
+      }
+
+      const baekhoPairs = [[0, 4], [1, 7], [2, 10], [3, 1], [4, 4], [8, 10], [9, 1]];
+      const baekhoPillars = activePillars.filter(p => baekhoPairs.some(([g, j]) => p.gan === g && p.ji === j));
+      if (baekhoPillars.length > 0) {
+        addSinsal(
+          "백호대살 (白虎大殺)",
+          baekhoPillars.map(p => `${p.shortRole}(${CHEONGAN[p.gan]}${JIJI[p.ji]})`).join(" · "),
+          "#압도적_에너지_프로페셔널",
+          "강력한 에너지와 폭발적인 추진력을 지닌 특수 살성입니다. 평범함보다 전문 영역에서 압도적인 성과를 내며, 활인업(의료·상담·교육·법조·IT)이나 승부가 명확한 분야에서 크게 성공합니다."
+        );
+      }
+
+      const goegangPairs = [[6, 4], [6, 10], [8, 4], [8, 10], [4, 10]];
+      const goegangPillars = activePillars.filter(p => goegangPairs.some(([g, j]) => p.gan === g && p.ji === j));
+      if (goegangPillars.length > 0) {
+        addSinsal(
+          "괴강살 (魁罡殺)",
+          goegangPillars.map(p => `${p.shortRole}(${CHEONGAN[p.gan]}${JIJI[p.ji]})`).join(" · "),
+          "#우두머리_리더의기상",
+          "총명함과 강직한 결단력, 대중을 이끄는 카리스마를 상징하는 길흉 양면의 별입니다. 옳다고 믿는 길에는 거침없이 나아가며, 조직의 최고 책임자나 독립 사업가로서 큰 성취를 거둡니다."
+        );
+      }
+
+      const hyeonchimCount = activePillars.filter(p => [0, 7].includes(p.gan)).length +
+                             activePillars.filter(p => [3, 6, 8].includes(p.ji)).length;
+      if (hyeonchimCount >= 2) {
+        addSinsal(
+          "현침살 (懸針殺)",
+          `원국 내 ${hyeonchimCount}개 글자 구성`,
+          "#예리한_분석력_장인정신",
+          "바늘 끝처럼 예리한 관찰력과 정밀한 손재주·언변을 의미합니다. 남들이 놓치는 허점을 정확히 짚어내며, 의료, 디자인, IT 개발, 회계, 비평, 미용 등 디테일이 생명인 분야에서 빛을 발합니다."
+        );
+      }
+
+      const hongyeomMap = { 0: 6, 1: 6, 2: 2, 3: 7, 4: 4, 5: 4, 6: 10, 7: 9, 8: 0, 9: 8 };
+      if (allJis.includes(hongyeomMap[dGan])) {
+        addSinsal(
+          "홍염살 (紅艶殺)",
+          findJiLocs([hongyeomMap[dGan]]),
+          "#다정다감_로맨틱매력",
+          "은은하고 다정한 분위기로 사람의 마음을 무장해제시키는 매력의 별입니다. 애교와 센스가 풍부해 연애운이 활발하며, 서비스·문화·브랜딩 등 감성적 소통이 중요한 일에서 유리합니다."
+        );
+      }
+
+      const wonjinPairs = [[0, 7], [1, 6], [2, 9], [3, 8], [4, 11], [5, 10]];
+      const wonjinHit = [];
+      wonjinPairs.forEach(([a, b]) => {
+        if (allJis.includes(a) && allJis.includes(b)) wonjinHit.push(a, b);
+      });
+      if (wonjinHit.length > 0) {
+        addSinsal(
+          "원진살 (怨嗔殺)",
+          findJiLocs(Array.from(new Set(wonjinHit))),
+          "#섬세한_감수성_예민한촉",
+          "감수성이 풍부하고 상대방의 작은 변화에도 민감하게 반응하는 섬세함을 지녔습니다. 가까운 관계일수록 기대치가 높아 서운함을 느낄 수 있으므로, 적당한 거리감과 취미 생활로 에너지를 분산하면 좋습니다."
+        );
+      }
+
+      const goranPairs = [[0, 2], [1, 5], [3, 5], [4, 8], [7, 11]];
+      if (goranPairs.some(([g, j]) => dGan === g && dJi === j)) {
+        addSinsal(
+          "고란살 (孤鸞殺)",
+          `일주(${CHEONGAN[dGan]}${JIJI[dJi]})`,
+          "#독립적인_자아_자기주도",
+          "타인에게 의존하기보다 스스로의 능력으로 당당히 서려는 독립심이 매우 강한 기질입니다. 배우자와 각자의 전문 영역과 프라이버시를 존중하는 수평적 관계를 맺을 때 가장 행복한 가정을 이룹니다."
+        );
+      }
+
+      if (gwiinList.length === 0) {
+        addGwiin(
+          "자수성가형 순수 원국 (無殺吉星)",
+          "원국 전체 조화",
+          "#내실탄탄_자력성취",
+          "외부의 요행이나 특수 길성에 기대지 않고 본인의 실력과 꾸준함으로 운명을 개척하는 단단한 구조입니다. 시간이 지날수록 실력이 곧 가장 강력한 귀인이 되어 안정적인 성취를 보장합니다."
+        );
+      }
+
+      if (sinsalList.length === 0) {
+        addSinsal(
+          "중화(中和)의 평온 구조",
+          "원국 전체 조화",
+          "#기복없는_안정밸런스",
+          "극단적인 기복이나 충동을 유발하는 강한 살성이 치우쳐 있지 않아 심리적 안정감과 현실 감각이 매우 뛰어납니다. 흔들림 없이 계획대로 자산을 모으고 삶을 가꾸어 가는 안정형 명식입니다."
+        );
+      }
+
+      return { gwiinList, sinsalList, allTraits: [...gwiinList, ...sinsalList] };
+    }
+
+    function evaluateLifeDifficulty(ohaengCount, isSingang, traitResult, sipsungCounts, ilgan, topSipsung) {
+      let score = 48;
+
+      const values = Object.values(ohaengCount);
+      const maxOh = Math.max(...values);
+      const zeroOhCount = values.filter(v => v === 0).length;
+      score += zeroOhCount * 6;
+      if (maxOh >= 4) score += 10;
+      else if (maxOh === 3) score += 4;
+
+      const challengeTitles = ["양인살 (羊刃殺)", "백호대살 (白虎大殺)", "괴강살 (魁罡殺)", "귀문관살 (鬼門關殺)", "역마살 (驛馬殺)"];
+      traitResult.sinsalList.forEach(t => {
+        if (challengeTitles.includes(t.title)) score += 6;
+      });
+      traitResult.gwiinList.forEach(t => {
+        if (t.locText !== "원국 전체 조화") score -= 5;
+      });
+
+      if (sipsungCounts["비겁"] >= 3 || sipsungCounts["관성"] >= 3) score += 5;
+
+      score = Math.min(94, Math.max(32, score));
+
+      let currentLv = 1;
+      let tierBadge = "";
+      let desc = "";
+
+      if (score <= 46) {
+        currentLv = 1;
+        tierBadge = "Lv.1 순항 · 안정형";
+        desc = "오행의 순환이 매끄럽고 귀인의 보호막이 탄탄하여 큰 풍파 없이 안정적으로 성장하는 <strong>평탄한 순항형 사주</strong>입니다. 요행을 쫓기보다 지금처럼 성실하게 내실을 다지면 중년 이후 남부럽지 않은 풍요와 평온을 누립니다.";
+      } else if (score <= 64) {
+        currentLv = 2;
+        tierBadge = "Lv.2 균형 · 성장형";
+        desc = "적당한 긴장감과 도약의 발판이 조화를 이룬 <strong>균형 잡힌 성장형 사주</strong>입니다. 인생의 주요 변곡점마다 스스로의 선택으로 판을 바꿀 수 있는 힘이 있으며, 노력한 만큼 정직하게 성과와 보상이 돌아오는 구조입니다.";
+      } else if (score <= 79) {
+        currentLv = 3;
+        tierBadge = "Lv.3 도전 · 자수성가형";
+        desc = "평범한 안주보다 변화와 성취를 통해 빛나는 <strong>자수성가형 승부사 사주</strong>입니다. 초년에는 스스로 길을 개척하느라 에너지 소모가 있을 수 있지만, 한 번 궤도에 오르면 남들이 쉽게 넘보지 못할 독보적인 입지와 자산을 구축합니다.";
+      } else {
+        currentLv = 4;
+        tierBadge = "Lv.4 하이리스크 · 대기만성형";
+        desc = "남다른 스케일과 극적인 반전 서사를 품은 <strong>대기만성·영웅형 사주</strong>입니다. 삶의 파도가 높은 만큼 그 파도를 탔을 때 얻는 사회적 성취와 보상의 크기도 압도적입니다. 위기를 기회로 바꾸는 강단이 당신의 가장 큰 무기입니다.";
+      }
+
+      const sipsungTagMap = {
+        "비겁": "#남눈치_안보는_주도형",
+        "식상": "#아이디어_실행천재",
+        "재성": "#현실감각_재테크고수",
+        "관성": "#책임감_명예지향",
+        "인성": "#생각이_깊은_전략가"
+      };
+
+      const tags = [
+        ...ILGAN_INSIGHT[ilgan].tags.slice(0, 2),
+        isSingang ? "#마이웨이_멘탈강자" : "#상황적응_유연한지혜",
+        sipsungTagMap[topSipsung],
+        ...(traitResult.gwiinList[0] ? [traitResult.gwiinList[0].shortTag] : []),
+        ...(traitResult.sinsalList[0] ? [traitResult.sinsalList[0].shortTag] : [])
+      ];
+
+      return { score, currentLv, tierBadge, desc, tags: Array.from(new Set(tags)) };
     }
 
     function getDaeunList(year, month, day, gender, yGan, mGan, mJi) {
       const isYangYear = (yGan % 2 === 0);
       const isForward = (gender === "M" && isYangYear) || (gender === "F" && !isYangYear);
-
       let targetDate = null;
       if (isForward) {
         for (let i = 0; i < JEOLGI_DATES.length; i++) {
           const [jm, jd] = JEOLGI_DATES[i];
-          if (jm > month || (jm === month && jd > day)) {
-            targetDate = Date.UTC(year, jm - 1, jd);
-            break;
-          }
+          if (jm > month || (jm === month && jd > day)) { targetDate = Date.UTC(year, jm - 1, jd); break; }
         }
         if (!targetDate) targetDate = Date.UTC(year + 1, 0, 6);
       } else {
         for (let i = JEOLGI_DATES.length - 1; i >= 0; i--) {
           const [jm, jd] = JEOLGI_DATES[i];
-          if (jm < month || (jm === month && jd <= day)) {
-            targetDate = Date.UTC(year, jm - 1, jd);
-            break;
-          }
+          if (jm < month || (jm === month && jd <= day)) { targetDate = Date.UTC(year, jm - 1, jd); break; }
         }
         if (!targetDate) targetDate = Date.UTC(year - 1, 11, 7);
       }
-
-      const birthUtc = Date.UTC(year, month - 1, day);
-      const diffDays = Math.abs(Math.round((targetDate - birthUtc) / 86400000));
-      let startAge = Math.round(diffDays / 3);
-      if (startAge < 1) startAge = 1;
-      if (startAge > 10) startAge = 10;
+      const diffDays = Math.abs(Math.round((targetDate - Date.UTC(year, month - 1, day)) / 86400000));
+      let startAge = Math.min(10, Math.max(1, Math.round(diffDays / 3)));
 
       const list = [];
       for (let i = 1; i <= 8; i++) {
         const step = isForward ? i : -i;
-        const g = mod(mGan + step, 10);
-        const j = mod(mJi + step, 12);
         list.push({
           age: startAge + (i - 1) * 10,
-          gan: g,
-          ji: j
+          gan: mod(mGan + step, 10),
+          ji: mod(mJi + step, 12)
         });
       }
-      return { isForward, startAge, list };
+      return list;
     }
 
-    // 대운 & 월운 전환 상태 저장용 전역 객체
     let daeunRenderData = [];
-    let monthRenderData2026 = [];
-    let monthRenderData2027 = [];
+    let monthData2026 = [];
+    let monthData2027 = [];
 
-    function selectDaeunTab(idx) {
-      const buttons = document.querySelectorAll("#daeunTabs .daeun-tab-btn");
-      buttons.forEach((btn, i) => btn.classList.toggle("active", i === idx));
-
+    function selectDaeun(idx) {
+      document.querySelectorAll("#daeunTabs .daeun-btn").forEach((b, i) => b.classList.toggle("active", i === idx));
       const item = daeunRenderData[idx];
       if (!item) return;
-
-      document.getElementById("daeunSwitchPanel").innerHTML = `
+      document.getElementById("daeunPanel").innerHTML = `
         <div class="switch-panel">
-          <div class="switch-panel-header">
-            <div class="switch-panel-title">✦ ${item.age}세 ~ ${item.age + 9}세 : ${item.ganjiName} 대운 ${item.isCurrent ? "(현재 대운)" : ""}</div>
-            <div class="switch-panel-pill">${item.ganSip} · ${item.jiSip}</div>
-          </div>
-          <p>${item.p1}</p>
-          <p>${item.p2}</p>
+          <h4>✦ ${item.age}세 ~ ${item.age + 9}세 : ${item.ganjiName} 대운 (${item.theme}) ${item.isCurr ? "· 현재 구간" : ""}</h4>
+          <p>${item.desc1}</p>
+          <p>${item.desc2}</p>
+          <p>${item.desc3}</p>
         </div>
       `;
     }
 
-    function selectMonthTab(yearNum, idx) {
-      const tabContainerId = yearNum === 2026 ? "monthTabs2026" : "monthTabs2027";
-      const panelId = yearNum === 2026 ? "monthPanel2026" : "monthPanel2027";
-      const dataList = yearNum === 2026 ? monthRenderData2026 : monthRenderData2027;
-
-      const buttons = document.querySelectorAll(`#${tabContainerId} .month-tab-btn`);
-      buttons.forEach((btn, i) => btn.classList.toggle("active", i === idx));
-
-      const item = dataList[idx];
+    function selectMonth(yr, idx) {
+      const tabId = yr === 2026 ? "monthTabs2026" : "monthTabs2027";
+      const panelId = yr === 2026 ? "monthPanel2026" : "monthPanel2027";
+      const list = yr === 2026 ? monthData2026 : monthData2027;
+      document.querySelectorAll(`#${tabId} .month-btn`).forEach((b, i) => b.classList.toggle("active", i === idx));
+      const item = list[idx];
       if (!item) return;
-
       document.getElementById(panelId).innerHTML = `
         <div class="switch-panel">
-          <div class="switch-panel-header">
-            <div class="switch-panel-title">✦ ${yearNum}년 ${item.monthLabel} (${item.ganji})</div>
-            <div class="switch-panel-pill">${item.sipPair}</div>
+          <h4>✦ ${yr}년 ${item.month} — ${item.keyword}</h4>
+          <p>${item.overview}</p>
+          <div class="month-detail-list">
+            <div class="month-detail-item"><strong>💼 일 · 재물운:</strong> ${item.workMoney}</div>
+            <div class="month-detail-item"><strong>🌿 관계 · 컨디션:</strong> ${item.relationHealth}</div>
           </div>
-          <p>${item.desc}</p>
         </div>
       `;
     }
@@ -2008,6 +2137,21 @@
       const disabled = this.checked;
       document.getElementById("hour").disabled = disabled;
       document.getElementById("minute").disabled = disabled;
+      if (disabled) {
+        document.getElementById("hour").value = "";
+        document.getElementById("minute").value = "";
+      }
+    });
+
+    document.getElementById("backToInputBtn").addEventListener("click", function () {
+      const resultView = document.getElementById("resultView");
+      const inputView = document.getElementById("inputView");
+
+      resultView.classList.remove("view-visible");
+      resultView.classList.add("view-hidden");
+      inputView.classList.remove("view-hidden");
+      inputView.classList.add("view-visible");
+      window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
     document.getElementById("sajuForm").addEventListener("submit", function (e) {
@@ -2023,38 +2167,24 @@
       const minute = unknownTime ? 0 : Number(document.getElementById("minute").value);
       const userQuestion = document.getElementById("userQuestion").value.trim();
 
-      let year = inputYear;
-      let month = inputMonth;
-      let day = inputDay;
-      let dateDisplayText = `양력 ${year}년 ${month}월 ${day}일`;
+      let year = inputYear, month = inputMonth, day = inputDay;
+      let dateLabel = `양력 ${year}년 ${month}월 ${day}일`;
 
       if (calendarType === "solar") {
-        const checkDate = new Date(year, month - 1, day);
-        if (
-          checkDate.getFullYear() !== year ||
-          checkDate.getMonth() !== month - 1 ||
-          checkDate.getDate() !== day
-        ) {
-          alert("유효하지 않은 양력 날짜입니다. 다시 확인해주세요.");
+        const d = new Date(year, month - 1, day);
+        if (d.getFullYear() !== year || d.getMonth() !== month - 1 || d.getDate() !== day) {
+          alert("유효하지 않은 양력 날짜입니다. 다시 확인해 주세요.");
           return;
         }
       } else {
-        if (inputDay > 30) {
-          alert("음력은 최대 30일까지 있습니다. 날짜를 다시 확인해주세요.");
+        const isLeap = calendarType === "lunarLeap";
+        const conv = lunarToSolar(inputYear, inputMonth, inputDay, isLeap);
+        if (!conv) {
+          alert("유효하지 않은 음력 날짜입니다. 다시 확인해 주세요.");
           return;
         }
-        const isLeap = (calendarType === "lunarLeap");
-        const converted = lunarToSolar(inputYear, inputMonth, inputDay, isLeap);
-        if (!converted) {
-          alert(isLeap
-            ? `${inputYear}년 음력 ${inputMonth}월에는 윤달이 없거나 유효하지 않은 날짜입니다.`
-            : "유효하지 않은 음력 날짜입니다. 연·월·일을 다시 확인해주세요.");
-          return;
-        }
-        year = converted.year;
-        month = converted.month;
-        day = converted.day;
-        dateDisplayText = `음력${isLeap ? "(윤)" : ""} ${inputYear}.${inputMonth}.${inputDay} → 양력 ${year}.${month}.${day}`;
+        year = conv.year; month = conv.month; day = conv.day;
+        dateLabel = `음력${isLeap ? "(윤)" : ""} ${inputYear}.${inputMonth}.${inputDay} → 양력 ${year}.${month}.${day}`;
       }
 
       const [yGan, yJi] = getYearPillar(year, month, day);
@@ -2063,574 +2193,649 @@
       const [hGan, hJi] = getHourPillar(dGan, hour, minute);
 
       const pillars = [
-        { role: "시주 · 말년/결실", gan: hGan, ji: hJi, isUnknown: unknownTime, isIlju: false },
-        { role: "일주 · 나/배우자", gan: dGan, ji: dJi, isUnknown: false, isIlju: true },
-        { role: "월주 · 청년/사회", gan: mGan, ji: mJi, isUnknown: false, isIlju: false },
-        { role: "년주 · 초년/조상", gan: yGan, ji: yJi, isUnknown: false, isIlju: false }
+        { role: "시주 · 말년", shortRole: "시주", gan: hGan, ji: hJi, isUnknown: unknownTime, isIlju: false },
+        { role: "일주 · 본원", shortRole: "일주", gan: dGan, ji: dJi, isUnknown: false, isIlju: true },
+        { role: "월주 · 사회", shortRole: "월주", gan: mGan, ji: mJi, isUnknown: false, isIlju: false },
+        { role: "년주 · 초년", shortRole: "년주", gan: yGan, ji: yJi, isUnknown: false, isIlju: false }
       ];
-
       const activePillars = pillars.filter(p => !p.isUnknown);
+
       const ilgan = CHEONGAN[dGan];
       const ilganOh = CHEONGAN_OHAENG[dGan];
       const ilji = JIJI[dJi];
-      const iljuName = `${ilgan}${ilji}(${CHEONGAN_HANJA[dGan]}${JIJI_HANJA[dJi]})`;
-      const zodiac = ZODIAC[yJi];
-      const currentYear = 2026;
-      const koreanAge = currentYear - year + 1;
+      const iljuTitle = `${ilgan}${ilji}(${CHEONGAN_HANJA[dGan]}${JIJI_HANJA[dJi]})`;
+      const insight = ILGAN_INSIGHT[ilgan];
+      const koreanAge = 2026 - year + 1;
       const pad2 = (n) => String(n).padStart(2, "0");
+
+      const ohaengCount = { "목": 0, "화": 0, "토": 0, "금": 0, "수": 0 };
+      activePillars.forEach(p => {
+        ohaengCount[CHEONGAN_OHAENG[p.gan]]++;
+        ohaengCount[JIJI_OHAENG[p.ji]]++;
+      });
+      const totalChars = activePillars.length * 2;
+      const myOhIdx = OHAENG_ORDER.indexOf(ilganOh);
+      const resourceOh = OHAENG_ORDER[mod(myOhIdx - 1, 5)];
+      const isSingang = (ohaengCount[ilganOh] + ohaengCount[resourceOh]) >= (totalChars / 2);
+
+      const sipsungCounts = { "비겁": 0, "식상": 0, "재성": 0, "관성": 0, "인성": 0 };
+      activePillars.forEach((p, idx) => {
+        if (idx !== 1) sipsungCounts[getSipsungGroup(dGan, p.gan)]++;
+        sipsungCounts[getSipsungGroup(dGan, JIJI_BONGI[p.ji])]++;
+      });
+      const topSipsung = Object.entries(sipsungCounts).sort((a, b) => b[1] - a[1])[0][0];
+
+      const traitResult = extractTraits(activePillars, yGan, yJi, mJi, dGan, dJi);
 
       // 리포트 헤더
       document.getElementById("reportHeader").innerHTML = `
-        <div class="report-kicker">ASTRAL MYSTIC · PERSONAL DESTINY ARCHIVE</div>
-        <h2>${iljuName} 일주 · 종합 사주팔자 심층 감정서</h2>
+        <div class="report-kicker">DESTINY ARCHIVE · PERSONAL REPORT</div>
+        <h2>${iljuTitle} 일주 · 사주 심층 감정서</h2>
+        <div class="report-summary-line">${insight.summary}</div>
         <div class="report-meta">
-          <span>${dateDisplayText} ${unknownTime ? "(시간 모름)" : `${pad2(hour)}:${pad2(minute)}`}</span>
-          <span>${gender === "M" ? "남성" : "여성"} · ${koreanAge}세</span>
-          <span>${zodiac}띠</span>
-          <span>일간(본원): ${ilgan}${CHEONGAN_HANJA[dGan]} (${ilganOh})</span>
+          <span>${dateLabel} ${unknownTime ? "(시간 미상)" : `${pad2(hour)}:${pad2(minute)}`}</span>
+          <span>${gender === "M" ? "남성" : "여성"} · ${koreanAge}세 (${ZODIAC[yJi]}띠)</span>
+          <span>일간: ${insight.symbol}</span>
         </div>
       `;
 
-      // 1. 사주팔자 네 기둥 카드
-      document.getElementById("pillarsTableWrap").innerHTML = `
-        <div class="pillars-cards-grid">
-          ${pillars.map((p, idx) => {
-            if (p.isUnknown) {
-              return `
-                <div class="pillar-luxury-card">
-                  <div class="pillar-role">${p.role}</div>
-                  <div class="pillar-sipsung-top">미상</div>
-                  <div class="pillar-glyph-box">
-                    <div class="hanja-big" style="color:#C7BCD6;">?</div>
-                    <div class="hanja-sub">시간 모름</div>
-                  </div>
-                  <div class="pillar-glyph-box">
-                    <div class="hanja-big" style="color:#C7BCD6;">?</div>
-                    <div class="hanja-sub">시주 제외</div>
-                  </div>
-                  <div class="pillar-footer-meta">
-                    <span>지장간: -</span>
-                    <span>십이운성: -</span>
-                  </div>
-                </div>
-              `;
-            }
+      // 인생 난이도 스코어 & 직관 해시태그 + 산출 기준 및 전체 4단계 레벨 가이드
+      const diffData = evaluateLifeDifficulty(ohaengCount, isSingang, traitResult, sipsungCounts, ilgan, topSipsung);
+      const allLevels = [
+        { lv: 1, name: "Lv.1 순항 · 안정형", range: "32~46점", summary: "오행 순환이 매끄럽고 큰 굴곡 없이 평온하고 안정적으로 쌓아가는 타입" },
+        { lv: 2, name: "Lv.2 균형 · 성장형", range: "47~64점", summary: "적당한 긴장과 기회가 공존하며 노력한 만큼 정직하게 성취하는 타입" },
+        { lv: 3, name: "Lv.3 도전 · 자수성가형", range: "65~79점", summary: "스스로 길을 개척하는 에너지가 강해 궤도에 오르면 크게 도약하는 타입" },
+        { lv: 4, name: "Lv.4 하이리스크 · 대기만성형", range: "80~94점", summary: "인생의 파도가 역동적인 만큼 위기를 돌파했을 때 압도적 보상을 얻는 타입" }
+      ];
 
-            const gOh = CHEONGAN_OHAENG[p.gan];
-            const jOh = JIJI_OHAENG[p.ji];
-            const topSip = idx === 1 ? "일간 (본원)" : getSipsung(dGan, p.gan);
-            const botSip = getSipsung(dGan, JIJI_BONGI[p.ji]);
-            const unsung = getSibiUnsung(dGan, p.ji);
-
-            return `
-              <div class="pillar-luxury-card ${p.isIlju ? "highlight-ilju" : ""}">
-                <div class="pillar-role">${p.role}</div>
-                <div class="pillar-sipsung-top">${topSip}</div>
-                <div class="pillar-glyph-box">
-                  <div class="hanja-big ${OHAENG_CLASS[gOh]}" style="background:transparent;">${CHEONGAN[p.gan]}<span style="font-size:1rem;">(${CHEONGAN_HANJA[p.gan]})</span></div>
-                  <div class="hanja-sub">${gOh} · ${p.gan % 2 === 0 ? "양(陽)" : "음(陰)"}</div>
+      document.getElementById("difficultyCard").innerHTML = `
+        <div class="difficulty-top">
+          <div class="difficulty-label-wrap">
+            <span class="difficulty-eyebrow">LIFE DIFFICULTY INDEX</span>
+            <div class="difficulty-title">
+              <span>내 사주 인생 난이도 지수</span>
+              <span class="difficulty-tier-badge">${diffData.tierBadge}</span>
+            </div>
+          </div>
+          <div class="difficulty-score-display">
+            <span class="difficulty-score-num">${diffData.score}</span>
+            <span class="difficulty-score-max">/ 100점</span>
+          </div>
+        </div>
+        <div class="difficulty-bar-track">
+          <div class="difficulty-bar-fill" style="width: ${diffData.score}%;"></div>
+        </div>
+        <p class="difficulty-desc">${diffData.desc}</p>
+        <div class="hashtag-row">
+          ${diffData.tags.map((tag, idx) => `<span class="saju-tag ${idx < 2 ? "gold-tag" : ""}">${tag}</span>`).join("")}
+        </div>
+        <div class="level-guide-box">
+          <div class="criteria-note">
+            <strong>✦ 난이도 산출 기준:</strong> 사주 여덟 글자의 <strong>오행 균형도</strong>(편중·결핍 여부), 역동적인 변화를 부르는 <strong>특수 신살</strong>(양인·백호·괴강·역마 등), 위기를 완충하는 <strong>귀인 보호막</strong> 유무를 종합해 책정했습니다. 점수가 높을수록 인생의 굴곡과 스케일이 크고, 낮을수록 평탄하고 안정적인 흐름을 뜻합니다.
+          </div>
+          <div class="level-grid">
+            ${allLevels.map(item => `
+              <div class="level-item ${item.lv === diffData.currentLv ? "current-lv" : ""}">
+                <div class="level-item-head">
+                  <span>${item.name} ${item.lv === diffData.currentLv ? "◀ 현재" : ""}</span>
+                  <span class="lv-range">${item.range}</span>
                 </div>
-                <div class="pillar-glyph-box">
-                  <div class="hanja-big ${OHAENG_CLASS[jOh]}" style="background:transparent;">${JIJI[p.ji]}<span style="font-size:1rem;">(${JIJI_HANJA[p.ji]})</span></div>
-                  <div class="hanja-sub">${jOh} · ${botSip}</div>
-                </div>
-                <div class="pillar-footer-meta">
-                  <span>지장간: <strong>${JIJANGGAN_TEXT[p.ji]}</strong></span>
-                  <span>십이운성: <strong>${unsung}</strong></span>
-                </div>
+                <div>${item.summary}</div>
               </div>
-            `;
-          }).join("")}
+            `).join("")}
+          </div>
         </div>
       `;
 
-      // 오행 분포
-      const ohaengCount = { "목": 0, "화": 0, "토": 0, "금": 0, "수": 0 };
-      activePillars.forEach(p => {
-        ohaengCount[CHEONGAN_OHAENG[p.gan]] += 1;
-        ohaengCount[JIJI_OHAENG[p.ji]] += 1;
-      });
-      const totalChars = activePillars.length * 2;
-
-      document.getElementById("ohaengBox").innerHTML = Object.entries(ohaengCount).map(([oh, cnt]) => {
-        const pct = Math.round((cnt / totalChars) * 100);
-        const cls = OHAENG_CLASS[oh];
+      // 1. 사주 원국 4기둥 & 오행 균형
+      document.getElementById("pillarsGrid").innerHTML = pillars.map(p => {
+        if (p.isUnknown) {
+          return `
+            <div class="pillar-card">
+              <div class="pillar-role">${p.role}</div>
+              <div class="pillar-ganji" style="opacity:0.35;">미상</div>
+              <div class="pillar-element">시주 제외</div>
+            </div>
+          `;
+        }
         return `
-          <div class="ohaeng-row">
-            <strong class="${cls}" style="background:transparent;">${oh} (${cnt}개)</strong>
-            <div class="bar-bg"><div class="bar-fill ${cls}" style="width: ${Math.min(pct * 2, 100)}%;"></div></div>
-            <span style="text-align:right; font-weight:600; color:var(--text-secondary);">${pct}%</span>
+          <div class="pillar-card ${p.isIlju ? "ilju-focus" : ""}">
+            <div class="pillar-role">${p.role}</div>
+            <div class="pillar-ganji">${CHEONGAN[p.gan]}${JIJI[p.ji]}</div>
+            <div class="pillar-element">${CHEONGAN_HANJA[p.gan]}${JIJI_HANJA[p.ji]} · ${CHEONGAN_OHAENG[p.gan]}/${JIJI_OHAENG[p.ji]}</div>
           </div>
         `;
       }).join("");
 
-      // 신강/신약 및 합충 분석
-      const myOhIdx = OHAENG_ORDER.indexOf(ilganOh);
-      const resourceOh = OHAENG_ORDER[mod(myOhIdx - 1, 5)];
-      const outputOh = OHAENG_ORDER[mod(myOhIdx + 1, 5)];
-      const wealthOh = OHAENG_ORDER[mod(myOhIdx + 2, 5)];
-
-      const supportCount = ohaengCount[ilganOh] + ohaengCount[resourceOh];
-      const isSingang = supportCount >= (totalChars / 2);
-      const entries = Object.entries(ohaengCount);
-      const maxCnt = Math.max(...entries.map(([, v]) => v));
-      const strongOh = entries.filter(([, v]) => v === maxCnt).map(([k]) => `${k}(${maxCnt}개)`).join(", ");
-      const missingOh = entries.filter(([, v]) => v === 0).map(([k]) => k);
-      const interactions = analyzeInteractions(activePillars);
-
-      const ohColorTip = {
-        "목": "청록색·에메랄드 계열, 산책과 독서, 아침 시간대 활용",
-        "화": "버건디·로즈골드 계열, 밝은 조명, 유산소 운동과 적극적 표현",
-        "토": "샴페인골드·샌드베이지 계열, 규칙적인 생활 루틴과 명상",
-        "금": "실버·화이트펄 계열, 결단력 있는 정리정돈과 근력 운동",
-        "수": "딥바이올렛·미드나잇블루 계열, 충분한 수분 섭취와 깊이 있는 사색"
+      const ohColors = {
+        "목": "#34D399", "화": "#F472B6", "토": "#E6C786", "금": "#CBD5E1", "수": "#60A5FA"
+      };
+      const ohMeanings = {
+        "목": "목(木) · 성장·기획",
+        "화": "화(火) · 열정·표현",
+        "토": "토(土) · 신뢰·안정",
+        "금": "금(金) · 결단·원칙",
+        "수": "수(水) · 지혜·유연"
       };
 
-      document.getElementById("basicDetailBox").innerHTML = `
-        <h3>1) 신강·신약(身强·身弱) 에너지 균형 분석</h3>
-        <p>당신의 사주 원국은 나를 상징하는 <strong>${ilgan}(${ilganOh})</strong> 기운과 나를 생(生)하여 돕는 인성(<strong>${resourceOh}</strong>) 기운이 전체 ${totalChars}글자 중 <strong>${supportCount}개</strong>를 차지하여 <strong>${isSingang ? "신강(身强)한 사주" : "신약(身弱)한 사주"}</strong>에 해당합니다.</p>
+      document.getElementById("ohaengChartBox").innerHTML = OHAENG_ORDER.map(oh => {
+        const cnt = ohaengCount[oh];
+        const pct = Math.round((cnt / totalChars) * 100);
+        return `
+          <div class="gauge-row">
+            <strong>${ohMeanings[oh]}</strong>
+            <div class="bar-bg"><div class="bar-fill" style="width:${Math.min(100, pct * 2)}%; background:${ohColors[oh]};"></div></div>
+            <span style="text-align:right; font-weight:700;">${cnt}개</span>
+          </div>
+        `;
+      }).join("");
+
+      const missingOh = OHAENG_ORDER.filter(o => ohaengCount[o] === 0);
+      const strongestOh = OHAENG_ORDER.slice().sort((a, b) => ohaengCount[b] - ohaengCount[a])[0];
+      const ohSupplementGuide = {
+        "목": "새로운 배움과 기획, 아침 산책이나 독서 루틴을 늘리면 실행력과 성장 동력이 살아납니다.",
+        "화": "적극적인 대외 소통, 운동, 자신의 생각과 결과물을 외부에 표현하는 활동을 늘릴 때 운이 트입니다.",
+        "토": "규칙적인 생활 루틴과 기록 습관, 신뢰할 수 있는 장기 자산 관리에 집중하면 중심이 단단해집니다.",
+        "금": "우선순위를 명확히 정리하고 불필요한 관계를 정돈하는 결단력을 발휘할 때 일의 효율이 극대화됩니다.",
+        "수": "충분한 수면과 휴식, 깊이 있는 사색과 데이터 분석 습관을 들이면 지혜로운 해법이 열립니다."
+      };
+
+      document.getElementById("ohaengExplainBox").innerHTML = `
+        <h3>에너지 균형: ${isSingang ? "신강(身强) · 주도형 밸런스" : "신약(身弱) · 조화형 밸런스"}</h3>
         <p>${isSingang
-          ? `신강한 사주는 자아의 중심이 단단하고 주체성이 강해, 외부 환경에 쉽게 휘둘리지 않고 자신의 길을 개척하는 힘이 큽니다. 에너지를 밖으로 표출하는 <strong>식상(${outputOh})</strong>과 현실적 결과물을 취하는 <strong>재성(${wealthOh})</strong>을 적극적으로 활용할 때 삶의 성취도가 높아집니다.`
-          : `신약한 사주는 주체성이 약하다는 뜻이 아니라, 주변 환경과 타인의 의도를 읽어내는 감각과 유연한 적응력이 매우 뛰어나다는 의미입니다. 혼자 모든 것을 짊어지기보다 든든한 <strong>인성(${resourceOh})</strong>의 지식·자격과 <strong>비겁(${ilganOh})</strong>의 동료·파트너십을 통해 힘을 키울 때 크게 성공합니다.`}</p>
-
-        <h3>2) 오행(五行) 과다·부족 및 개운(開運) 처방</h3>
-        <p>원국에서 가장 왕성한 기운은 <strong>${strongOh}</strong>입니다. 이 오행은 당신이 타고난 가장 강력한 무기이자 재능의 원천이지만, 지나치게 한쪽으로 쏠리면 고집이나 조급함으로 나타날 수 있으므로 의식적인 조절이 필요합니다.</p>
-        <p>${missingOh.length > 0
-          ? `반면 원국 표면에 드러나지 않은 오행은 <strong>${missingOh.join(", ")}</strong>입니다. 일상에서 <strong>${missingOh.map(o => `${o}(${ohColorTip[o]})`).join(" / ")}</strong>을 가까이하면 오행의 순환이 원활해져 막혔던 운이 풀립니다.`
-          : `다섯 가지 오행이 원국에 빠짐없이 고루 갖추어져 있어, 어떤 환경에서도 스스로 균형을 회복하는 자생력과 위기 대처 능력이 매우 우수합니다.`}</p>
-
-        <h3>3) 원국 내 천간·지지 합(合)과 충(沖)의 역학</h3>
-        <ul>${interactions.map(rel => `<li>${rel}</li>`).join("")}</ul>
+          ? "나를 지탱하는 중심 에너지가 단단하여 외부 환경이나 타인의 시선에 쉽게 흔들리지 않고 스스로 방향을 개척하는 힘이 강합니다. 내면에 축적된 에너지를 밖으로 표출하여 일과 재물, 창작의 결과물로 연결할 때 가장 크게 성장합니다."
+          : "주변 환경의 변화와 사람의 심리를 읽어내는 감각이 뛰어나고 유연한 적응력을 갖추고 있습니다. 모든 일을 혼자 짊어지기보다 든든한 조력자, 전문 시스템, 검증된 파트너와 협력할 때 훨씬 큰 성취를 이룹니다."}</p>
+        <h3>핵심 주도 오행(${strongestOh}) 및 보완 포인트</h3>
+        <p>원국에서 가장 중심이 되는 기운은 <strong>${strongestOh}(${ohaengCount[strongestOh]}개)</strong>로, 삶의 주요 결정에서 이 오행의 성향이 강하게 작동합니다. ${missingOh.length > 0
+          ? `반면 원국 표면에 드러나지 않은 오행은 <strong>${missingOh.join(", ")}</strong>입니다. ${ohSupplementGuide[missingOh[0]]}`
+          : "다섯 가지 오행이 원국에 빠짐없이 고루 자리 잡아, 어떤 환경 변화 속에서도 스스로 균형을 되찾는 회복력이 매우 우수합니다."}</p>
       `;
 
-      // 2. 일주 분석 & 성격적 특성
-      const iljiSipsung = getSipsung(dGan, JIJI_BONGI[dJi]);
-      const woljiSipsung = getSipsung(dGan, JIJI_BONGI[mJi]);
+      // 2. 일주와 본연의 기질 + 성격상 장단점 카드 렌더링
       document.getElementById("iljuBox").innerHTML = `
-        <h3>1) ${iljuName} 일주의 물상(物象)과 본질</h3>
-        <p>명리학에서 일주(日柱)는 '나 자신' 그 자체를 의미합니다. 당신의 일간 <strong>${ilgan}(${CHEONGAN_HANJA[dGan]})</strong>은 자연의 물상으로 비유하면 <strong>'${ILGAN_DEEP[ilgan].metaphor}'</strong>입니다. ${ILGAN_DEEP[ilgan].core}</p>
-        <p>${ILGAN_DEEP[ilgan].shadow}</p>
-
-        <h3>2) 타고난 성격적 특성</h3>
-        <p><strong>[기본 성격과 행동 양식]</strong> ${ILGAN_DEEP[ilgan].personality}</p>
-        <p><strong>[사회적 모습 vs 내면의 속마음]</strong> 밖에서 다른 사람들을 대할 때는 월지(${JIJI[mJi]}·<strong>${woljiSipsung}</strong>)의 기운이 먼저 드러나 <strong>${getSipsungGroup(woljiSipsung)}</strong>다운 면모를 보이지만, 가까운 사람과 함께할 때는 일지(${ilji}·<strong>${iljiSipsung}</strong>)의 본성인 <strong>${getSipsungGroup(iljiSipsung)}</strong>의 기질이 진솔하게 나타납니다.</p>
-
-        <h3>3) 일지(日支) '${ilji}'와 지장간(${JIJANGGAN_TEXT[dJi]})의 잠재력</h3>
-        <p>일간 아래에 자리한 일지 <strong>${ilji}(${JIJI_HANJA[dJi]})</strong>는 <strong>'${ILJI_DEEP[ilji].nature}'</strong>의 에너지를 품고 있습니다. ${ILJI_DEEP[ilji].trait}</p>
+        <h3>본연의 기질과 타고난 핵심 에너지</h3>
+        <p>${insight.strength}</p>
+        <h3>일지 '${ilji}(${JIJI_HANJA[dJi]})'에 담긴 내면 심리와 행동 패턴</h3>
+        <p>${ILJI_INSIGHT[ilji]} 겉으로 드러나는 일간 <strong>'${ilgan}'</strong>의 매력과 속마음을 움직이는 일지 <strong>'${ilji}'</strong>의 에너지가 결합하여, 중요한 순간마다 흔들리지 않는 나만의 기준을 만들어 냅니다.</p>
       `;
 
-      // 3. 십성 분석
-      const sipsungCounts = { "비겁": 0, "식상": 0, "재성": 0, "관성": 0, "인성": 0 };
-      const sipsungItems = [];
-      activePillars.forEach((p, idx) => {
-        if (idx !== 1) sipsungItems.push(getSipsung(dGan, p.gan));
-        sipsungItems.push(getSipsung(dGan, JIJI_BONGI[p.ji]));
-      });
-
-      sipsungItems.forEach(s => {
-        if (["비견", "겁재"].includes(s)) sipsungCounts["비겁"]++;
-        else if (["식신", "상관"].includes(s)) sipsungCounts["식상"]++;
-        else if (["편재", "정재"].includes(s)) sipsungCounts["재성"]++;
-        else if (["편관", "정관"].includes(s)) sipsungCounts["관성"]++;
-        else sipsungCounts["인성"]++;
-      });
-
-      const sipsungDescriptions = {
-        "비겁": "자아, 주체성, 독립심, 경쟁력, 형제·동료운",
-        "식상": "표현력, 창의성, 언변, 손재주, 연구·창작·사업 수완",
-        "재성": "재물 감각, 현실성, 목표 달성력, 결과물 관리",
-        "관성": "명예, 책임감, 조직 적응력, 리더십, 사회적 지위",
-        "인성": "학문, 사고력, 기획력, 자격·문서운, 윗사람의 후원"
-      };
-
-      document.getElementById("sipsungGrid").innerHTML = Object.entries(sipsungCounts).map(([grp, cnt]) => `
-        <div class="mini-card">
-          <h4>${grp} — ${cnt}개 (${cnt === 0 ? "무(無)십성" : cnt >= 3 ? "발달" : "적정"})</h4>
-          <p style="color:var(--text-muted); font-size:0.85rem;">${sipsungDescriptions[grp]}</p>
+      document.getElementById("personalityCardsContainer").innerHTML = `
+        <div class="trait-group-title">
+          <span>✦ 사주 성격상 핵심 장점 (타고난 무기)</span>
+          <span class="trait-count-pill">핵심 강점 2선</span>
         </div>
-      `).join("");
+        <div class="trait-grid">
+          ${insight.prosCards.map(c => `
+            <div class="trait-card gwiin">
+              <div class="trait-card-top">
+                <span class="trait-tag">${c.badge}</span>
+                <span class="trait-pillar-loc">${c.loc}</span>
+              </div>
+              <h4>${c.title}</h4>
+              <p>${c.desc}</p>
+            </div>
+          `).join("")}
+        </div>
+
+        <div class="trait-group-title">
+          <span>✦ 보완해야 할 성격상 단점 (조율 및 개운 포인트)</span>
+          <span class="trait-count-pill">주의 성향 2선</span>
+        </div>
+        <div class="trait-grid">
+          ${insight.consCards.map(c => `
+            <div class="trait-card weakness">
+              <div class="trait-card-top">
+                <span class="trait-tag">${c.badge}</span>
+                <span class="trait-pillar-loc">${c.loc}</span>
+              </div>
+              <h4>${c.title}</h4>
+              <p>${c.desc}</p>
+            </div>
+          `).join("")}
+        </div>
+      `;
+
+      // 3. 십성 역량 분석
+      const sipsungMeta = [
+        { key: "비겁", label: "비겁 · 주체성", color: "#F472B6" },
+        { key: "식상", label: "식상 · 표현력", color: "#E6C786" },
+        { key: "재성", label: "재성 · 현실감각", color: "#34D399" },
+        { key: "관성", label: "관성 · 책임·명예", color: "#60A5FA" },
+        { key: "인성", label: "인성 · 기획·학문", color: "#A78BFA" }
+      ];
+
+      document.getElementById("sipsungChartBox").innerHTML = sipsungMeta.map(s => {
+        const cnt = sipsungCounts[s.key];
+        const widthPct = Math.min(100, 15 + cnt * 25);
+        return `
+          <div class="gauge-row">
+            <strong>${s.label}</strong>
+            <div class="bar-bg"><div class="bar-fill" style="width:${widthPct}%; background:${s.color};"></div></div>
+            <span style="text-align:right; font-weight:700;">${cnt}개</span>
+          </div>
+        `;
+      }).join("");
 
       const sortedSipsung = Object.entries(sipsungCounts).sort((a, b) => b[1] - a[1]);
-      const topSipsung = sortedSipsung[0];
-      const zeroSipsungs = sortedSipsung.filter(([, c]) => c === 0).map(([g]) => g);
+      const secondSipsung = sortedSipsung[1][0];
 
-      const sipsungDeepMap = {
-        "비겁": "주체성과 자존심이 강해 남의 지시를 받기보다 스스로 기획하고 결정하는 위치에서 최고의 능력을 발휘합니다. 프리랜서, 전문직, 독립 사업, 프로젝트 리더에 적합합니다.",
-        "식상": "아이디어와 표현력, 실행력이 뛰어나 무(無)에서 유(有)를 창조하는 재능이 탁월합니다. 콘텐츠, 교육, 기획, 마케팅, 예술, 전문 기술 분야에서 두각을 나타냅니다.",
-        "재성": "현실 감각과 목표 의식이 뚜렷하여 결과물을 만들어내는 수완이 대단합니다. 비즈니스, 금융, 유통, 자산 관리, 경영 분야에서 강점을 보이며 일한 만큼 확실한 보상을 챙깁니다.",
-        "관성": "원칙과 책임감, 사회적 신용을 중시하여 공직, 대기업, 전문 관리직, 조직 리더로 성장하기에 매우 유리합니다. 신뢰를 쌓아 올릴수록 더 큰 권한과 안정적인 지위가 주어집니다.",
-        "인성": "깊이 있는 사고력과 수용력, 기획 및 분석 능력이 뛰어납니다. 학문, 연구, 자격증 기반 전문직, 컨설팅, 전략 기획 분야에서 독보적인 역량을 발휘합니다."
+      const sipsungAdvice = {
+        "비겁": "스스로 결정권을 쥐고 독립적으로 움직일 때 최고의 능률을 발휘합니다. 남의 지시를 수동적으로 따르기보다 직접 기획하고 주도하는 자리에서 빛나며, 전문직, 프리랜서, 독립 사업, 프로젝트 리더처럼 자율성이 보장되는 환경과 잘 맞습니다.",
+        "식상": "아이디어를 현실로 구현하는 창의력과 표현력, 손재주가 핵심 무기입니다. 남들이 보지 못하는 새로운 관점을 제시하는 능력이 뛰어나 콘텐츠, 기획, 디자인, 마케팅, 교육, IT 개발, 전문 기술 분야에서 독보적인 두각을 나타냅니다.",
+        "재성": "목표 달성력과 현실적인 손익 계산이 정확하며, 일을 마무리 짓는 결과 지향적 에너지가 강합니다. 비즈니스, 금융, 유통, 영업, 자산 관리, 경영 전략 등 노력한 만큼 명확한 경제적 보상이 따르는 영역에서 강점을 보입니다.",
+        "관성": "원칙과 사회적 신용을 중시하며 조직 내에서 빠르게 신뢰를 얻는 관리형 인재입니다. 책임감이 투철하고 공과 사를 명확히 구분하여 공직, 대기업, 법조·행정, 전문 관리직처럼 체계가 잡힌 곳에서 승진과 명예를 거머쥡니다.",
+        "인성": "깊이 있는 사고력과 분석력, 문서·자격 운이 뛰어납니다. 현상의 본질을 꿰뚫어 보는 통찰력과 학습 능력이 탁월하여 연구, 컨설팅, 전략 기획, 교육, 전문 자격증 기반 직종에서 대체 불가능한 역량을 발휘합니다."
       };
 
-      const zeroSipsungAdvice = {
-        "비겁": "주변 사람들과 경쟁하기보다 각자의 영역을 존중하는 합리적인 성향입니다. 의식적으로 자기 주장을 명확히 표현하는 연습이 도움이 됩니다.",
-        "식상": "실속과 결과를 중시하는 신중한 성향입니다. 머릿속의 좋은 아이디어를 말과 글, 행동으로 적극적으로 표현하면 기회가 훨씬 빠르게 찾아옵니다.",
-        "재성": "물질적 계산보다 가치와 명분을 중시하는 순수함이 있습니다. 재무 관리 시스템을 자동화하고 현실적인 목표 수치를 설정하면 재물운이 단단해집니다.",
-        "관성": "자유로운 영혼으로 틀에 얽매이는 것을 싫어하는 창의적 기질입니다. 스스로 마감 기한과 규칙을 정해 루틴을 만들면 사회적 성취가 배가됩니다.",
-        "인성": "이론보다 직접 부딪혀 경험하며 배우는 실전형 인재입니다. 중요한 계약을 앞두고는 한 번 더 꼼꼼히 문서와 조건을 검토하는 습관이 큰 재산을 지켜줍니다."
-      };
-
-      document.getElementById("sipsungDetailBox").innerHTML = `
-        <h3>1) 직업운과 핵심 무기 — 가장 발달한 '${topSipsung[0]}' (${topSipsung[1]}개) 활용법</h3>
-        <p>${sipsungDeepMap[topSipsung[0]]}</p>
-        <h3>2) 균형 포인트 — ${zeroSipsungs.length > 0 ? `원국에 드러나지 않은 '${zeroSipsungs.join(", ")}' 보완 전략` : "오십성 균형 활용 전략"}</h3>
-        <p>${zeroSipsungs.length > 0
-          ? zeroSipsungs.map(z => `<strong>[${z} 보완]</strong> ${zeroSipsungAdvice[z]}`).join("<br/>")
-          : "비겁·식상·재성·관성·인성의 다섯 가지 사회적 무기가 원국에 고루 배치되어 있어 상황에 따라 유연하게 태세를 전환하는 다재다능함이 큰 장점입니다."}</p>
+      document.getElementById("sipsungExplainBox").innerHTML = `
+        <h3>가장 발달한 핵심 무기: ${topSipsung} 중심 구조 (보조 역량: ${secondSipsung})</h3>
+        <p>${sipsungAdvice[topSipsung]}</p>
+        <h3>시너지 활용 전략</h3>
+        <p>주력 무기인 <strong>[${topSipsung}]</strong>의 강점에 두 번째로 발달한 <strong>[${secondSipsung}]</strong>의 감각을 결합하면 경쟁력이 배가됩니다. 커리어를 선택할 때는 단순히 연봉만 보기보다 이 두 가지 역량을 동시에 쓸 수 있는 직무를 고르는 것이 장기적인 성공의 열쇠입니다.</p>
       `;
 
-      // 4. 십이운성 분석
-      document.getElementById("unsungGrid").innerHTML = activePillars.map(p => {
-        const u = getSibiUnsung(dGan, p.ji);
-        return `
-          <div class="mini-card">
-            <h4>${p.role}: <strong>${u}</strong> (${JIJI[p.ji]})</h4>
-            <p style="color:var(--text-muted); font-size:0.85rem;">${UNSUNG_DESC[u]}</p>
-          </div>
-        `;
-      }).join("");
+      // 4. 길신·귀인 & 특수 신살 분리 렌더링
+      document.getElementById("traitContainer").innerHTML = `
+        <div class="trait-group-title">
+          <span>✦ 보유 길신 · 귀인 (수호와 복덕의 별)</span>
+          <span class="trait-count-pill">총 ${traitResult.gwiinList.length}종 보유</span>
+        </div>
+        <div class="trait-grid">
+          ${traitResult.gwiinList.map(t => `
+            <div class="trait-card gwiin">
+              <div class="trait-card-top">
+                <span class="trait-tag">${t.badge}</span>
+                <span class="trait-pillar-loc">${t.locText}</span>
+              </div>
+              <h4>${t.title}</h4>
+              <p>${t.desc}</p>
+            </div>
+          `).join("")}
+        </div>
 
-      const yUnsung = getSibiUnsung(dGan, yJi);
-      const mUnsung = getSibiUnsung(dGan, mJi);
-      const dUnsung = getSibiUnsung(dGan, dJi);
-      const hUnsung = unknownTime ? null : getSibiUnsung(dGan, hJi);
-
-      document.getElementById("unsungDetailBox").innerHTML = `
-        <h3>생애 시기별 에너지의 흐름</h3>
-        <p>초년기와 뿌리를 상징하는 년지에는 <strong>${yUnsung}</strong>, 청년기와 사회적 활동 무대인 월지에는 <strong>${mUnsung}</strong>, 중년기와 본인의 핵심 정체성인 일지에는 <strong>${dUnsung}</strong>${hUnsung ? `, 그리고 말년과 결실을 의미하는 시지에는 <strong>${hUnsung}</strong>` : ""}의 에너지가 자리하고 있습니다.</p>
-        <p>특히 사회생활의 중심축인 월지의 <strong>${mUnsung}</strong> 에너지는 당신이 직업과 대인관계에서 어떤 태도로 승부하는지를 보여줍니다. ${UNSUNG_DESC[mUnsung]}을(를) 바탕으로 사회적 입지를 다지며, 개인적인 내면에서는 일지 <strong>${dUnsung}</strong>의 기운으로 삶의 균형을 잡아가는 구조입니다.</p>
+        <div class="trait-group-title">
+          <span>✦ 보유 특수 신살 (재능과 개성의 별)</span>
+          <span class="trait-count-pill">총 ${traitResult.sinsalList.length}종 보유</span>
+        </div>
+        <div class="trait-grid">
+          ${traitResult.sinsalList.map(t => `
+            <div class="trait-card">
+              <div class="trait-card-top">
+                <span class="trait-tag">${t.badge}</span>
+                <span class="trait-pillar-loc">${t.locText}</span>
+              </div>
+              <h4>${t.title}</h4>
+              <p>${t.desc}</p>
+            </div>
+          `).join("")}
+        </div>
       `;
 
-      // 5. 신살 분석 (보유한 신살만 표시)
-      const allGans = activePillars.map(p => p.gan);
-      const allJis = activePillars.map(p => p.ji);
-      const mySinsalList = analyzeSinsalComprehensive(yJi, dJi, dGan, allGans, allJis, activePillars);
+      // 5. 재물운
+      const moneyCnt = sipsungCounts["재성"];
+      const ideaCnt = sipsungCounts["식상"];
+      let wealthTitle = "", wealthDesc = "", wealthStrategy = "";
 
-      if (mySinsalList.length > 0) {
-        document.getElementById("sinsalTags").innerHTML = mySinsalList
-          .map(s => `<span class="tag sinsal">✦ ${s.name}</span>`)
-          .join("");
-
-        document.getElementById("sinsalDetailBox").innerHTML = mySinsalList
-          .map((s, idx) => `
-            <h3>${idx + 1}) ${s.name} <span style="font-size:0.8rem; font-weight:500; color:var(--text-muted);">(${s.badge})</span></h3>
-            <p>${s.desc}</p>
-          `)
-          .join("");
+      if (moneyCnt >= 2 && ideaCnt >= 1) {
+        wealthTitle = "식상생재(食傷生財) · 재능과 수완으로 부를 창출하는 유형";
+        wealthDesc = "재물 감각과 아이디어를 실행하는 능력이 함께 열려 있는 이상적인 부자 구조입니다. 단일 급여에만 머무르기보다 본인의 재능을 활용한 사업, 사이드 프로젝트, 콘텐츠, 투자 등 다양한 수익 파이프라인을 구축할수록 자산이 가파르게 성장합니다.";
+        wealthStrategy = "초기에는 현금 흐름을 만드는 실행력에 집중하고, 30대 중반 이후부터는 벌어들인 수익을 부동산이나 우량 배당·지수 자산으로 전환해 지키는 전략이 가장 유리합니다.";
+      } else if (moneyCnt >= 2) {
+        wealthTitle = "재성 발달 · 현실 감각과 자산 관리가 뛰어난 실속형";
+        wealthDesc = "돈의 흐름과 시장의 가치를 읽어내는 눈이 밝고 목표 달성력이 뛰어납니다. 허황된 투기보다 확실한 근거와 데이터를 바탕으로 자산을 불려 나가며, 한번 모은 재물을 허투루 쓰지 않아 중년 이후 탄탄한 경제적 기반을 완성합니다.";
+        wealthStrategy = "지인 추천이나 감정에 치우친 단기 매매만 피하면 자산이 꾸준히 우상향합니다. 계약 문서와 세무·재무 구조를 꼼꼼히 관리할수록 재물 복이 더욱 커집니다.";
+      } else if (ideaCnt >= 2) {
+        wealthTitle = "전문 역량 특화 · 나만의 실력으로 부를 끌어당기는 유형";
+        wealthDesc = "재물을 직접 쫓기보다 본인의 전문 기술, 기획력, 브랜드 가치를 높이면 돈이 자연스럽게 따라오는 구조입니다. 남들이 흉내 낼 수 없는 나만의 한 방을 갖추었을 때 몸값과 수입이 수직 상승합니다.";
+        wealthStrategy = "초기에는 당장의 눈앞 수익보다 자기 계발과 포트폴리오 축적에 투자하세요. 자동 저축 시스템을 설정해 수입의 일정 비율을 먼저 묶어두면 큰 목돈이 모입니다.";
       } else {
-        document.getElementById("sinsalTags").innerHTML = `<span class="tag sinsal">✦ 중화(中和)의 안정 원국</span>`;
-        document.getElementById("sinsalDetailBox").innerHTML = `
-          <h3>치우침 없는 중화(中和)의 안정 구조</h3>
-          <p>사주 원국에 극단적인 자극을 주는 특수 신살이 뭉쳐 있지 않아, 기복이 적고 현실 감각과 심리적 안정감이 매우 뛰어난 균형 잡힌 사주입니다. 외부 풍파에 흔들리지 않고 스스로 세운 계획대로 차근차근 성취를 쌓아 올리는 힘이 강합니다.</p>
-        `;
-      }
-
-      // 6. 귀인 분석 (보강된 정밀 귀인 목록 표시)
-      const gwiinList = analyzeGwiinComprehensive(yGan, mJi, dGan, allGans, allJis);
-      document.getElementById("gwiinTags").innerHTML = gwiinList
-        .map(g => `<span class="tag gwiin">✦ ${g.name}</span>`)
-        .join("");
-      document.getElementById("gwiinDetailBox").innerHTML = gwiinList
-        .map((g, idx) => `
-          <h3>${idx + 1}) ${g.name} <span style="font-size:0.8rem; font-weight:500; color:var(--text-muted);">(${g.badge})</span></h3>
-          <p>${g.desc}</p>
-        `)
-        .join("");
-
-      // 7. 타고난 재물운 (향후 10년 로드맵 표 제거 버전)
-      const wealthCnt = sipsungCounts["재성"];
-      const siksangCnt = sipsungCounts["식상"];
-      const inseongCnt = sipsungCounts["인성"];
-
-      let wealthTypeTitle = "";
-      let wealthStory = "";
-      if (wealthCnt >= 2 && siksangCnt >= 1) {
-        wealthTypeTitle = "식상생재(食傷生財)형 — 재능과 수완으로 부를 일구는 사업가·전문가형";
-        wealthStory = "원국에 재물(재성)과 그 재물을 만들어내는 원천(식상)이 함께 갖추어져 있어, 스스로 아이디어를 내고 실행하여 수익을 창출하는 능력이 매우 뛰어납니다. 단순히 월급에만 머무르기보다 사업, 투자, 프로젝트 수주, 부업 등 다양한 파이프라인을 구축할수록 자산이 가파르게 불어납니다.";
-      } else if (wealthCnt >= 2) {
-        wealthTypeTitle = "재성 발달형 — 현실 감각과 자산 관리 능력이 뛰어난 실속형";
-        wealthStory = "원국에 재성의 기운이 뚜렷하게 자리 잡아 돈의 흐름과 가치를 읽어내는 눈이 밝습니다. 무모한 투기보다는 확실한 근거와 계산을 바탕으로 자산을 불려 나가며, 현실적인 목표 달성력이 강해 중년 이후 탄탄한 경제적 기반을 완성합니다.";
-      } else if (siksangCnt >= 2) {
-        wealthTypeTitle = "전문 기술·창작형 — 나만의 독보적 실력으로 부를 끌어당기는 형";
-        wealthStory = "재물을 직접 쫓기보다 재물을 낳는 뿌리인 식상(재능·기술·언변·기획력)이 강하게 발달했습니다. 자신의 전문 분야에서 독보적인 실력을 인정받으면 돈은 자연스럽게 따라오는 구조이므로, 초기에는 자기 계발과 브랜드 가치 상승에 투자하는 것이 최고의 재테크입니다.";
-      } else if (inseongCnt >= 2) {
-        wealthTypeTitle = "문서·자산 증식형 — 자격·지식·부동산으로 부를 쌓는 안정형";
-        wealthStory = "현금의 단기 회전보다는 자격증, 학위, 지적재산권, 부동산, 장기 우량 자산 등 '문서'의 형태로 부를 축적할 때 큰 복이 따릅니다. 급하게 큰돈을 노리기보다 안정적인 직위와 자산을 바탕으로 차곡차곡 부를 쌓아 올리는 대기만성형 재물운입니다.";
-      } else {
-        wealthTypeTitle = "조직·명예 연동형 — 사회적 지위와 신뢰가 곧 재물이 되는 형";
-        wealthStory = `원국에 재성이 과하지 않아 돈에 휘둘리지 않는 깔끔한 품격을 지녔습니다. 조직 내 승진이나 전문직 커리어의 성장이 곧 수입의 상승으로 직결되며, 대운과 연운에서 재성 오행(${wealthOh})이 들어오는 시기에 목돈과 자산 증식의 기회가 크게 열립니다.`;
+        wealthTitle = "명예·커리어 연동 · 사회적 지위와 신뢰가 재물이 되는 유형";
+        wealthDesc = "돈에 휘둘리지 않는 단정한 품격과 사회적 신용을 지녔습니다. 조직 내 승진, 전문 자격 취득, 공적 커리어의 성장이 곧 연봉과 수입 상승으로 직결되며, 안정적이고 예측 가능한 부를 쌓아가는 구조입니다.";
+        wealthStrategy = "유동 현금으로 손에 쥐고 있으면 주변을 돕거나 품위 유지비로 빠져나가기 쉬우므로, 부동산·연금·장기 우량 자산 형태로 묶어둘 때 가장 안정적으로 불어납니다.";
       }
 
       document.getElementById("wealthBox").innerHTML = `
-        <h3>1) 당신의 재물 그릇 유형: ${wealthTypeTitle}</h3>
-        <p>${wealthStory}</p>
-        <h3>2) 부를 키우는 핵심 오행(${wealthOh})과 재테크 전략</h3>
-        <p>당신의 일간(${ilgan})에게 재물에 해당하는 오행은 <strong>${wealthOh}</strong>입니다. 유동 현금만 쥐고 있으면 지출이 늘어나기 쉬우므로, ${wealthOh} 기운이 강해지는 시기에 부동산, 우량 적립식 자산, 혹은 자신의 전문 역량에 자산을 묶어두는 전략이 유리합니다.</p>
+        <h3>재물 그릇의 형태: ${wealthTitle}</h3>
+        <p>${wealthDesc}</p>
+        <h3>자산 증식 및 리스크 관리 전략</h3>
+        <p>${wealthStrategy}</p>
       `;
 
-      // 8. 연애운 & 배우자 심층 분석
-      const spouseSipsung = gender === "M" ? "재성(정재·편재)" : "관성(정관·편관)";
-      const spouseCount = gender === "M" ? wealthCnt : sipsungCounts["관성"];
-      const hasGeumyeo = gwiinList.some(g => g.name.includes("금여"));
-      const hasDohwa = mySinsalList.some(s => s.name.includes("도화"));
-
-      let lovePattern = "";
-      if (spouseCount >= 2) {
-        lovePattern = `원국에 이성을 의미하는 <strong>${spouseSipsung}</strong>의 기운이 활발하게 자리해 이성에게 인기가 많고 연애의 기회가 자연스럽게 찾아오는 편입니다. 사람을 배려하고 맞추어 주는 감각이 뛰어나 연애를 시작하면 다정하고 세심하게 상대를 챙깁니다.`;
-      } else if (spouseCount === 1) {
-        lovePattern = `원국에 이성을 의미하는 <strong>${spouseSipsung}</strong>이 깔끔하게 자리 잡아, 가벼운 만남보다 한 번 마음을 주면 진중하고 깊게 이어가는 순애보적 성향이 강합니다. 서로의 신뢰와 존중을 바탕으로 안정적인 연애를 추구합니다.`;
-      } else {
-        lovePattern = `원국에 <strong>${spouseSipsung}</strong>이 표면에 드러나지 않아 평소에는 일이나 자기 계발에 몰두하느라 연애에 무심해 보일 수 있습니다. 하지만 기준이 분명하여 코드가 맞는 사람을 만나면 누구보다 헌신적이고 깊은 사랑을 합니다.`;
-      }
+      // 6. 연애운 & 배우자
+      const spouseCnt = gender === "M" ? sipsungCounts["재성"] : sipsungCounts["관성"];
+      const loveIntro = spouseCnt >= 2
+        ? "이성에게 자연스럽게 호감을 주는 매력과 다정함을 지녀 연애의 기회가 원활하게 찾아오는 편입니다. 연애를 시작하면 상대의 감정을 세심하게 살피고 잘 맞춰주지만, 때로는 너무 배려하다 내 속마음을 숨길 수 있으니 솔직한 대화가 중요합니다."
+        : "가벼운 만남보다 한 번 마음을 주면 진중하고 깊게 이어가는 성향이 강합니다. 평소에는 일이나 자기 계발에 몰두하느라 다소 무심해 보일 수 있지만, 가치관과 코드가 맞는 인연을 만나면 누구보다 한결같고 헌신적인 사랑을 보여줍니다.";
 
       document.getElementById("loveBox").innerHTML = `
-        <h3>1) 연애 스타일과 끌리는 이성상</h3>
-        <p>${lovePattern}</p>
-        <p>${hasDohwa ? "특히 사주에 <strong>도화살</strong>의 매력 기운이 함께 있어, 첫인상에서 호감을 주거나 대화를 나눌수록 상대가 빠져드는 은은한 흡인력이 있습니다." : "겉으로 화려하게 꾸미기보다 진정성 있는 대화와 성실한 태도로 상대의 마음을 얻는 담백하고 신뢰감 있는 연애 스타일입니다."}</p>
-
-        <h3>2) 배우자궁(일지 '${ilji}')으로 본 미래 배우자의 성향과 특징</h3>
-        <p>사주에서 배우자의 자리에 해당하는 일지 <strong>${ilji}(${iljiSipsung})</strong>를 보면, 당신과 인연이 깊은 미래 배우자는 <strong>${ILJI_DEEP[ilji].nature}</strong>의 성품을 지닌 사람입니다. <strong>${ILJI_DEEP[ilji].spouse}</strong></p>
-        <p>배우자궁에 <strong>${iljiSipsung}</strong>의 기운이 놓여 있으므로, 배우자는 사회적으로도 자기 몫을 똑부러지게 해내는 성실함과 전문성을 갖춘 인물일 가능성이 높습니다. ${hasGeumyeo ? "더불어 <strong>금여록</strong> 길신을 갖추어 배우자 덕과 가정의 안정운이 두터운 복이 있습니다." : "서로의 자존심을 건드리는 직설적인 표현만 조금 부드럽게 다듬는다면 친구처럼 대화가 잘 통하는 행복한 가정을 꾸릴 수 있습니다."}</p>
-
-        <h3>3) 행복한 관계를 위한 조언</h3>
-        <p>당신의 일간 <strong>${ilgan}(${ilganOh})</strong>과 일지 <strong>${ilji}</strong>의 조화를 살리려면, 서로의 고유한 영역과 취미를 존중해주고 일상 속 작은 감사의 표현을 자주 나누는 것이 애정운을 더욱 단단하게 만들어 줍니다.</p>
+        <h3>연애 성향과 관계의 방식</h3>
+        <p>${loveIntro}</p>
+        <h3>배우자궁(일지 '${ilji}')으로 본 미래 배우자상</h3>
+        <p>${SPOUSE_INSIGHT[ilji]}</p>
+        <h3>좋은 인연을 만나는 포인트</h3>
+        <p>당신은 억지로 꾸며낸 자리보다 일·취미·배움 등 자연스러운 활동 속에서 가치관이 통하는 사람을 만날 때 가장 깊은 인연으로 발전합니다. 서로의 성장과 독립적인 영역을 존중해 주는 파트너와 함께할 때 가정의 복록이 크게 피어납니다.</p>
       `;
 
-      // 9. 건강운
-      const healthMap = {
-        "목": { organ: "간·담낭, 눈(시력), 신경계, 근육 및 인대", tip: "눈의 피로를 줄이고 스트레칭으로 근육의 긴장을 풀어주며, 푸른 잎채소와 신맛이 도는 과일을 챙기면 좋습니다." },
-        "화": { organ: "심장·혈관, 혈압, 소장, 순환기 및 자율신경", tip: "과도한 카페인이나 열을 올리는 야식을 줄이고, 규칙적인 유산소 운동과 충분한 수면으로 심신의 열기를 식혀주는 것이 핵심입니다." },
-        "토": { organ: "위장·소화기, 비장, 췌장, 피부 및 면역 균형", tip: "불규칙한 식사와 폭식을 피하고, 따뜻한 음식 위주로 소식하며 식후 가벼운 산책으로 소화기를 보호해야 합니다." },
-        "금": { organ: "폐·기관지, 호흡기, 대장, 치아 및 뼈·관절", tip: "건조한 환경을 피하고 실내 습도를 유지하며, 심호흡 운동과 유산균·식이섬유 섭취로 호흡기와 장 건강을 챙기세요." },
-        "수": { organ: "신장·방광, 비뇨·생식기, 혈액순환, 허리 및 하체 체력", tip: "하체를 따뜻하게 보온하고 짠 음식을 줄이며, 하루 1.5L 이상의 미지근한 물을 자주 마셔 순환을 돕는 것이 최고의 보약입니다." }
+      // 7. 10년 주기 대운
+      const daeunList = getDaeunList(year, month, day, gender, yGan, mGan, mJi);
+      let currDaeunIdx = 0;
+      for (let i = 0; i < daeunList.length; i++) {
+        if (koreanAge >= daeunList[i].age) currDaeunIdx = i;
+      }
+
+      const daeunThemes = {
+        "비겁": {
+          theme: "주체성 확립과 독립",
+          d1: "자아의 중심이 강해지면서 스스로의 힘으로 새로운 길을 개척하려는 에너지가 높아지는 10년입니다.",
+          d2: "타인의 시선이나 기존 틀에 맞추기보다 내가 주도권을 쥐고 결정할 수 있는 환경에서 가장 큰 성취를 거둡니다.",
+          d3: "동업이나 보증처럼 금전이 얽히는 문제만 명확히 선을 그으면, 독립적인 커리어와 자기 브랜드를 확고히 세울 수 있습니다."
+        },
+        "식상": {
+          theme: "재능 발휘와 새로운 도전",
+          d1: "표현력과 창의력이 살아나고 새로운 일에 도전할 기회가 활발하게 열리는 역동적인 10년입니다.",
+          d2: "머릿속으로 구상하던 아이디어를 실행에 옮기고 세상과 활발히 소통할수록 사회적 인정과 보상이 함께 따릅니다.",
+          d3: "활동 반경이 넓어지는 만큼 체력 안배에 신경 쓰면, 그동안 갈고닦은 실력이 실질적인 수익으로 연결되는 황금기가 됩니다."
+        },
+        "재성": {
+          theme: "현실적 성취와 재물 확장",
+          d1: "현실 감각이 밝아지고 그동안 쌓아온 노력을 구체적인 결과물과 재물로 거두어들이는 결실의 시기입니다.",
+          d2: "비즈니스, 투자, 승진, 자산 증식에 유리한 흐름이 들어오므로 명확한 목표를 세워 적극적으로 움직여 보세요.",
+          d3: "일과 재물운이 활발한 만큼 건강과 가족과의 시간을 균형 있게 챙기면 삶의 만족도가 최고조에 달합니다."
+        },
+        "관성": {
+          theme: "사회적 지위와 명예 상승",
+          d1: "책임감과 사회적 신용이 커지며 조직이나 전문 분야에서 확고한 입지를 다지는 10년입니다.",
+          d2: "승진, 합격, 중요한 계약, 안정적인 자리매김 등 인생의 굵직한 타이틀을 얻으며 한 단계 도약하게 됩니다.",
+          d3: "원칙과 약속을 지키는 성실함이 가장 큰 무기가 되며, 윗사람의 신임을 받아 중책을 맡게 되는 흐름입니다."
+        },
+        "인성": {
+          theme: "내공 축적과 문서·귀인운",
+          d1: "배움, 자격, 기획, 부동산 등 문서와 관련된 행운이 따르고 내면의 깊이가 성숙해지는 시기입니다.",
+          d2: "조급함을 내려놓고 전문성을 다지며 윗사람과 귀인의 후원을 받아 탄탄한 인생의 기반을 완성합니다.",
+          d3: "부동산 매입, 학위·자격 취득, 장기 전략 수립에서 유리한 흐름이 열리므로 차분하게 미래를 설계해 보세요."
+        }
       };
 
-      const weakOhs = entries.filter(([, v]) => v === 0).map(([k]) => k);
-      const excessOhs = entries.filter(([, v]) => v >= 3).map(([k]) => k);
-
-      let healthHtml = "";
-      if (weakOhs.length > 0) {
-        healthHtml += `<h3>1) 보완이 필요한 취약 장부와 체질 관리</h3>`;
-        weakOhs.forEach(o => {
-          healthHtml += `<p><strong>[${o} 오행 부족]</strong> 원국에 ${o} 기운이 약하므로 <strong>${healthMap[o].organ}</strong> 계통의 피로가 쉽게 쌓일 수 있습니다. ${healthMap[o].tip}</p>`;
-        });
-      }
-      if (excessOhs.length > 0) {
-        healthHtml += `<h3>${weakOhs.length > 0 ? "2)" : "1)"} 기운이 뭉친 과다 오행 조절법</h3>`;
-        excessOhs.forEach(o => {
-          healthHtml += `<p><strong>[${o} 오행 왕성]</strong> 사주에 ${o} 기운이 강하게 뭉쳐 있어 해당 에너지가 과열될 때 <strong>${healthMap[o].organ}</strong>에 부담이 올 수 있습니다. ${healthMap[o].tip}</p>`;
-        });
-      }
-      if (weakOhs.length === 0 && excessOhs.length === 0) {
-        healthHtml = `
-          <h3>균형 잡힌 오행 체질과 건강 유지법</h3>
-          <p>다섯 가지 오행이 원국에 치우침 없이 고루 분포해 선천적인 체력과 회복 탄력성이 매우 양호한 편입니다. 환절기에 수면 리듬과 소화기 컨디션만 일정하게 유지하면 평생 건강한 활력을 지킬 수 있습니다.</p>
-        `;
-      }
-      document.getElementById("healthBox").innerHTML = healthHtml;
-
-      // 10. 대운 (클릭 전환 UI 세팅)
-      const daeunData = getDaeunList(year, month, day, gender, yGan, mGan, mJi);
-      let currentDaeunIdx = 0;
-      for (let i = 0; i < daeunData.list.length; i++) {
-        if (koreanAge >= daeunData.list[i].age) {
-          currentDaeunIdx = i;
-        }
-      }
-      const currentDaeun = daeunData.list[currentDaeunIdx];
-
-      daeunRenderData = daeunData.list.map((d, i) => {
-        const ganjiName = `${CHEONGAN[d.gan]}${JIJI[d.ji]}`;
-        const ganSip = getSipsung(dGan, d.gan);
-        const jiSip = getSipsung(dGan, JIJI_BONGI[d.ji]);
-        const isCurrent = (i === currentDaeunIdx);
-
+      daeunRenderData = daeunList.map((d, i) => {
+        const grp = getSipsungGroup(dGan, JIJI_BONGI[d.ji]);
+        const info = daeunThemes[grp];
         return {
           age: d.age,
-          ganjiName,
-          ganSip,
-          jiSip,
-          isCurrent,
-          p1: `당신의 대운은 <strong>${daeunData.isForward ? "순행(順行)" : "역행(逆行)"}</strong> 흐름을 따르며, <strong>${d.age}세부터 ${d.age + 9}세</strong>까지의 10년은 <strong>${ganjiName}(${ganSip}·${jiSip}) 대운</strong>의 계절입니다. 대운은 사주 원국이라는 자동차가 달리는 '도로의 환경'을 결정합니다.`,
-          p2: `이 시기에는 천간의 <strong>${ganSip}</strong>과 지지의 <strong>${jiSip}</strong> 기운이 삶의 중심 무대가 됩니다. 특히 환경과 현실적 결과를 주관하는 <strong>${getSipsungGroup(jiSip)}</strong> 영역에서 중요한 도전과 성취, 인생의 변곡점이 집중되므로 이 분야의 역량을 키우는 데 에너지를 집중하시면 큰 도약을 이루실 수 있습니다.`
+          ganjiName: `${CHEONGAN[d.gan]}${JIJI[d.ji]}(${CHEONGAN_HANJA[d.gan]}${JIJI_HANJA[d.ji]})`,
+          theme: info.theme,
+          isCurr: i === currDaeunIdx,
+          desc1: info.d1,
+          desc2: info.d2,
+          desc3: info.d3
         };
       });
 
-      document.getElementById("daeunTabs").innerHTML = daeunData.list.map((d, i) => {
-        const gOh = CHEONGAN_OHAENG[d.gan];
-        const jOh = JIJI_OHAENG[d.ji];
-        const isCurr = (i === currentDaeunIdx);
-        return `
-          <button type="button" class="daeun-tab-btn" onclick="selectDaeunTab(${i})">
-            <div class="daeun-age">${d.age}세~</div>
-            <div class="daeun-ganji"><span class="${OHAENG_CLASS[gOh]}">${CHEONGAN[d.gan]}</span><span class="${OHAENG_CLASS[jOh]}">${JIJI[d.ji]}</span></div>
-            <div class="hanja-sub">${getSipsung(dGan, d.gan)}/${getSipsung(dGan, JIJI_BONGI[d.ji])}</div>
-            ${isCurr ? `<span class="curr-badge">현재</span>` : ""}
-          </button>
-        `;
-      }).join("");
-
-      selectDaeunTab(currentDaeunIdx);
-
-      // 11-A. 2026년 병오년 연운과 삼재 + 월별 전환 UI
-      const y2026Gan = 2; // 병
-      const y2026Ji = 6;  // 오
-      const sip2026Gan = getSipsung(dGan, y2026Gan);
-      const sip2026Ji = getSipsung(dGan, JIJI_BONGI[y2026Ji]);
-
-      let samjaeStatus = "2026년 병오년은 삼재(三災)에 해당하지 않는 해입니다. 삼재로 인한 외부적 제약이 없으므로, 본인의 계획과 의지대로 주도적인 행보를 펼치기에 매우 좋습니다.";
-      if ([11, 3, 7].includes(yJi)) {
-        samjaeStatus = `돼지·토끼·양띠 그룹에 속해 2026년 병오년은 삼재 3년 중 2년 차인 <strong>'눌삼재'</strong>에 해당합니다. 무리한 투자나 충동적인 이직만 자제하고 내실을 다지면, 오히려 귀인의 도움으로 큰 복을 받는 '복삼재(福三災)'로 작용합니다.`;
-      }
-
-      document.getElementById("yearLuckBox").innerHTML = `
-        <h3>1) 2026년 병오년(丙午年) 총운</h3>
-        <p>2026년 병오년은 하늘의 태양(병화)과 땅의 한낮 불꽃(오화)이 만난 역동적인 화(火)의 해입니다. 당신의 일간(${ilgan}) 기준으로는 <strong>${sip2026Gan}·${sip2026Ji}</strong>의 운이 들어와 <strong>${getSipsungGroup(sip2026Ji)}</strong> 영역에서 가시적인 성과나 중요한 결정의 순간이 찾아옵니다.</p>
-        <h3>2) 2026년 삼재(三災) 여부 (${zodiac}띠 기준)</h3>
-        <p>${samjaeStatus}</p>
-      `;
-
-      const rawMonths2026 = [
-        ["1월", "기축월", "한 해의 계획을 구체화하고 내실을 다지는 시기. 문서와 예산을 꼼꼼히 점검하세요."],
-        ["2월", "경인월", "새로운 시작의 기운이 강해집니다. 미뤄왔던 일에 첫발을 내딛기 좋습니다."],
-        ["3월", "신묘월", "대인관계와 소통이 활발해집니다. 주변의 제안이나 정보 속에 기회가 있습니다."],
-        ["4월", "임진월", "활동 반경이 넓어지고 변화의 바람이 붑니다. 유연한 태도가 행운을 부릅니다."],
-        ["5월", "계사월", "열정과 추진력이 상승하는 시기. 맡은 일에서 두각을 나타내고 인정을 받습니다."],
-        ["6월", "갑오월", "에너지가 정점에 달합니다. 성급한 판단만 피하면 굵직한 성과를 거둡니다."],
-        ["7월", "을미월", "상반기를 돌아보며 체력과 컨디션을 조절하세요. 실속을 챙기는 지혜가 필요합니다."],
-        ["8월", "병신월", "이동수나 새로운 프로젝트 기회가 찾아옵니다. 변화에 적극적으로 대응하세요."],
-        ["9월", "정유월", "일의 마무리가 깔끔해지고 전문성이 빛나는 달. 금전·계약 흐름이 안정됩니다."],
-        ["10월", "무술월", "그동안의 노력이 결실을 맺는 시기. 신뢰할 수 있는 귀인의 도움을 받습니다."],
-        ["11월", "기해월", "한 템포 쉬어가며 내면을 채우는 달. 배움과 재충전이 다음 도약의 밑거름이 됩니다."],
-        ["12월", "경자월", "한 해를 정리하고 새해의 청사진을 그리는 시기. 인간관계를 돈독히 다지세요."]
-      ];
-
-      monthRenderData2026 = rawMonths2026.map(([mLabel, gj, desc], idx) => {
-        const mGanIdx = mod(5 + idx, 10); // 기(5)부터 순행
-        const mJiIdx = mod(1 + idx, 12);  // 축(1)부터 순행
-        return {
-          monthLabel: mLabel,
-          ganji: gj,
-          sipPair: `${getSipsung(dGan, mGanIdx)} · ${getSipsung(dGan, JIJI_BONGI[mJiIdx])}`,
-          desc
-        };
-      });
-
-      document.getElementById("monthTabs2026").innerHTML = monthRenderData2026.map((m, i) => `
-        <button type="button" class="month-tab-btn" onclick="selectMonthTab(2026, ${i})">
-          ${m.monthLabel}
-          <span class="sub-ganji">${m.ganji}</span>
+      document.getElementById("daeunTabs").innerHTML = daeunRenderData.map((d, i) => `
+        <button type="button" class="daeun-btn" onclick="selectDaeun(${i})">
+          <div class="age-lbl">${d.age}세~ ${d.isCurr ? "(현재)" : ""}</div>
+          <div class="ganji-lbl">${d.ganjiName.split("(")[0]} 대운</div>
         </button>
       `).join("");
-      selectMonthTab(2026, 0);
+      selectDaeun(currDaeunIdx);
 
-      // 11-B. 2027년 정미년 연운과 삼재 + 월별 전환 UI
-      const y2027Gan = 3; // 정
-      const y2027Ji = 7;  // 미
-      const sip2027Gan = getSipsung(dGan, y2027Gan);
-      const sip2027Ji = getSipsung(dGan, JIJI_BONGI[y2027Ji]);
+      // 8. 2026 & 2027 세운 흐름
+      const grp2026 = getSipsungGroup(dGan, JIJI_BONGI[6]);
+      const grp2027 = getSipsungGroup(dGan, JIJI_BONGI[7]);
 
-      let samjaeStatus2027 = "2027년 정미년은 삼재(三災)에 해당하지 않는 해입니다. 삼재로 인한 외부적 제약 없이 계획한 일들을 안정적으로 추진하고 결실을 거두기에 좋습니다.";
-      if ([11, 3, 7].includes(yJi)) {
-        samjaeStatus2027 = `돼지·토끼·양띠 그룹에 속해 2027년 정미년은 3년 삼재의 마지막 해인 <strong>'날삼재'</strong>에 해당합니다. 마무리 단계에서 문서·금전 거래의 끝맺음만 꼼꼼히 챙기시면 무탈하게 복을 안고 졸업하는 해가 됩니다.`;
-      }
+      const seunGuides = {
+        "비겁": "주도적으로 방향을 설정하고 새로운 판을 짜기에 유리한 해입니다. 독립적인 행보와 결단력이 좋은 결과로 이어집니다.",
+        "식상": "재능과 표현력이 빛을 발하며 새로운 시도가 성과로 연결되는 해입니다. 기획, 창작, 대외 활동에 적극적으로 나서보세요.",
+        "재성": "현실적인 목표 달성과 재물 흐름이 활발해지는 해입니다. 일한 만큼 확실한 보상이 따르며 실속을 챙기기에 좋습니다.",
+        "관성": "사회적 인정과 지위 상승이 따르는 해입니다. 승진, 합격, 중요한 계약 등 내 입지를 단단히 굳히는 계기가 찾아옵니다.",
+        "인성": "내실을 다지며 전문성과 문서운을 확보하는 해입니다. 자격 취득, 학습, 부동산·계약 정비에서 유리한 흐름이 열립니다."
+      };
 
-      document.getElementById("yearLuckBox2027").innerHTML = `
-        <h3>3) 2027년 정미년(丁未年) 총운</h3>
-        <p>2027년 정미년은 집중력이 강한 촛불(정화)과 비옥한 대지(미토)가 만난 해로, 2026년의 확장을 이어받아 실속을 다지고 내실을 굳히는 흐름이 강해집니다. 당신의 일간(${ilgan}) 기준으로는 <strong>${sip2027Gan}·${sip2027Ji}</strong>의 운이 들어와 <strong>${getSipsungGroup(sip2027Ji)}</strong> 영역에서 구체적인 결실을 손에 쥐게 됩니다.</p>
-        <h3>4) 2027년 삼재(三災) 여부 (${zodiac}띠 기준)</h3>
-        <p>${samjaeStatus2027}</p>
+      document.getElementById("seun2026Box").innerHTML = `
+        <h3>2026년 병오년(丙午年) 총운</h3>
+        <p>역동적인 불의 기운이 들어오는 2026년은 당신에게 <strong>[${daeunThemes[grp2026].theme}]</strong>의 흐름으로 작용합니다. ${seunGuides[grp2026]}</p>
+        <p>${[11, 3, 7].includes(yJi)
+          ? "삼재의 중간 시기에 해당하지만, 충동적인 결정만 피하고 내실을 다지면 오히려 귀인의 도움으로 큰 복을 얻는 '복삼재'로 작용합니다."
+          : "삼재의 제약 없이 본인의 계획대로 주도적인 행보를 펼치기에 매우 깔끔한 흐름입니다."}</p>
       `;
 
-      const rawMonths2027 = [
-        ["1월", "신축월", "새해의 방향을 점검하고 재정·업무 계획을 세밀하게 조율하는 시기입니다."],
-        ["2월", "임인월", "새로운 아이디어와 인연이 들어옵니다. 기획과 준비를 시작하기 좋습니다."],
-        ["3월", "계묘월", "주변과의 소통과 협력이 원활해지며, 작지만 기분 좋은 성과가 보입니다."],
-        ["4월", "갑진월", "일의 규모가 커지거나 책임감이 늘어납니다. 원칙대로 처리하면 인정받습니다."],
-        ["5월", "을사월", "활동력이 살아나고 대인관계가 넓어집니다. 귀인의 조언에 귀를 기울이세요."],
-        ["6월", "병오월", "상반기 에너지가 정점에 달합니다. 추진력을 발휘하되 체력 안배에 신경 쓰세요."],
-        ["7월", "정미월", "자신만의 전문성과 집중력이 빛나는 달. 내실을 다지며 실속을 챙기세요."],
-        ["8월", "무신월", "환경의 변화나 이동수가 생깁니다. 유연하게 대처하면 좋은 기회로 연결됩니다."],
-        ["9월", "기유월", "흩어졌던 일들이 깔끔하게 정리되고 계약·금전 흐름이 안정되는 시기입니다."],
-        ["10월", "경술월", "그동안 공들인 일의 결실이 드러납니다. 주변의 신뢰가 한층 두터워집니다."],
-        ["11월", "신해월", "한 해의 성과를 갈무리하고 휴식과 배움을 통해 에너지를 충전하는 달입니다."],
-        ["12월", "임자월", "차분히 한 해를 마무리하며 다음 도약을 위한 큰 그림을 그리기 좋은 시기입니다."]
+      const months2026 = [
+        {
+          month: "1월",
+          keyword: "방향 설정과 연간 로드맵 구축",
+          overview: "새해의 기운이 본격적으로 자리 잡으면서 한 해의 큰 그림을 설계하기에 최적의 시기입니다. 조급하게 당장 결과를 내려고 서두르기보다, 올 한 해 집중할 핵심 목표 2~3가지를 추려 우선순위를 명확히 세울 때 흔들림 없는 출발이 가능합니다.",
+          workMoney: "고정 지출과 자산 포트폴리오를 점검하고 연간 예산안을 짜기에 좋습니다. 업무에서는 기존 방식의 비효율을 정비하고 기본기를 다져두면 상반기 내내 든든한 밑거름이 됩니다.",
+          relationHealth: "오랜 지인이나 선배와의 대화 속에서 올해의 방향을 잡아줄 귀한 힌트를 얻습니다. 수면 패턴과 기초 체력을 회복하는 루틴을 시작해 보세요."
+        },
+        {
+          month: "2월",
+          keyword: "새로운 시작과 실행력의 점화",
+          overview: "입춘을 지나며 2026년 병오년의 역동적인 에너지가 실질적으로 작동하기 시작합니다. 머릿속으로만 구상하던 아이디어나 미뤄왔던 프로젝트에 첫발을 내딛기 좋은 달이며, 완벽한 준비를 기다리기보다 작게라도 먼저 시도하는 태도가 행운을 부릅니다.",
+          workMoney: "새로운 업무 제안, 스터디, 자격 준비, 부업 기획 등 생산적인 시도가 순조롭게 풀립니다. 자기 계발이나 업무 역량 강화를 위한 투자는 아끼지 않아도 좋은 결실로 돌아옵니다.",
+          relationHealth: "새로운 모임이나 커뮤니티에서 결이 잘 맞는 사람을 만나게 됩니다. 활동량이 늘어나는 만큼 목·어깨 긴장을 풀어주는 스트레칭이 도움이 됩니다."
+        },
+        {
+          month: "3월",
+          keyword: "소통의 확장과 기회 포착",
+          overview: "주변과의 교류가 활발해지고 다양한 정보와 제안이 모여드는 시기입니다. 혼자 조용히 처리하는 일보다 사람들과 의견을 나누고 협업하는 과정에서 뜻밖의 돌파구가 열리니, 평소보다 대화의 창구를 넓게 열어두는 것이 유리합니다.",
+          workMoney: "프레젠테이션, 영업, 협상, 기획안 제출 등 내 생각과 실력을 외부에 드러내는 자리에서 좋은 평가를 받습니다. 문서나 계약 조건은 세부 조항까지 꼼꼼히 확인한 뒤 확정하세요.",
+          relationHealth: "대인관계의 폭이 넓어지면서 솔로라면 자연스러운 소개나 모임에서 호감 가는 인연과 마주칠 확률이 높습니다. 환절기 컨디션 관리에 유의하세요."
+        },
+        {
+          month: "4월",
+          keyword: "활동 반경 확대와 시야 전환",
+          overview: "익숙한 울타리를 벗어나 새로운 환경이나 낯선 분야를 접할수록 운의 흐름이 살아나는 역동적인 달입니다. 기존의 고정관념에서 한 발 벗어나 유연한 시각으로 상황을 바라보면, 남들이 보지 못한 알짜 기회를 선점할 수 있습니다.",
+          workMoney: "출장, 외근, 부서 이동, 새로운 거래처 발굴처럼 움직임이 많은 업무에서 성과가 커집니다. 충동적인 소비만 경계하면 현금 흐름은 안정적으로 유지됩니다.",
+          relationHealth: "가까운 사람일수록 예의를 지키고 솔직한 감정을 부드럽게 전달해야 오해를 예방할 수 있습니다. 주말에는 가벼운 근교 나들이로 기분을 환기해 보세요."
+        },
+        {
+          month: "5월",
+          keyword: "추진력 상승과 존재감 각인",
+          overview: "에너지의 온도가 한층 높아지며 맡은 일에서 주도권을 쥐고 존재감을 확실히 드러내는 시기입니다. 그동안 묵묵히 쌓아온 실력이 주변의 인정을 받기 시작하며, 자신감을 가지고 앞장설수록 일의 속도와 완성도가 함께 올라갑니다.",
+          workMoney: "핵심 프로젝트의 리더 역할을 맡거나 성과급·보너스·매출 상승 등 실질적인 보상이 따르는 흐름입니다. 단기 유행에 휩쓸리는 투자보다는 본업의 성과를 키우는 데 집중하세요.",
+          relationHealth: "열정이 넘치는 만큼 주변 사람들에게 본의 아니게 직설적으로 말할 수 있으니 한 템포 여유를 두세요. 충분한 수분 섭취와 유산소 운동이 컨디션을 지켜줍니다."
+        },
+        {
+          month: "6월",
+          keyword: "상반기 성과의 정점과 속도 조절",
+          overview: "병오년의 뜨거운 화(火) 기운이 정점에 달하면서 성취감과 바쁨이 동시에 몰려오는 달입니다. 추진력이 최고조에 이르러 굵직한 결과물을 만들어낼 수 있지만, 과열된 상태에서 내리는 성급한 결정만 조심하면 상반기 최고의 하이라이트를 장식합니다.",
+          workMoney: "상반기 동안 공들인 일의 마무리가 깔끔하게 지어지며 커리어적으로 한 단계 도약하는 계기가 마련됩니다. 큰 금액이 오가는 계약이나 투자는 하루 이틀 숙고한 뒤 결정하세요.",
+          relationHealth: "인기운과 매력이 높아져 주변에 사람이 많이 모입니다. 다만 체력 소모가 큰 달이므로 과로를 피하고 숙면 시간을 확보하는 것이 무엇보다 중요합니다."
+        },
+        {
+          month: "7월",
+          keyword: "내실 점검과 실속 위주의 재정비",
+          overview: "숨 가쁘게 달려온 상반기를 돌아보며 에너지를 재충전하고 실속을 챙기는 전환점의 시기입니다. 무리하게 판을 더 키우기보다는 현재 진행 중인 일들의 빈틈을 메우고, 불필요한 에너지를 줄여 하반기 도약을 준비하는 지혜가 필요합니다.",
+          workMoney: "새는 돈을 막고 지출 구조를 슬림화하기에 아주 좋은 달입니다. 업무에서는 새로운 벌이기보다 기존 고객·파트너 관리와 데이터 정리에 집중할 때 안정적인 수익이 유지됩니다.",
+          relationHealth: "감정 기복이나 피로감이 올라올 수 있으니 혼자만의 조용한 휴식 시간을 꼭 챙기세요. 연인·가족과는 거창한 이벤트보다 소소한 일상을 나누는 대화가 큰 힘이 됩니다."
+        },
+        {
+          month: "8월",
+          keyword: "변화의 바람과 유연한 돌파",
+          overview: "주변 환경이나 업무 방식에 크고 작은 변화의 바람이 불어오는 시기입니다. 예상치 못한 변수나 새로운 제안이 찾아올 수 있는데, 변화를 두려워하며 버티기보다 흐름에 맞춰 유연하게 방향을 조율하면 오히려 전화위복의 기회가 됩니다.",
+          workMoney: "이직 제안, 새로운 협업 프로젝트, 업무 영역 확장 등 커리어의 변곡점이 열립니다. 당장의 눈앞 이익보다 향후 1~2년의 성장 가능성을 기준으로 선택하면 후회가 없습니다.",
+          relationHealth: "새로운 환경에서 뜻밖의 귀인을 만나거나 오랜 고민을 해결해 줄 조력자가 나타납니다. 무더위 속 체력 저하를 막기 위해 규칙적인 식사를 챙기세요."
+        },
+        {
+          month: "9월",
+          keyword: "질서 회복과 계약·문서의 안정",
+          overview: "여름의 어수선했던 기운이 차분하게 가라앉으면서 복잡했던 사안들이 질서를 되찾는 시기입니다. 판단력이 맑아지고 현실 감각이 살아나므로, 미뤄왔던 중요한 결정이나 문서 정리를 매듭짓기에 매우 유리한 흐름이 펼쳐집니다.",
+          workMoney: "계약 체결, 조건 협상, 자격 취득, 자산 리밸런싱 등 문서와 관련된 일에서 기분 좋은 소식이 들려옵니다. 꼼꼼한 일 처리 덕분에 윗사람이나 거래처의 깊은 신뢰를 얻습니다.",
+          relationHealth: "마음이 한결 여유로워지면서 주변 사람들과의 관계도 따뜻하고 안정적으로 흘러갑니다. 가벼운 산책이나 독서처럼 내면을 채우는 취미가 행운을 더해줍니다."
+        },
+        {
+          month: "10월",
+          keyword: "노력의 결실과 사회적 인정",
+          overview: "그동안 땀 흘려 준비하고 공들인 일들이 구체적인 결과물과 보상으로 돌아오는 풍요로운 수확의 달입니다. 본인의 전문성과 성실함이 공식적으로 인정받으며, 자존감과 성취감이 동시에 높아지는 기분 좋은 흐름을 맞이합니다.",
+          workMoney: "성과에 따른 보상, 승진 및 평가 상승, 사업 매출 증대 등 실질적인 재물 흐름이 활발해집니다. 들어온 수익의 일부는 안전 자산으로 분리해 저축해 두면 재물 그릇이 단단해집니다.",
+          relationHealth: "주변의 축하와 응원이 이어지며 대인관계에서 깊은 유대감을 느낍니다. 연애운도 훈풍이 불어 진지한 미래를 이야기하거나 좋은 인연과 가까워지기 좋은 시기입니다."
+        },
+        {
+          month: "11월",
+          keyword: "깊이 있는 몰입과 다음 스텝 기획",
+          overview: "외부 활동의 속도를 조금 늦추고 내면의 내공을 다지며 다음 해를 설계하는 성숙의 시기입니다. 한 분야에 깊이 파고들어 전문성을 끌어올리거나, 조용히 실력을 갈고닦을수록 다가오는 2027년의 성취 크기가 훨씬 커집니다.",
+          workMoney: "장기적인 커리어 플랜을 점검하고 새로운 기술·지식을 습득하기에 최적의 달입니다. 연말을 앞두고 세무·보험·저축 구조를 미리 점검해 두면 알뜰하게 자산을 지킬 수 있습니다.",
+          relationHealth: "깊이 있는 대화를 나눌 수 있는 소수의 핵심 인연에 집중하는 것이 좋습니다. 기온 변화에 대비해 면역력을 높이고 따뜻한 차와 휴식으로 몸을 보살피세요."
+        },
+        {
+          month: "12월",
+          keyword: "아름다운 갈무리와 감사 인연",
+          overview: "2026년 한 해의 여정을 차분하게 돌아보며 유종의 미를 거두는 시기입니다. 크고 작은 성취와 배움을 스스로 격려하고, 올 한 해 곁을 지켜준 고마운 사람들에게 진심을 전할 때 따뜻한 복덕과 함께 새해의 문이 열립니다.",
+          workMoney: "진행 중이던 업무를 깔끔하게 마감하고 내년 상반기에 바로 실행할 수 있도록 자료를 정리해 두세요. 연말 모임 지출은 미리 한도를 정해두면 계획적인 자금 관리가 가능합니다.",
+          relationHealth: "오랜만에 연락이 닿은 지인이나 가족과의 자리에서 따뜻한 위로를 받습니다. 한 해 동안 수고한 나 자신에게 충분한 휴식을 선물하며 평온하게 한 해를 마무리하세요."
+        }
       ];
-
-      monthRenderData2027 = rawMonths2027.map(([mLabel, gj, desc], idx) => {
-        const mGanIdx = mod(7 + idx, 10); // 신(7)부터 순행
-        const mJiIdx = mod(1 + idx, 12);  // 축(1)부터 순행
-        return {
-          monthLabel: mLabel,
-          ganji: gj,
-          sipPair: `${getSipsung(dGan, mGanIdx)} · ${getSipsung(dGan, JIJI_BONGI[mJiIdx])}`,
-          desc
-        };
-      });
-
-      document.getElementById("monthTabs2027").innerHTML = monthRenderData2027.map((m, i) => `
-        <button type="button" class="month-tab-btn" onclick="selectMonthTab(2027, ${i})">
-          ${m.monthLabel}
-          <span class="sub-ganji">${m.ganji}</span>
-        </button>
+      monthData2026 = months2026;
+      document.getElementById("monthTabs2026").innerHTML = monthData2026.map((m, i) => `
+        <button type="button" class="month-btn" onclick="selectMonth(2026, ${i})">${m.month}</button>
       `).join("");
-      selectMonthTab(2027, 0);
+      selectMonth(2026, 0);
 
-      // 12. 질문에 대한 답변
-      const currJiSip = getSipsung(dGan, JIJI_BONGI[currentDaeun.ji]);
+      document.getElementById("seun2027Box").innerHTML = `
+        <h3>2027년 정미년(丁未年) 총운</h3>
+        <p>집중력과 결실의 기운이 조화를 이루는 2027년은 <strong>[${daeunThemes[grp2027].theme}]</strong>의 흐름으로 이어집니다. ${seunGuides[grp2027]}</p>
+        <p>2026년에 넓혀놓은 활동 무대를 2027년에는 내 것으로 단단하게 굳히고 실속을 완성하는 흐름이 강해집니다.</p>
+      `;
+
+      const months2027 = [
+        {
+          month: "1월",
+          keyword: "실속 위주의 새해 전략 조율",
+          overview: "2027년 정미년의 차분하고도 단단한 에너지가 시작되는 달입니다. 지난해의 경험을 바탕으로 불필요한 군더더기는 덜어내고, 확실하게 성과를 낼 수 있는 핵심 영역에 시간과 에너지를 집중하도록 전략을 정교하게 다듬어 보세요.",
+          workMoney: "현실적인 수익 목표와 저축 계획을 수립하기에 매우 좋습니다. 업무에서는 기존에 구축한 네트워크와 노하우를 체계화하면 초반부터 안정적인 리듬을 탈 수 있습니다.",
+          relationHealth: "가까운 가족이나 핵심 파트너와 새해 계획을 공유하면 든든한 지지를 얻습니다. 규칙적인 수면과 가벼운 근력 운동으로 기초 체력을 다져보세요."
+        },
+        {
+          month: "2월",
+          keyword: "섬세한 기획력과 영감의 발현",
+          overview: "예리한 직관력과 창의적인 아이디어가 샘솟는 시기입니다. 남들이 지나치기 쉬운 디테일에서 새로운 해법을 발견하게 되니, 떠오르는 영감과 메모를 꼼꼼히 기록해 두고 작은 실행으로 옮겨볼 때 기분 좋은 진전이 나타납니다.",
+          workMoney: "기획, 연구, 콘텐츠 제작, 마케팅, 전문 기술 분야에서 독창적인 역량이 빛을 발합니다. 소액이라도 꾸준히 불어나는 적립식 자산 관리를 시작하기에 좋은 시점입니다.",
+          relationHealth: "감수성이 풍부해지는 달이므로 예술·문화 활동을 즐기면 마음이 한결 풍요로워집니다. 대인관계에서는 상대의 말 이면에 담긴 진심을 따뜻하게 헤아려 보세요."
+        },
+        {
+          month: "3월",
+          keyword: "협력과 시너지의 본격화",
+          overview: "혼자 모든 것을 짊어지기보다 마음이 맞는 동료나 파트너와 손잡을 때 일이 훨씬 수월하게 풀리는 시기입니다. 역할 분담을 명확히 하고 서로의 강점을 결합하면 기대 이상의 시너지와 완성도 높은 결과물을 만들어낼 수 있습니다.",
+          workMoney: "공동 프로젝트, 협업 제안, 팀 단위 성과에서 좋은 보상이 따릅니다. 금전 거래나 투자에서는 혼자만의 감보다 검증된 전문가의 데이터를 참고하는 것이 안전합니다.",
+          relationHealth: "주변에서 나를 찾고 도움을 요청하는 일이 많아지며 신뢰도가 높아집니다. 솔로라면 지인의 소개나 업무적 교류를 통해 차분하고 진중한 인연과 가까워질 수 있습니다."
+        },
+        {
+          month: "4월",
+          keyword: "책임감 상승과 입지 공고화",
+          overview: "맡은 역할의 비중이 커지고 중요한 결정을 내려야 하는 순간이 찾아오는 시기입니다. 처음에는 다소 부담스럽게 느껴질 수 있지만, 원칙과 기본을 지키며 묵묵히 해내면 조직과 업계 내에서 대체 불가능한 핵심 인재로 자리매김합니다.",
+          workMoney: "책임이 커지는 만큼 권한과 보상도 함께 따라오는 구조입니다. 계약서나 공적인 문서를 다룰 때는 꼼꼼하게 검수하여 실수를 원천 차단하세요.",
+          relationHealth: "집중력이 높아지는 만큼 일과 휴식의 경계가 흐려질 수 있습니다. 저녁 시간에는 업무 생각을 잠시 내려놓고 충분한 휴식을 취해야 번아웃을 예방할 수 있습니다."
+        },
+        {
+          month: "5월",
+          keyword: "활발한 대외 교류와 귀인의 조력",
+          overview: "대인관계의 폭이 넓어지고 반가운 귀인의 조언이나 실질적인 도움을 받게 되는 행운의 달입니다. 평소 성실하게 쌓아온 평판이 좋은 기회로 되돌아오며, 막혀 있던 문제도 주변의 연결을 통해 의외로 쉽게 풀리는 경험을 하게 됩니다.",
+          workMoney: "새로운 거래처 확보, 좋은 조건의 이직·협업 제안, 유용한 정보 유입 등 외부로부터 들어오는 운이 강합니다. 인맥 관리나 감사의 표현을 위한 지출은 더 큰 복으로 돌아옵니다.",
+          relationHealth: "화기애애한 모임과 교류가 이어지며 정서적으로 활력이 넘칩니다. 연인이나 배우자와는 함께 새로운 취미나 여행을 계획하면 애정이 더욱 깊어집니다."
+        },
+        {
+          month: "6월",
+          keyword: "상반기 하이라이트와 집중 돌파",
+          overview: "정미년의 응축된 에너지가 강한 추진력으로 발현되면서 상반기의 핵심 목표를 달성하는 시기입니다. 한 번 마음먹은 일은 끝까지 밀어붙이는 집중력이 최고조에 달하므로, 중요한 승부처가 있다면 이달에 승기를 잡는 것이 유리합니다.",
+          workMoney: "상반기 노력에 대한 가시적인 성과와 수익이 확정됩니다. 다만 열정이 과해져 무리한 확장이나 충동적인 지출로 이어지지 않도록 냉정한 기준을 유지하세요.",
+          relationHealth: "활동량과 집중도가 높은 달이므로 체력 안배가 핵심입니다. 과도한 카페인이나 야식을 줄이고 규칙적인 수분 섭취와 스트레칭으로 컨디션을 관리하세요."
+        },
+        {
+          month: "7월",
+          keyword: "전문성 심화와 알짜 실속 확보",
+          overview: "화려한 외형보다 내실과 실속을 단단하게 챙기는 시기입니다. 자신만의 고유한 강점에 깊이 몰입하여 작업의 질을 끌어올리면, 경쟁이 치열한 환경 속에서도 흔들리지 않는 독보적인 경쟁력과 안정적인 수익 기반을 확보하게 됩니다.",
+          workMoney: "고정 수입을 지키면서 부가 수익이나 비용 절감을 통해 순자산을 늘리기에 좋은 달입니다. 급하게 움직이는 단기 매매보다 가치가 검증된 우량 자산에 집중하세요.",
+          relationHealth: "조용히 내면을 정돈하며 마음의 평온을 찾기 좋은 시기입니다. 가까운 사람과 진솔한 대화를 나누며 서로의 고충을 다독여 주면 관계가 더욱 단단해집니다."
+        },
+        {
+          month: "8월",
+          keyword: "분위기 전환과 새로운 기회 수용",
+          overview: "일상의 루틴에 신선한 변화가 찾아오며 새로운 가능성의 문이 열리는 시기입니다. 예기치 못한 제안이나 환경의 이동이 생길 수 있는데, 열린 마음으로 긍정적인 면을 먼저 살펴보면 커리어와 삶의 폭을 넓히는 계기가 됩니다.",
+          workMoney: "새로운 분야의 프로젝트 참여, 업무 방식의 혁신, 이동·출장 등에서 의외의 성과가 창출됩니다. 지출 면에서는 여름철 휴가·여가 예산을 미리 설정해 계획적으로 사용하세요.",
+          relationHealth: "낯선 환경이나 새로운 모임에서 신선한 자극을 주고받는 인연을 만납니다. 무더위 속에서도 규칙적인 수면 리듬을 유지하는 것이 건강의 비결입니다."
+        },
+        {
+          month: "9월",
+          keyword: "사안의 명쾌한 정리와 문서 안정",
+          overview: "그동안 애매하게 걸쳐 있던 일들이 깔끔하게 정리되고 명확한 결론이 내려지는 시기입니다. 이성적인 판단력과 분석력이 빛을 발하여 복잡한 이해관계를 명쾌하게 풀어내며, 금전과 문서 흐름이 한층 안정적인 궤도에 오릅니다.",
+          workMoney: "중요한 계약의 성사, 부동산·자산 관련 문서 정비, 미수금 회수 등 실질적인 금전 정리가 순조롭게 이루어집니다. 꼼꼼한 관리 덕분에 불필요한 손실을 완벽히 방어합니다.",
+          relationHealth: "주변 환경이 정돈되면서 심리적인 안정감과 여유가 깊어집니다. 가을의 선선한 기운을 느끼며 가벼운 산책이나 조깅을 시작하면 컨디션이 최상으로 올라옵니다."
+        },
+        {
+          month: "10월",
+          keyword: "확실한 결실과 성취의 완성",
+          overview: "2027년 한 해 동안 꾸준히 씨앗을 뿌리고 가꿔온 일에서 기분 좋은 결과물을 손에 쥐게 되는 결실의 달입니다. 단순히 운이 좋아서 얻는 결과가 아니라 본인의 실력과 땀으로 일궈낸 성취이기에 더욱 값지고 단단한 기반이 됩니다.",
+          workMoney: "목표했던 실적 달성, 승진·포상, 프로젝트 성공 완료 등 커리어와 재물 양면에서 만족스러운 보상이 따릅니다. 얻어진 결실은 장기적인 미래를 위한 종잣돈으로 잘 갈무리하세요.",
+          relationHealth: "성취감과 함께 주변의 따뜻한 인정을 받으며 자존감이 높아집니다. 소중한 사람들과 기쁨을 나누는 자리를 통해 관계의 행복감이 더욱 커집니다."
+        },
+        {
+          month: "11월",
+          keyword: "여유로운 재충전과 내면의 성숙",
+          overview: "큰 산을 넘은 뒤 숨을 고르며 심신의 여유를 되찾는 재충전의 시기입니다. 당장 무언가를 더 성취하려 애쓰기보다, 지금까지 이룬 것들을 점검하고 마음의 에너지를 채울 때 다음 도약을 위한 지혜가 자연스럽게 쌓입니다.",
+          workMoney: "한 해의 재무 상태와 투자 성과를 객관적으로 결산해 보기 좋은 달입니다. 무리한 신규 투자보다는 현금 유동성을 확보하고 안정성을 높이는 방향으로 조율하세요.",
+          relationHealth: "깊이 있는 휴식과 수면이 보약이 되는 시기입니다. 일교차가 커지는 만큼 체온 유지에 신경 쓰고, 따뜻한 음식과 차로 몸의 에너지를 보충하세요."
+        },
+        {
+          month: "12월",
+          keyword: "2028년 대도약을 위한 설계",
+          overview: "2027년 정미년의 알찬 결실을 마무리하며 다가오는 2028년의 더 큰 무대를 설계하는 희망찬 시기입니다. 지난 2년간 쌓아온 경험과 실력이 단단한 주춧돌이 되어, 새해에는 한층 더 넓고 높은 곳으로 나아갈 준비를 마치게 됩니다.",
+          workMoney: "올해의 성공 노하우와 개선점을 문서로 정리해 두면 내년 상반기 실행 속도가 배가 됩니다. 연말에는 고마운 인연들에게 작은 성의를 표하며 따뜻한 마무리를 지어보세요.",
+          relationHealth: "가족과 가까운 지인들의 응원 속에서 한 해를 뿌듯하게 갈무리합니다. 규칙적인 생활 습관을 유지하며 가볍고 상쾌한 컨디션으로 새해를 맞이해 보세요."
+        }
+      ];
+      monthData2027 = months2027;
+      document.getElementById("monthTabs2027").innerHTML = monthData2027.map((m, i) => `
+        <button type="button" class="month-btn" onclick="selectMonth(2027, ${i})">${m.month}</button>
+      `).join("");
+      selectMonth(2027, 0);
+
+      // 9. 맞춤 고민 해답
+      const currTheme = daeunRenderData[currDaeunIdx].theme;
       let qnaHtml = "";
       if (!userQuestion) {
         qnaHtml = `
-          <h3>✦ 종합 인생 설계 및 2026~2027년 핵심 조언</h3>
-          <p>별도의 질문을 입력하지 않으셔서, 당신의 사주 원국과 <strong>${CHEONGAN[currentDaeun.gan]}${JIJI[currentDaeun.ji]} 대운</strong>, 그리고 <strong>2026년 병오년(${sip2026Gan}·${sip2026Ji})</strong>과 <strong>2027년 정미년(${sip2027Gan}·${sip2027Ji})</strong>의 흐름을 종합하여 가장 중요한 핵심 전략을 전해드립니다.</p>
-          <p>당신은 <strong>${iljuName} 일주</strong>로서 '${ILGAN_DEEP[ilgan].metaphor}'의 기상을 지녔으며, 사주에서 가장 빛나는 무기인 <strong>${topSipsung[0]}</strong>의 역량을 살릴 때 인생의 문이 가장 크게 열립니다. 2026년에 변화의 파도를 타고 움직이신 뒤, 2027년에는 그 결실을 알뜰하게 수확하여 기반을 굳히는 2개년 로드맵으로 움직이시면 더욱 완벽합니다.</p>
+          <h3>✦ 종합 제언</h3>
+          <p>현재 당신은 <strong>[${currTheme}]</strong>의 10년 대운을 지나고 있으며, 원국에서 가장 발달한 <strong>[${topSipsung}]</strong> 역량을 중심으로 움직일 때 가장 순조롭게 길이 열립니다.</p>
+          <p>2026년에 주도적으로 움직이고 시도한 일들이 2027년에 안정적인 결실로 굳어지는 흐름이니, 스스로의 판단을 믿고 한 걸음 나아가 보시기 바랍니다.</p>
         `;
       } else {
-        let topicTitle = "";
-        let p1 = "";
-        let p2 = "";
-        let p3 = "";
-
+        let advice = "";
         if (/직장|이직|취업|사업|창업|일|진로|승진/.test(userQuestion)) {
-          topicTitle = "직업·이직·사업운 정밀 솔루션";
-          p1 = `당신의 직업적 적성과 성공 방식을 결정짓는 핵심 열쇠는 원국에 강하게 자리한 <strong>${topSipsung[0]}</strong>과 월지 <strong>${JIJI[mJi]}(${woljiSipsung})</strong>에 있습니다. ${sipsungDeepMap[topSipsung[0]]}`;
-          p2 = `현재 지나고 있는 <strong>${CHEONGAN[currentDaeun.gan]}${JIJI[currentDaeun.ji]} 대운(${currJiSip})</strong>과 2026년(<strong>${sip2026Gan}·${sip2026Ji}</strong>)·2027년(<strong>${sip2027Gan}·${sip2027Ji}</strong>)의 흐름을 함께 보면, 2026년은 새로운 무대로 나아가려는 변화의 에너지가 강하고, 2027년은 바뀐 환경에서 실속과 지위를 굳히는 시기입니다.`;
-          p3 = `구체적인 대안과 조건이 확보된 상태에서 결단을 내리시면 안정적으로 성과를 안착시키는 유리한 흐름을 타실 수 있습니다.`;
+          advice = `당신의 핵심 무기인 <strong>[${topSipsung}]</strong> 역량을 제대로 발휘할 수 있는 환경인지가 가장 중요합니다. 2026년은 변화와 도약의 기운이 강하고, 2027년은 바뀐 자리에서 안정을 굳히는 흐름입니다. 구체적인 대안을 먼저 확보한 상태에서 움직이시면 훨씬 유리한 조건으로 자리 잡으실 수 있습니다.`;
         } else if (/돈|재물|투자|주식|부동산|부자|수입|금전/.test(userQuestion)) {
-          topicTitle = "재물·투자·자산 증식 정밀 솔루션";
-          p1 = `당신의 사주 구조상 부를 일구는 가장 확실한 공식은 <strong>'${wealthTypeTitle}'</strong>입니다. ${wealthStory}`;
-          p2 = `2026년 병오년(<strong>${sip2026Gan}·${sip2026Ji}</strong>)에는 재물과 관련된 활동성과 현금 유동성이 활발해지며, 2027년 정미년(<strong>${sip2027Gan}·${sip2027Ji}</strong>)에는 이를 문서나 실물 자산 형태로 차분히 굳혀 나가는 에너지가 들어옵니다.`;
-          p3 = `당신의 재물 오행인 <strong>${wealthOh}</strong>와 연결된 분야, 그리고 본인이 직접 분석할 수 있는 검증된 자산 위주로 접근하세요.`;
+          advice = `당신의 재물 구조는 <strong>[${wealthTitle}]</strong>입니다. 남들 따라 급하게 움직이는 단기 투자보다 본인이 직접 분석하고 이해한 분야에 꾸준히 자산을 쌓을 때 큰 부가 모입니다. 2026년에 수익 파이프라인을 넓히고, 2027년에 문서·우량 자산 형태로 굳히는 전략을 권해드립니다.`;
         } else if (/연애|결혼|배우자|사람|인연|궁합|남자|여자|재회/.test(userQuestion)) {
-          topicTitle = "연애·인연·배우자운 정밀 솔루션";
-          p1 = `당신의 애정운과 인연의 흐름은 배우자궁인 일지 <strong>${ilji}(${iljiSipsung})</strong>와 이성성인 <strong>${spouseSipsung}</strong>의 조화에서 비롯됩니다. ${lovePattern}`;
-          p2 = `2026년 병오년은 외부 활동과 대인 접촉이 활발해져 새로운 인연의 문이 넓게 열리는 해이며, 2027년 정미년은 두 사람의 관계가 현실적인 안정과 진지한 약속으로 깊어지는 흐름이 강합니다.`;
-          p3 = `미래 배우자는 <strong>${ILJI_DEEP[ilji].spouse}</strong> 모임이나 지인 소개 등 사람이 모이는 자리에 적극적으로 나갈수록 좋은 인연과 마주할 확률이 높습니다.`;
-        } else if (/건강|몸|아프|병원|체력|컨디션/.test(userQuestion)) {
-          topicTitle = "건강·체질·컨디션 회복 정밀 솔루션";
-          p1 = `사주 명리학에서 건강은 오행의 순환과 균형에서 시작됩니다. 당신의 원국은 <strong>${isSingang ? "신강한 체질" : "섬세하고 민감한 체질"}</strong>로, ${weakOhs.length > 0 ? `부족한 <strong>${weakOhs.join(", ")}</strong> 오행과 관련된 부위` : "계절 변화에 따른 자율신경과 순환기"}를 우선적으로 돌보는 것이 중요합니다.`;
-          p2 = `2026년 병오년과 2027년 정미년은 화(火)의 열기가 이어지는 시기이므로, 상체로 열이 오르거나 수면의 질이 떨어지지 않도록 의식적인 휴식 루틴을 확보하셔야 합니다.`;
-          p3 = `규칙적인 수면 시간 확보, 충분한 수분 섭취, 유산소·스트레칭을 꾸준히 실천하시면 컨디션이 빠르게 회복됩니다.`;
+          advice = `당신과 인연이 깊은 배우자상은 <strong>${SPOUSE_INSIGHT[ilji]}</strong> 2026년은 외부 활동이 활발해지면서 새로운 인연의 문이 넓게 열리는 해이고, 2027년은 관계가 진지한 신뢰로 깊어지는 해입니다. 모임이나 지인 소개 등 자연스러운 만남의 자리에 적극적으로 참여해 보세요.`;
         } else {
-          topicTitle = "고민 해결을 위한 명리학적 종합 처방";
-          p1 = `질문하신 고민은 현재 인생의 큰 무대인 <strong>${CHEONGAN[currentDaeun.gan]}${JIJI[currentDaeun.ji]} 대운(${currJiSip})</strong>과 2026년(<strong>${sip2026Gan}·${sip2026Ji}</strong>)·2027년(<strong>${sip2027Gan}·${sip2027Ji}</strong>) 에너지가 교차하면서 생겨난 자연스러운 전환점입니다.`;
-          p2 = `당신은 <strong>${iljuName} 일주</strong>로서 '${ILGAN_DEEP[ilgan].metaphor}'의 저력을 가지고 있으며, 원국에서 가장 발달한 <strong>${topSipsung[0]}</strong>의 방식으로 문제를 풀어나갈 때 가장 막힘이 없습니다.`;
-          p3 = `용기를 내어 방향을 잡고 실행에 옮기시면, 안정된 기반 위에서 분명한 해답과 만족스러운 결실을 손에 쥐실 것입니다.`;
+          advice = `질문하신 고민은 현재 지나고 있는 <strong>[${currTheme}]</strong>의 대운 흐름 속에서 자연스럽게 마주한 성장의 관문입니다. 당신의 일간 <strong>${iljuTitle}</strong> 고유의 강점과 발달한 <strong>[${topSipsung}]</strong> 방식으로 차분히 풀어 나가시면, 2026~2027년 사이에 분명한 해답과 만족스러운 결과를 얻으실 것입니다.`;
         }
 
         qnaHtml = `
           <h3>✦ Q. "${userQuestion.replace(/</g, "&lt;")}"</h3>
-          <p><strong>[${topicTitle}]</strong></p>
-          <p>${p1}</p>
-          <p>${p2}</p>
-          <p>${p3}</p>
+          <p>${advice}</p>
         `;
       }
       document.getElementById("qnaBox").innerHTML = qnaHtml;
 
-      const resultEl = document.getElementById("result");
-      resultEl.style.display = "block";
-      resultEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      // 화면 전환 실행
+      const overlay = document.getElementById("transitionOverlay");
+      const inputView = document.getElementById("inputView");
+      const resultView = document.getElementById("resultView");
+
+      overlay.classList.add("active");
+
+      setTimeout(() => {
+        inputView.classList.remove("view-visible");
+        inputView.classList.add("view-hidden");
+
+        resultView.classList.remove("view-hidden");
+        resultView.classList.add("view-visible");
+
+        window.scrollTo({ top: 0, behavior: "instant" });
+
+        setTimeout(() => {
+          overlay.classList.remove("active");
+        }, 280);
+      }, 780);
     });
   </script>
 </body>
